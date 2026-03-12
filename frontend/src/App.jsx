@@ -8,7 +8,7 @@ import Papa from "papaparse";
 //   → schemes.csv
 //   → cold_storage.csv
 // ─────────────────────────────────────────────────────────────────────────────
-const PROXY_URL = "http://localhost:3001/api/chat";
+const PROXY_URL = "https://food-processing-agent-1.onrender.com/api/chat";
 const CSV_FILES = {
   crops:          "/data/crop_production.csv",
   infrastructure: "/data/infrastructure.csv",
