@@ -1,13 +1,14 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
 export default defineConfig({
-  plugins: [
-    react({
-      babel: {
-        plugins: [['babel-plugin-react-compiler']],
-      },
-    }),
-  ],
+  plugins: [react()],
+  preview: {
+    allowedHosts: ["food-processing-agent-2.onrender.com"],
+    port: 10000,
+    host: true,
+  },
+  server: {
+    host: true,
+  }
 })
