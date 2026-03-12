@@ -1,0 +1,1001 @@
+infrastructure_id,state,district,facility_type,capacity_tpd,cold_storage_capacity_mt,processing_units,operational_status,last_updated_year
+INFRA_0001,Andhra Pradesh,Andhra Pradesh District 1,Mega Food Park,352,2156,24,Under Construction,2024
+INFRA_0002,Andhra Pradesh,Andhra Pradesh District 2,Mega Food Park,128,4488,13,Under Construction,2023
+INFRA_0003,Andhra Pradesh,Andhra Pradesh District 3,Warehouse,51,625,1,Operational,2020
+INFRA_0004,Andhra Pradesh,Andhra Pradesh District 4,Cold Storage,208,1255,2,Planned,2022
+INFRA_0005,Andhra Pradesh,Andhra Pradesh District 5,Warehouse,473,534,4,Planned,2019
+INFRA_0006,Andhra Pradesh,Andhra Pradesh District 6,Food Processing Unit,343,4977,23,Under Construction,2019
+INFRA_0007,Andhra Pradesh,Andhra Pradesh District 7,Cold Storage,203,1912,3,Operational,2021
+INFRA_0008,Andhra Pradesh,Andhra Pradesh District 8,Cold Storage,272,4402,23,Under Construction,2021
+INFRA_0009,Andhra Pradesh,Andhra Pradesh District 9,Warehouse,50,2722,11,Operational,2026
+INFRA_0010,Andhra Pradesh,Andhra Pradesh District 10,Dry Storage,179,3332,10,Under Construction,2021
+INFRA_0011,Andhra Pradesh,Andhra Pradesh District 11,Dry Storage,14,1942,3,Operational,2021
+INFRA_0012,Andhra Pradesh,Andhra Pradesh District 12,Warehouse,29,3881,18,Under Construction,2025
+INFRA_0013,Andhra Pradesh,Andhra Pradesh District 13,Warehouse,79,3696,1,Operational,2023
+INFRA_0014,Andhra Pradesh,Andhra Pradesh District 14,Mega Food Park,117,2947,6,Planned,2024
+INFRA_0015,Andhra Pradesh,Andhra Pradesh District 15,Food Processing Unit,272,2769,14,Operational,2019
+INFRA_0016,Andhra Pradesh,Andhra Pradesh District 16,Dry Storage,463,4928,25,Operational,2026
+INFRA_0017,Andhra Pradesh,Andhra Pradesh District 17,Cold Storage,20,2265,15,Planned,2022
+INFRA_0018,Andhra Pradesh,Andhra Pradesh District 18,Cold Storage,156,3824,12,Under Construction,2022
+INFRA_0019,Andhra Pradesh,Andhra Pradesh District 19,Cold Storage,406,3716,19,Planned,2021
+INFRA_0020,Andhra Pradesh,Andhra Pradesh District 20,Warehouse,406,114,9,Operational,2023
+INFRA_0021,Andhra Pradesh,Andhra Pradesh District 21,Dry Storage,63,3656,22,Under Construction,2025
+INFRA_0022,Andhra Pradesh,Andhra Pradesh District 22,Cold Storage,224,3489,22,Operational,2019
+INFRA_0023,Andhra Pradesh,Andhra Pradesh District 23,Mega Food Park,393,1493,16,Operational,2024
+INFRA_0024,Andhra Pradesh,Andhra Pradesh District 24,Food Processing Unit,161,2516,10,Planned,2025
+INFRA_0025,Andhra Pradesh,Andhra Pradesh District 25,Warehouse,229,1302,22,Operational,2020
+INFRA_0026,Andhra Pradesh,Andhra Pradesh District 26,Food Processing Unit,62,2466,12,Planned,2018
+INFRA_0027,Andhra Pradesh,Andhra Pradesh District 27,Mega Food Park,464,1437,4,Under Construction,2024
+INFRA_0028,Andhra Pradesh,Andhra Pradesh District 28,Cold Storage,410,2177,1,Planned,2022
+INFRA_0029,Andhra Pradesh,Andhra Pradesh District 29,Food Processing Unit,359,3637,11,Operational,2020
+INFRA_0030,Andhra Pradesh,Andhra Pradesh District 30,Cold Storage,321,3072,3,Under Construction,2019
+INFRA_0031,Arunachal Pradesh,Arunachal Pradesh District 1,Food Processing Unit,35,3139,16,Under Construction,2025
+INFRA_0032,Arunachal Pradesh,Arunachal Pradesh District 2,Warehouse,217,4513,16,Planned,2021
+INFRA_0033,Arunachal Pradesh,Arunachal Pradesh District 3,Mega Food Park,393,597,25,Planned,2019
+INFRA_0034,Arunachal Pradesh,Arunachal Pradesh District 4,Warehouse,456,4529,3,Under Construction,2021
+INFRA_0035,Arunachal Pradesh,Arunachal Pradesh District 5,Mega Food Park,279,4090,3,Under Construction,2023
+INFRA_0036,Arunachal Pradesh,Arunachal Pradesh District 6,Mega Food Park,55,289,24,Planned,2018
+INFRA_0037,Arunachal Pradesh,Arunachal Pradesh District 7,Mega Food Park,390,4281,6,Under Construction,2020
+INFRA_0038,Arunachal Pradesh,Arunachal Pradesh District 8,Mega Food Park,94,344,20,Under Construction,2023
+INFRA_0039,Arunachal Pradesh,Arunachal Pradesh District 9,Food Processing Unit,71,4403,21,Operational,2025
+INFRA_0040,Arunachal Pradesh,Arunachal Pradesh District 10,Mega Food Park,422,4116,16,Under Construction,2021
+INFRA_0041,Arunachal Pradesh,Arunachal Pradesh District 11,Cold Storage,255,1493,11,Operational,2025
+INFRA_0042,Arunachal Pradesh,Arunachal Pradesh District 12,Mega Food Park,341,4773,21,Operational,2026
+INFRA_0043,Arunachal Pradesh,Arunachal Pradesh District 13,Cold Storage,214,1251,18,Under Construction,2023
+INFRA_0044,Arunachal Pradesh,Arunachal Pradesh District 14,Cold Storage,354,375,23,Operational,2024
+INFRA_0045,Arunachal Pradesh,Arunachal Pradesh District 15,Cold Storage,37,2777,8,Planned,2022
+INFRA_0046,Arunachal Pradesh,Arunachal Pradesh District 16,Dry Storage,370,854,4,Under Construction,2021
+INFRA_0047,Arunachal Pradesh,Arunachal Pradesh District 17,Food Processing Unit,272,570,20,Planned,2025
+INFRA_0048,Arunachal Pradesh,Arunachal Pradesh District 18,Dry Storage,67,2107,16,Planned,2023
+INFRA_0049,Arunachal Pradesh,Arunachal Pradesh District 19,Mega Food Park,219,3910,24,Operational,2018
+INFRA_0050,Arunachal Pradesh,Arunachal Pradesh District 20,Cold Storage,109,2434,7,Planned,2023
+INFRA_0051,Arunachal Pradesh,Arunachal Pradesh District 21,Cold Storage,466,597,6,Planned,2025
+INFRA_0052,Arunachal Pradesh,Arunachal Pradesh District 22,Warehouse,255,664,18,Planned,2019
+INFRA_0053,Arunachal Pradesh,Arunachal Pradesh District 23,Mega Food Park,242,2590,5,Under Construction,2020
+INFRA_0054,Arunachal Pradesh,Arunachal Pradesh District 24,Food Processing Unit,440,4028,20,Planned,2022
+INFRA_0055,Arunachal Pradesh,Arunachal Pradesh District 25,Cold Storage,246,3783,7,Operational,2023
+INFRA_0056,Arunachal Pradesh,Arunachal Pradesh District 26,Warehouse,111,4720,7,Under Construction,2026
+INFRA_0057,Arunachal Pradesh,Arunachal Pradesh District 27,Food Processing Unit,496,3968,2,Under Construction,2021
+INFRA_0058,Arunachal Pradesh,Arunachal Pradesh District 28,Dry Storage,384,3272,8,Under Construction,2026
+INFRA_0059,Arunachal Pradesh,Arunachal Pradesh District 29,Cold Storage,122,1349,22,Operational,2025
+INFRA_0060,Arunachal Pradesh,Arunachal Pradesh District 30,Food Processing Unit,383,4383,16,Operational,2025
+INFRA_0061,Assam,Assam District 1,Dry Storage,406,3727,5,Planned,2020
+INFRA_0062,Assam,Assam District 2,Food Processing Unit,201,589,24,Planned,2026
+INFRA_0063,Assam,Assam District 3,Dry Storage,299,648,13,Under Construction,2025
+INFRA_0064,Assam,Assam District 4,Mega Food Park,357,2868,19,Planned,2024
+INFRA_0065,Assam,Assam District 5,Food Processing Unit,294,3123,4,Planned,2023
+INFRA_0066,Assam,Assam District 6,Food Processing Unit,254,552,16,Operational,2018
+INFRA_0067,Assam,Assam District 7,Mega Food Park,394,731,24,Under Construction,2026
+INFRA_0068,Assam,Assam District 8,Mega Food Park,328,2275,4,Under Construction,2020
+INFRA_0069,Assam,Assam District 9,Cold Storage,210,1744,11,Operational,2026
+INFRA_0070,Assam,Assam District 10,Food Processing Unit,493,4608,6,Under Construction,2023
+INFRA_0071,Assam,Assam District 11,Dry Storage,450,4072,13,Operational,2021
+INFRA_0072,Assam,Assam District 12,Cold Storage,295,4721,24,Operational,2020
+INFRA_0073,Assam,Assam District 13,Cold Storage,256,1317,8,Operational,2021
+INFRA_0074,Assam,Assam District 14,Cold Storage,81,769,19,Planned,2024
+INFRA_0075,Assam,Assam District 15,Cold Storage,465,3400,11,Operational,2022
+INFRA_0076,Assam,Assam District 16,Cold Storage,377,3381,23,Planned,2022
+INFRA_0077,Assam,Assam District 17,Mega Food Park,164,2562,12,Operational,2022
+INFRA_0078,Assam,Assam District 18,Warehouse,289,4615,25,Operational,2024
+INFRA_0079,Assam,Assam District 19,Warehouse,329,1729,15,Under Construction,2024
+INFRA_0080,Assam,Assam District 20,Cold Storage,168,1622,25,Operational,2021
+INFRA_0081,Assam,Assam District 21,Mega Food Park,412,552,2,Under Construction,2019
+INFRA_0082,Assam,Assam District 22,Dry Storage,89,1057,9,Planned,2025
+INFRA_0083,Assam,Assam District 23,Warehouse,123,1845,3,Operational,2026
+INFRA_0084,Assam,Assam District 24,Warehouse,496,103,23,Planned,2025
+INFRA_0085,Assam,Assam District 25,Food Processing Unit,297,1568,3,Under Construction,2020
+INFRA_0086,Assam,Assam District 26,Cold Storage,95,3839,15,Operational,2020
+INFRA_0087,Assam,Assam District 27,Mega Food Park,16,3257,5,Planned,2025
+INFRA_0088,Assam,Assam District 28,Mega Food Park,428,1183,8,Planned,2020
+INFRA_0089,Assam,Assam District 29,Dry Storage,175,1035,17,Operational,2022
+INFRA_0090,Assam,Assam District 30,Dry Storage,294,347,11,Planned,2020
+INFRA_0091,Bihar,Bihar District 1,Food Processing Unit,166,1775,9,Operational,2018
+INFRA_0092,Bihar,Bihar District 2,Warehouse,111,3698,13,Planned,2021
+INFRA_0093,Bihar,Bihar District 3,Dry Storage,212,4618,24,Planned,2021
+INFRA_0094,Bihar,Bihar District 4,Mega Food Park,213,4758,12,Operational,2019
+INFRA_0095,Bihar,Bihar District 5,Dry Storage,19,1674,6,Operational,2018
+INFRA_0096,Bihar,Bihar District 6,Cold Storage,309,2861,7,Under Construction,2024
+INFRA_0097,Bihar,Bihar District 7,Cold Storage,373,1928,17,Planned,2018
+INFRA_0098,Bihar,Bihar District 8,Cold Storage,458,3982,22,Operational,2023
+INFRA_0099,Bihar,Bihar District 9,Mega Food Park,417,1374,22,Planned,2019
+INFRA_0100,Bihar,Bihar District 10,Cold Storage,294,2014,23,Under Construction,2020
+INFRA_0101,Bihar,Bihar District 11,Mega Food Park,269,801,21,Operational,2022
+INFRA_0102,Bihar,Bihar District 12,Dry Storage,313,821,2,Under Construction,2020
+INFRA_0103,Bihar,Bihar District 13,Warehouse,142,3829,6,Planned,2024
+INFRA_0104,Bihar,Bihar District 14,Dry Storage,264,3338,5,Operational,2023
+INFRA_0105,Bihar,Bihar District 15,Warehouse,14,4748,7,Under Construction,2022
+INFRA_0106,Bihar,Bihar District 16,Food Processing Unit,125,3996,25,Operational,2022
+INFRA_0107,Bihar,Bihar District 17,Cold Storage,57,2072,15,Operational,2023
+INFRA_0108,Bihar,Bihar District 18,Warehouse,497,2043,17,Under Construction,2025
+INFRA_0109,Bihar,Bihar District 19,Warehouse,164,3675,12,Under Construction,2018
+INFRA_0110,Bihar,Bihar District 20,Food Processing Unit,119,3847,25,Operational,2023
+INFRA_0111,Bihar,Bihar District 21,Cold Storage,266,856,16,Planned,2026
+INFRA_0112,Bihar,Bihar District 22,Mega Food Park,232,3930,4,Planned,2018
+INFRA_0113,Bihar,Bihar District 23,Warehouse,258,2941,20,Operational,2020
+INFRA_0114,Bihar,Bihar District 24,Food Processing Unit,460,4747,18,Planned,2024
+INFRA_0115,Bihar,Bihar District 25,Mega Food Park,421,310,7,Operational,2024
+INFRA_0116,Bihar,Bihar District 26,Cold Storage,69,1835,13,Operational,2026
+INFRA_0117,Bihar,Bihar District 27,Mega Food Park,63,4401,16,Under Construction,2025
+INFRA_0118,Bihar,Bihar District 28,Mega Food Park,435,1353,13,Under Construction,2018
+INFRA_0119,Bihar,Bihar District 29,Food Processing Unit,43,3374,5,Operational,2020
+INFRA_0120,Bihar,Bihar District 30,Dry Storage,67,714,10,Planned,2025
+INFRA_0121,Chhattisgarh,Chhattisgarh District 1,Cold Storage,296,2728,10,Operational,2023
+INFRA_0122,Chhattisgarh,Chhattisgarh District 2,Food Processing Unit,392,3970,17,Under Construction,2018
+INFRA_0123,Chhattisgarh,Chhattisgarh District 3,Dry Storage,278,1261,14,Under Construction,2019
+INFRA_0124,Chhattisgarh,Chhattisgarh District 4,Warehouse,203,790,7,Planned,2020
+INFRA_0125,Chhattisgarh,Chhattisgarh District 5,Cold Storage,135,1078,25,Under Construction,2025
+INFRA_0126,Chhattisgarh,Chhattisgarh District 6,Warehouse,409,1420,12,Planned,2023
+INFRA_0127,Chhattisgarh,Chhattisgarh District 7,Cold Storage,151,289,6,Planned,2021
+INFRA_0128,Chhattisgarh,Chhattisgarh District 8,Food Processing Unit,204,3461,21,Planned,2024
+INFRA_0129,Chhattisgarh,Chhattisgarh District 9,Warehouse,448,1172,1,Planned,2025
+INFRA_0130,Chhattisgarh,Chhattisgarh District 10,Warehouse,264,1755,22,Under Construction,2026
+INFRA_0131,Chhattisgarh,Chhattisgarh District 11,Warehouse,191,2312,5,Planned,2022
+INFRA_0132,Chhattisgarh,Chhattisgarh District 12,Warehouse,422,1120,21,Under Construction,2019
+INFRA_0133,Chhattisgarh,Chhattisgarh District 13,Cold Storage,155,1416,15,Operational,2019
+INFRA_0134,Chhattisgarh,Chhattisgarh District 14,Cold Storage,296,2078,20,Under Construction,2022
+INFRA_0135,Chhattisgarh,Chhattisgarh District 15,Cold Storage,23,3896,5,Planned,2026
+INFRA_0136,Chhattisgarh,Chhattisgarh District 16,Warehouse,240,1083,6,Operational,2021
+INFRA_0137,Chhattisgarh,Chhattisgarh District 17,Cold Storage,104,4931,1,Operational,2023
+INFRA_0138,Chhattisgarh,Chhattisgarh District 18,Cold Storage,413,179,18,Planned,2026
+INFRA_0139,Chhattisgarh,Chhattisgarh District 19,Dry Storage,125,2992,13,Planned,2018
+INFRA_0140,Chhattisgarh,Chhattisgarh District 20,Warehouse,197,1999,6,Planned,2019
+INFRA_0141,Chhattisgarh,Chhattisgarh District 21,Food Processing Unit,424,2459,1,Operational,2021
+INFRA_0142,Chhattisgarh,Chhattisgarh District 22,Cold Storage,81,1013,16,Operational,2026
+INFRA_0143,Chhattisgarh,Chhattisgarh District 23,Warehouse,391,3220,4,Operational,2021
+INFRA_0144,Chhattisgarh,Chhattisgarh District 24,Mega Food Park,296,267,17,Operational,2018
+INFRA_0145,Chhattisgarh,Chhattisgarh District 25,Warehouse,356,93,10,Under Construction,2022
+INFRA_0146,Chhattisgarh,Chhattisgarh District 26,Cold Storage,86,1767,14,Operational,2019
+INFRA_0147,Chhattisgarh,Chhattisgarh District 27,Dry Storage,382,2918,8,Operational,2020
+INFRA_0148,Chhattisgarh,Chhattisgarh District 28,Food Processing Unit,64,2945,25,Under Construction,2022
+INFRA_0149,Chhattisgarh,Chhattisgarh District 29,Dry Storage,123,3167,17,Planned,2026
+INFRA_0150,Chhattisgarh,Chhattisgarh District 30,Mega Food Park,349,2686,4,Under Construction,2019
+INFRA_0151,Goa,Goa District 1,Food Processing Unit,305,1176,5,Planned,2024
+INFRA_0152,Goa,Goa District 2,Mega Food Park,107,2210,16,Planned,2024
+INFRA_0153,Goa,Goa District 3,Warehouse,156,2408,25,Under Construction,2022
+INFRA_0154,Goa,Goa District 4,Dry Storage,311,632,20,Planned,2020
+INFRA_0155,Goa,Goa District 5,Dry Storage,69,4791,13,Under Construction,2025
+INFRA_0156,Goa,Goa District 6,Food Processing Unit,499,3579,2,Operational,2019
+INFRA_0157,Goa,Goa District 7,Food Processing Unit,449,1919,23,Planned,2020
+INFRA_0158,Goa,Goa District 8,Mega Food Park,64,990,17,Under Construction,2022
+INFRA_0159,Goa,Goa District 9,Cold Storage,251,1233,20,Planned,2021
+INFRA_0160,Goa,Goa District 10,Food Processing Unit,103,1853,7,Under Construction,2025
+INFRA_0161,Goa,Goa District 11,Cold Storage,230,3036,6,Operational,2022
+INFRA_0162,Goa,Goa District 12,Dry Storage,230,814,22,Operational,2026
+INFRA_0163,Goa,Goa District 13,Mega Food Park,394,3618,1,Operational,2024
+INFRA_0164,Goa,Goa District 14,Cold Storage,475,300,24,Under Construction,2021
+INFRA_0165,Goa,Goa District 15,Cold Storage,424,3780,14,Planned,2025
+INFRA_0166,Goa,Goa District 16,Dry Storage,197,1491,10,Operational,2021
+INFRA_0167,Goa,Goa District 17,Dry Storage,66,3995,9,Under Construction,2020
+INFRA_0168,Goa,Goa District 18,Food Processing Unit,33,4064,11,Under Construction,2021
+INFRA_0169,Goa,Goa District 19,Food Processing Unit,386,3684,21,Under Construction,2026
+INFRA_0170,Goa,Goa District 20,Cold Storage,71,4769,19,Planned,2021
+INFRA_0171,Goa,Goa District 21,Dry Storage,136,1871,17,Under Construction,2018
+INFRA_0172,Goa,Goa District 22,Dry Storage,373,3978,15,Planned,2021
+INFRA_0173,Goa,Goa District 23,Dry Storage,281,3739,4,Under Construction,2019
+INFRA_0174,Goa,Goa District 24,Food Processing Unit,117,4755,16,Under Construction,2024
+INFRA_0175,Goa,Goa District 25,Food Processing Unit,184,4720,9,Planned,2022
+INFRA_0176,Goa,Goa District 26,Warehouse,253,4028,11,Operational,2026
+INFRA_0177,Goa,Goa District 27,Warehouse,344,2347,23,Operational,2018
+INFRA_0178,Goa,Goa District 28,Food Processing Unit,207,1510,13,Operational,2026
+INFRA_0179,Goa,Goa District 29,Food Processing Unit,374,3697,13,Planned,2019
+INFRA_0180,Goa,Goa District 30,Cold Storage,385,2271,14,Under Construction,2020
+INFRA_0181,Gujarat,Gujarat District 1,Dry Storage,97,3444,21,Planned,2021
+INFRA_0182,Gujarat,Gujarat District 2,Mega Food Park,268,3801,1,Operational,2021
+INFRA_0183,Gujarat,Gujarat District 3,Warehouse,102,160,11,Under Construction,2023
+INFRA_0184,Gujarat,Gujarat District 4,Cold Storage,392,4033,24,Planned,2018
+INFRA_0185,Gujarat,Gujarat District 5,Mega Food Park,197,1211,9,Under Construction,2025
+INFRA_0186,Gujarat,Gujarat District 6,Food Processing Unit,92,1775,13,Operational,2023
+INFRA_0187,Gujarat,Gujarat District 7,Dry Storage,466,692,19,Operational,2023
+INFRA_0188,Gujarat,Gujarat District 8,Cold Storage,267,4959,8,Planned,2026
+INFRA_0189,Gujarat,Gujarat District 9,Warehouse,269,2738,19,Planned,2021
+INFRA_0190,Gujarat,Gujarat District 10,Dry Storage,86,4279,18,Planned,2023
+INFRA_0191,Gujarat,Gujarat District 11,Warehouse,210,1469,15,Planned,2018
+INFRA_0192,Gujarat,Gujarat District 12,Cold Storage,130,2637,1,Under Construction,2020
+INFRA_0193,Gujarat,Gujarat District 13,Food Processing Unit,135,3815,2,Operational,2026
+INFRA_0194,Gujarat,Gujarat District 14,Cold Storage,349,131,16,Operational,2020
+INFRA_0195,Gujarat,Gujarat District 15,Warehouse,328,1587,20,Under Construction,2020
+INFRA_0196,Gujarat,Gujarat District 16,Dry Storage,485,2506,16,Under Construction,2022
+INFRA_0197,Gujarat,Gujarat District 17,Food Processing Unit,438,2422,1,Planned,2026
+INFRA_0198,Gujarat,Gujarat District 18,Food Processing Unit,169,3457,13,Operational,2019
+INFRA_0199,Gujarat,Gujarat District 19,Cold Storage,147,2371,25,Under Construction,2021
+INFRA_0200,Gujarat,Gujarat District 20,Food Processing Unit,354,3572,17,Operational,2023
+INFRA_0201,Gujarat,Gujarat District 21,Food Processing Unit,319,827,5,Operational,2021
+INFRA_0202,Gujarat,Gujarat District 22,Mega Food Park,234,420,14,Operational,2020
+INFRA_0203,Gujarat,Gujarat District 23,Dry Storage,394,4138,22,Planned,2025
+INFRA_0204,Gujarat,Gujarat District 24,Cold Storage,487,2722,19,Planned,2019
+INFRA_0205,Gujarat,Gujarat District 25,Dry Storage,57,3111,2,Planned,2021
+INFRA_0206,Gujarat,Gujarat District 26,Dry Storage,236,3181,14,Under Construction,2022
+INFRA_0207,Gujarat,Gujarat District 27,Dry Storage,447,2005,11,Operational,2023
+INFRA_0208,Gujarat,Gujarat District 28,Cold Storage,405,4674,9,Operational,2018
+INFRA_0209,Gujarat,Gujarat District 29,Warehouse,115,2989,24,Under Construction,2018
+INFRA_0210,Gujarat,Gujarat District 30,Dry Storage,33,1637,15,Planned,2026
+INFRA_0211,Haryana,Haryana District 1,Warehouse,60,1920,17,Under Construction,2022
+INFRA_0212,Haryana,Haryana District 2,Mega Food Park,296,1871,3,Operational,2019
+INFRA_0213,Haryana,Haryana District 3,Food Processing Unit,432,2294,14,Planned,2022
+INFRA_0214,Haryana,Haryana District 4,Warehouse,304,3111,8,Operational,2024
+INFRA_0215,Haryana,Haryana District 5,Warehouse,131,1571,20,Under Construction,2026
+INFRA_0216,Haryana,Haryana District 6,Cold Storage,169,4223,9,Under Construction,2024
+INFRA_0217,Haryana,Haryana District 7,Dry Storage,41,2265,17,Under Construction,2020
+INFRA_0218,Haryana,Haryana District 8,Food Processing Unit,119,986,14,Under Construction,2021
+INFRA_0219,Haryana,Haryana District 9,Cold Storage,234,3018,24,Planned,2019
+INFRA_0220,Haryana,Haryana District 10,Dry Storage,90,2998,8,Planned,2018
+INFRA_0221,Haryana,Haryana District 11,Cold Storage,458,3412,3,Operational,2021
+INFRA_0222,Haryana,Haryana District 12,Food Processing Unit,288,1389,1,Operational,2020
+INFRA_0223,Haryana,Haryana District 13,Mega Food Park,243,303,17,Operational,2021
+INFRA_0224,Haryana,Haryana District 14,Warehouse,451,2832,20,Operational,2023
+INFRA_0225,Haryana,Haryana District 15,Mega Food Park,174,960,17,Planned,2018
+INFRA_0226,Haryana,Haryana District 16,Dry Storage,408,2617,20,Operational,2018
+INFRA_0227,Haryana,Haryana District 17,Mega Food Park,106,212,3,Planned,2020
+INFRA_0228,Haryana,Haryana District 18,Cold Storage,91,2835,6,Planned,2019
+INFRA_0229,Haryana,Haryana District 19,Dry Storage,33,1035,23,Operational,2020
+INFRA_0230,Haryana,Haryana District 20,Mega Food Park,50,2092,12,Planned,2022
+INFRA_0231,Haryana,Haryana District 21,Food Processing Unit,380,2034,5,Planned,2025
+INFRA_0232,Haryana,Haryana District 22,Mega Food Park,446,591,8,Under Construction,2018
+INFRA_0233,Haryana,Haryana District 23,Warehouse,408,4592,15,Under Construction,2024
+INFRA_0234,Haryana,Haryana District 24,Cold Storage,458,3171,25,Planned,2025
+INFRA_0235,Haryana,Haryana District 25,Mega Food Park,133,4628,18,Planned,2025
+INFRA_0236,Haryana,Haryana District 26,Warehouse,210,1060,6,Planned,2023
+INFRA_0237,Haryana,Haryana District 27,Cold Storage,74,3633,13,Under Construction,2024
+INFRA_0238,Haryana,Haryana District 28,Warehouse,94,3169,16,Under Construction,2018
+INFRA_0239,Haryana,Haryana District 29,Warehouse,455,4579,23,Planned,2018
+INFRA_0240,Haryana,Haryana District 30,Cold Storage,82,2009,21,Planned,2024
+INFRA_0241,Himachal Pradesh,Himachal Pradesh District 1,Dry Storage,430,2628,8,Under Construction,2026
+INFRA_0242,Himachal Pradesh,Himachal Pradesh District 2,Food Processing Unit,101,3046,24,Operational,2026
+INFRA_0243,Himachal Pradesh,Himachal Pradesh District 3,Warehouse,210,1145,9,Under Construction,2022
+INFRA_0244,Himachal Pradesh,Himachal Pradesh District 4,Warehouse,497,1096,2,Under Construction,2026
+INFRA_0245,Himachal Pradesh,Himachal Pradesh District 5,Cold Storage,377,4980,19,Operational,2019
+INFRA_0246,Himachal Pradesh,Himachal Pradesh District 6,Dry Storage,216,605,19,Under Construction,2018
+INFRA_0247,Himachal Pradesh,Himachal Pradesh District 7,Warehouse,260,1235,16,Operational,2020
+INFRA_0248,Himachal Pradesh,Himachal Pradesh District 8,Warehouse,94,3094,19,Operational,2022
+INFRA_0249,Himachal Pradesh,Himachal Pradesh District 9,Cold Storage,182,4242,8,Operational,2018
+INFRA_0250,Himachal Pradesh,Himachal Pradesh District 10,Cold Storage,473,1915,3,Under Construction,2019
+INFRA_0251,Himachal Pradesh,Himachal Pradesh District 11,Mega Food Park,222,4159,15,Under Construction,2023
+INFRA_0252,Himachal Pradesh,Himachal Pradesh District 12,Cold Storage,168,2889,18,Operational,2023
+INFRA_0253,Himachal Pradesh,Himachal Pradesh District 13,Dry Storage,203,1129,7,Under Construction,2024
+INFRA_0254,Himachal Pradesh,Himachal Pradesh District 14,Mega Food Park,236,176,25,Planned,2025
+INFRA_0255,Himachal Pradesh,Himachal Pradesh District 15,Warehouse,276,4014,13,Under Construction,2023
+INFRA_0256,Himachal Pradesh,Himachal Pradesh District 16,Dry Storage,429,1450,12,Planned,2019
+INFRA_0257,Himachal Pradesh,Himachal Pradesh District 17,Mega Food Park,420,2511,20,Under Construction,2021
+INFRA_0258,Himachal Pradesh,Himachal Pradesh District 18,Warehouse,131,2786,19,Planned,2020
+INFRA_0259,Himachal Pradesh,Himachal Pradesh District 19,Cold Storage,107,4116,17,Under Construction,2020
+INFRA_0260,Himachal Pradesh,Himachal Pradesh District 20,Warehouse,317,1031,12,Operational,2024
+INFRA_0261,Himachal Pradesh,Himachal Pradesh District 21,Food Processing Unit,330,4299,19,Planned,2019
+INFRA_0262,Himachal Pradesh,Himachal Pradesh District 22,Food Processing Unit,171,1000,8,Under Construction,2022
+INFRA_0263,Himachal Pradesh,Himachal Pradesh District 23,Food Processing Unit,84,1792,24,Under Construction,2023
+INFRA_0264,Himachal Pradesh,Himachal Pradesh District 24,Warehouse,352,426,21,Under Construction,2022
+INFRA_0265,Himachal Pradesh,Himachal Pradesh District 25,Warehouse,254,2801,23,Operational,2024
+INFRA_0266,Himachal Pradesh,Himachal Pradesh District 26,Food Processing Unit,452,1192,10,Under Construction,2018
+INFRA_0267,Himachal Pradesh,Himachal Pradesh District 27,Mega Food Park,216,2623,1,Operational,2018
+INFRA_0268,Himachal Pradesh,Himachal Pradesh District 28,Food Processing Unit,39,3446,5,Operational,2024
+INFRA_0269,Himachal Pradesh,Himachal Pradesh District 29,Food Processing Unit,289,3592,1,Planned,2020
+INFRA_0270,Himachal Pradesh,Himachal Pradesh District 30,Mega Food Park,218,203,21,Planned,2026
+INFRA_0271,Jharkhand,Jharkhand District 1,Food Processing Unit,462,3759,15,Under Construction,2025
+INFRA_0272,Jharkhand,Jharkhand District 2,Food Processing Unit,367,1290,6,Under Construction,2026
+INFRA_0273,Jharkhand,Jharkhand District 3,Dry Storage,496,1213,19,Operational,2021
+INFRA_0274,Jharkhand,Jharkhand District 4,Dry Storage,436,3837,17,Planned,2023
+INFRA_0275,Jharkhand,Jharkhand District 5,Food Processing Unit,266,4745,21,Planned,2025
+INFRA_0276,Jharkhand,Jharkhand District 6,Food Processing Unit,20,4291,8,Operational,2018
+INFRA_0277,Jharkhand,Jharkhand District 7,Warehouse,243,2692,1,Operational,2018
+INFRA_0278,Jharkhand,Jharkhand District 8,Food Processing Unit,224,2658,16,Planned,2021
+INFRA_0279,Jharkhand,Jharkhand District 9,Mega Food Park,293,3065,3,Operational,2021
+INFRA_0280,Jharkhand,Jharkhand District 10,Dry Storage,193,3102,13,Planned,2020
+INFRA_0281,Jharkhand,Jharkhand District 11,Dry Storage,453,4966,10,Operational,2024
+INFRA_0282,Jharkhand,Jharkhand District 12,Food Processing Unit,209,3149,21,Operational,2020
+INFRA_0283,Jharkhand,Jharkhand District 13,Cold Storage,79,3776,1,Under Construction,2026
+INFRA_0284,Jharkhand,Jharkhand District 14,Dry Storage,167,4429,13,Operational,2019
+INFRA_0285,Jharkhand,Jharkhand District 15,Warehouse,157,3662,16,Under Construction,2024
+INFRA_0286,Jharkhand,Jharkhand District 16,Mega Food Park,323,551,6,Planned,2021
+INFRA_0287,Jharkhand,Jharkhand District 17,Dry Storage,193,4952,20,Under Construction,2025
+INFRA_0288,Jharkhand,Jharkhand District 18,Mega Food Park,216,4623,1,Operational,2020
+INFRA_0289,Jharkhand,Jharkhand District 19,Cold Storage,348,3199,17,Under Construction,2019
+INFRA_0290,Jharkhand,Jharkhand District 20,Mega Food Park,489,4488,20,Planned,2018
+INFRA_0291,Jharkhand,Jharkhand District 21,Cold Storage,270,4805,19,Under Construction,2021
+INFRA_0292,Jharkhand,Jharkhand District 22,Dry Storage,234,4204,1,Planned,2024
+INFRA_0293,Jharkhand,Jharkhand District 23,Mega Food Park,55,2180,2,Planned,2020
+INFRA_0294,Jharkhand,Jharkhand District 24,Dry Storage,59,4146,17,Under Construction,2019
+INFRA_0295,Jharkhand,Jharkhand District 25,Cold Storage,20,597,12,Planned,2019
+INFRA_0296,Jharkhand,Jharkhand District 26,Cold Storage,466,3612,4,Operational,2024
+INFRA_0297,Jharkhand,Jharkhand District 27,Food Processing Unit,414,146,13,Operational,2021
+INFRA_0298,Jharkhand,Jharkhand District 28,Cold Storage,371,501,21,Planned,2019
+INFRA_0299,Jharkhand,Jharkhand District 29,Mega Food Park,436,378,14,Planned,2020
+INFRA_0300,Jharkhand,Jharkhand District 30,Warehouse,384,4328,7,Under Construction,2026
+INFRA_0301,Karnataka,Karnataka District 1,Dry Storage,349,3585,24,Under Construction,2020
+INFRA_0302,Karnataka,Karnataka District 2,Dry Storage,120,4511,18,Planned,2020
+INFRA_0303,Karnataka,Karnataka District 3,Food Processing Unit,55,2197,24,Planned,2023
+INFRA_0304,Karnataka,Karnataka District 4,Food Processing Unit,41,3244,23,Operational,2022
+INFRA_0305,Karnataka,Karnataka District 5,Cold Storage,72,257,14,Under Construction,2021
+INFRA_0306,Karnataka,Karnataka District 6,Dry Storage,467,3833,10,Operational,2018
+INFRA_0307,Karnataka,Karnataka District 7,Dry Storage,46,2668,23,Planned,2023
+INFRA_0308,Karnataka,Karnataka District 8,Dry Storage,393,4456,21,Planned,2018
+INFRA_0309,Karnataka,Karnataka District 9,Mega Food Park,212,1459,14,Operational,2022
+INFRA_0310,Karnataka,Karnataka District 10,Warehouse,206,1811,13,Under Construction,2018
+INFRA_0311,Karnataka,Karnataka District 11,Food Processing Unit,271,3452,8,Planned,2025
+INFRA_0312,Karnataka,Karnataka District 12,Dry Storage,121,1859,16,Planned,2025
+INFRA_0313,Karnataka,Karnataka District 13,Food Processing Unit,77,1288,6,Planned,2019
+INFRA_0314,Karnataka,Karnataka District 14,Cold Storage,306,112,13,Under Construction,2024
+INFRA_0315,Karnataka,Karnataka District 15,Dry Storage,42,169,5,Under Construction,2026
+INFRA_0316,Karnataka,Karnataka District 16,Mega Food Park,169,3431,4,Operational,2020
+INFRA_0317,Karnataka,Karnataka District 17,Food Processing Unit,331,4484,23,Planned,2019
+INFRA_0318,Karnataka,Karnataka District 18,Dry Storage,470,2511,12,Planned,2024
+INFRA_0319,Karnataka,Karnataka District 19,Warehouse,353,3260,20,Planned,2021
+INFRA_0320,Karnataka,Karnataka District 20,Mega Food Park,422,4136,17,Operational,2023
+INFRA_0321,Karnataka,Karnataka District 21,Cold Storage,462,147,3,Operational,2024
+INFRA_0322,Karnataka,Karnataka District 22,Cold Storage,355,467,22,Planned,2026
+INFRA_0323,Karnataka,Karnataka District 23,Cold Storage,274,4158,2,Planned,2026
+INFRA_0324,Karnataka,Karnataka District 24,Mega Food Park,210,3273,11,Under Construction,2023
+INFRA_0325,Karnataka,Karnataka District 25,Dry Storage,182,2426,3,Operational,2021
+INFRA_0326,Karnataka,Karnataka District 26,Warehouse,480,1069,4,Operational,2024
+INFRA_0327,Karnataka,Karnataka District 27,Food Processing Unit,391,2503,15,Planned,2025
+INFRA_0328,Karnataka,Karnataka District 28,Cold Storage,156,1852,18,Under Construction,2018
+INFRA_0329,Karnataka,Karnataka District 29,Dry Storage,80,2866,7,Operational,2024
+INFRA_0330,Karnataka,Karnataka District 30,Cold Storage,428,1018,15,Planned,2022
+INFRA_0331,Kerala,Kerala District 1,Cold Storage,462,1655,16,Operational,2020
+INFRA_0332,Kerala,Kerala District 2,Warehouse,64,546,20,Planned,2026
+INFRA_0333,Kerala,Kerala District 3,Mega Food Park,189,2249,9,Planned,2023
+INFRA_0334,Kerala,Kerala District 4,Dry Storage,196,4922,4,Planned,2020
+INFRA_0335,Kerala,Kerala District 5,Warehouse,63,988,1,Under Construction,2021
+INFRA_0336,Kerala,Kerala District 6,Dry Storage,49,1515,25,Operational,2018
+INFRA_0337,Kerala,Kerala District 7,Warehouse,270,2335,3,Operational,2024
+INFRA_0338,Kerala,Kerala District 8,Food Processing Unit,309,2639,4,Under Construction,2018
+INFRA_0339,Kerala,Kerala District 9,Dry Storage,333,768,4,Planned,2026
+INFRA_0340,Kerala,Kerala District 10,Dry Storage,360,1962,10,Operational,2025
+INFRA_0341,Kerala,Kerala District 11,Cold Storage,39,679,10,Operational,2023
+INFRA_0342,Kerala,Kerala District 12,Dry Storage,176,1204,6,Planned,2022
+INFRA_0343,Kerala,Kerala District 13,Mega Food Park,441,642,25,Under Construction,2025
+INFRA_0344,Kerala,Kerala District 14,Food Processing Unit,473,4148,23,Under Construction,2024
+INFRA_0345,Kerala,Kerala District 15,Dry Storage,342,594,17,Under Construction,2024
+INFRA_0346,Kerala,Kerala District 16,Mega Food Park,19,4999,24,Operational,2025
+INFRA_0347,Kerala,Kerala District 17,Mega Food Park,472,4351,18,Planned,2018
+INFRA_0348,Kerala,Kerala District 18,Food Processing Unit,70,3517,1,Operational,2026
+INFRA_0349,Kerala,Kerala District 19,Mega Food Park,145,1508,25,Planned,2023
+INFRA_0350,Kerala,Kerala District 20,Dry Storage,246,1593,23,Planned,2019
+INFRA_0351,Kerala,Kerala District 21,Warehouse,27,865,13,Under Construction,2026
+INFRA_0352,Kerala,Kerala District 22,Mega Food Park,215,1313,4,Planned,2025
+INFRA_0353,Kerala,Kerala District 23,Dry Storage,431,3682,7,Planned,2019
+INFRA_0354,Kerala,Kerala District 24,Warehouse,446,486,6,Operational,2022
+INFRA_0355,Kerala,Kerala District 25,Warehouse,491,2793,14,Under Construction,2020
+INFRA_0356,Kerala,Kerala District 26,Cold Storage,494,3323,20,Operational,2025
+INFRA_0357,Kerala,Kerala District 27,Cold Storage,496,891,10,Operational,2018
+INFRA_0358,Kerala,Kerala District 28,Dry Storage,260,3701,3,Operational,2023
+INFRA_0359,Kerala,Kerala District 29,Cold Storage,150,3346,17,Operational,2023
+INFRA_0360,Kerala,Kerala District 30,Dry Storage,466,2838,10,Under Construction,2026
+INFRA_0361,Madhya Pradesh,Madhya Pradesh District 1,Warehouse,46,590,23,Under Construction,2022
+INFRA_0362,Madhya Pradesh,Madhya Pradesh District 2,Dry Storage,348,2321,21,Planned,2021
+INFRA_0363,Madhya Pradesh,Madhya Pradesh District 3,Food Processing Unit,29,2005,10,Planned,2024
+INFRA_0364,Madhya Pradesh,Madhya Pradesh District 4,Food Processing Unit,463,3144,15,Under Construction,2026
+INFRA_0365,Madhya Pradesh,Madhya Pradesh District 5,Dry Storage,84,4154,10,Planned,2025
+INFRA_0366,Madhya Pradesh,Madhya Pradesh District 6,Warehouse,22,4304,10,Under Construction,2025
+INFRA_0367,Madhya Pradesh,Madhya Pradesh District 7,Warehouse,276,2583,17,Planned,2026
+INFRA_0368,Madhya Pradesh,Madhya Pradesh District 8,Warehouse,421,4589,23,Under Construction,2019
+INFRA_0369,Madhya Pradesh,Madhya Pradesh District 9,Cold Storage,178,3108,17,Under Construction,2026
+INFRA_0370,Madhya Pradesh,Madhya Pradesh District 10,Dry Storage,332,2034,13,Under Construction,2022
+INFRA_0371,Madhya Pradesh,Madhya Pradesh District 11,Mega Food Park,46,2008,5,Operational,2026
+INFRA_0372,Madhya Pradesh,Madhya Pradesh District 12,Food Processing Unit,336,3551,10,Planned,2025
+INFRA_0373,Madhya Pradesh,Madhya Pradesh District 13,Food Processing Unit,291,462,13,Operational,2023
+INFRA_0374,Madhya Pradesh,Madhya Pradesh District 14,Food Processing Unit,169,1401,15,Operational,2021
+INFRA_0375,Madhya Pradesh,Madhya Pradesh District 15,Food Processing Unit,67,1963,12,Under Construction,2018
+INFRA_0376,Madhya Pradesh,Madhya Pradesh District 16,Warehouse,15,1283,13,Planned,2018
+INFRA_0377,Madhya Pradesh,Madhya Pradesh District 17,Mega Food Park,377,2831,23,Planned,2018
+INFRA_0378,Madhya Pradesh,Madhya Pradesh District 18,Dry Storage,313,1133,2,Operational,2024
+INFRA_0379,Madhya Pradesh,Madhya Pradesh District 19,Mega Food Park,432,4417,10,Planned,2026
+INFRA_0380,Madhya Pradesh,Madhya Pradesh District 20,Warehouse,369,246,10,Under Construction,2019
+INFRA_0381,Madhya Pradesh,Madhya Pradesh District 21,Dry Storage,44,2370,5,Under Construction,2026
+INFRA_0382,Madhya Pradesh,Madhya Pradesh District 22,Mega Food Park,148,858,11,Operational,2021
+INFRA_0383,Madhya Pradesh,Madhya Pradesh District 23,Warehouse,442,3250,24,Under Construction,2019
+INFRA_0384,Madhya Pradesh,Madhya Pradesh District 24,Cold Storage,55,1067,21,Under Construction,2025
+INFRA_0385,Madhya Pradesh,Madhya Pradesh District 25,Cold Storage,325,1378,16,Operational,2023
+INFRA_0386,Madhya Pradesh,Madhya Pradesh District 26,Mega Food Park,250,4176,24,Under Construction,2023
+INFRA_0387,Madhya Pradesh,Madhya Pradesh District 27,Food Processing Unit,351,3856,18,Planned,2018
+INFRA_0388,Madhya Pradesh,Madhya Pradesh District 28,Mega Food Park,146,537,23,Operational,2021
+INFRA_0389,Madhya Pradesh,Madhya Pradesh District 29,Dry Storage,429,2602,7,Planned,2020
+INFRA_0390,Madhya Pradesh,Madhya Pradesh District 30,Warehouse,40,2023,7,Planned,2021
+INFRA_0391,Maharashtra,Maharashtra District 1,Dry Storage,325,1205,12,Operational,2026
+INFRA_0392,Maharashtra,Maharashtra District 2,Food Processing Unit,110,3723,10,Planned,2024
+INFRA_0393,Maharashtra,Maharashtra District 3,Warehouse,55,4194,25,Planned,2019
+INFRA_0394,Maharashtra,Maharashtra District 4,Cold Storage,278,4539,9,Operational,2026
+INFRA_0395,Maharashtra,Maharashtra District 5,Mega Food Park,216,4270,11,Operational,2022
+INFRA_0396,Maharashtra,Maharashtra District 6,Mega Food Park,366,3363,11,Operational,2018
+INFRA_0397,Maharashtra,Maharashtra District 7,Dry Storage,491,4700,1,Operational,2019
+INFRA_0398,Maharashtra,Maharashtra District 8,Warehouse,206,4921,15,Operational,2022
+INFRA_0399,Maharashtra,Maharashtra District 9,Food Processing Unit,463,965,13,Operational,2021
+INFRA_0400,Maharashtra,Maharashtra District 10,Mega Food Park,294,2926,25,Planned,2019
+INFRA_0401,Maharashtra,Maharashtra District 11,Food Processing Unit,372,4300,2,Operational,2023
+INFRA_0402,Maharashtra,Maharashtra District 12,Mega Food Park,360,4730,19,Operational,2023
+INFRA_0403,Maharashtra,Maharashtra District 13,Food Processing Unit,22,686,17,Planned,2024
+INFRA_0404,Maharashtra,Maharashtra District 14,Food Processing Unit,123,1631,19,Under Construction,2025
+INFRA_0405,Maharashtra,Maharashtra District 15,Mega Food Park,106,4865,22,Under Construction,2018
+INFRA_0406,Maharashtra,Maharashtra District 16,Cold Storage,169,3994,3,Planned,2021
+INFRA_0407,Maharashtra,Maharashtra District 17,Food Processing Unit,288,2081,12,Operational,2026
+INFRA_0408,Maharashtra,Maharashtra District 18,Warehouse,337,2000,17,Operational,2026
+INFRA_0409,Maharashtra,Maharashtra District 19,Mega Food Park,23,865,5,Under Construction,2023
+INFRA_0410,Maharashtra,Maharashtra District 20,Cold Storage,79,3168,2,Operational,2026
+INFRA_0411,Maharashtra,Maharashtra District 21,Warehouse,271,4361,10,Operational,2023
+INFRA_0412,Maharashtra,Maharashtra District 22,Warehouse,276,4180,20,Under Construction,2022
+INFRA_0413,Maharashtra,Maharashtra District 23,Food Processing Unit,173,4642,6,Operational,2019
+INFRA_0414,Maharashtra,Maharashtra District 24,Cold Storage,89,3576,17,Planned,2026
+INFRA_0415,Maharashtra,Maharashtra District 25,Cold Storage,136,1161,9,Under Construction,2018
+INFRA_0416,Maharashtra,Maharashtra District 26,Mega Food Park,246,2420,16,Operational,2018
+INFRA_0417,Maharashtra,Maharashtra District 27,Cold Storage,323,1274,22,Planned,2020
+INFRA_0418,Maharashtra,Maharashtra District 28,Dry Storage,390,2142,1,Operational,2026
+INFRA_0419,Maharashtra,Maharashtra District 29,Mega Food Park,368,2872,25,Under Construction,2022
+INFRA_0420,Maharashtra,Maharashtra District 30,Mega Food Park,26,345,19,Under Construction,2026
+INFRA_0421,Manipur,Manipur District 1,Cold Storage,144,3348,3,Planned,2024
+INFRA_0422,Manipur,Manipur District 2,Dry Storage,211,2437,11,Under Construction,2018
+INFRA_0423,Manipur,Manipur District 3,Dry Storage,272,2826,20,Operational,2018
+INFRA_0424,Manipur,Manipur District 4,Warehouse,423,4861,16,Planned,2018
+INFRA_0425,Manipur,Manipur District 5,Food Processing Unit,264,2126,7,Under Construction,2020
+INFRA_0426,Manipur,Manipur District 6,Dry Storage,317,3274,19,Under Construction,2026
+INFRA_0427,Manipur,Manipur District 7,Mega Food Park,467,2799,4,Under Construction,2022
+INFRA_0428,Manipur,Manipur District 8,Food Processing Unit,343,2301,9,Planned,2026
+INFRA_0429,Manipur,Manipur District 9,Food Processing Unit,417,4911,5,Under Construction,2026
+INFRA_0430,Manipur,Manipur District 10,Mega Food Park,167,3881,25,Planned,2026
+INFRA_0431,Manipur,Manipur District 11,Mega Food Park,433,3234,5,Under Construction,2020
+INFRA_0432,Manipur,Manipur District 12,Dry Storage,53,3123,3,Under Construction,2025
+INFRA_0433,Manipur,Manipur District 13,Dry Storage,274,3466,3,Planned,2021
+INFRA_0434,Manipur,Manipur District 14,Cold Storage,183,4077,18,Planned,2019
+INFRA_0435,Manipur,Manipur District 15,Food Processing Unit,208,4668,17,Operational,2018
+INFRA_0436,Manipur,Manipur District 16,Dry Storage,288,1018,15,Planned,2018
+INFRA_0437,Manipur,Manipur District 17,Cold Storage,139,2286,23,Operational,2026
+INFRA_0438,Manipur,Manipur District 18,Warehouse,378,4858,13,Operational,2026
+INFRA_0439,Manipur,Manipur District 19,Cold Storage,145,773,3,Planned,2026
+INFRA_0440,Manipur,Manipur District 20,Dry Storage,162,2762,19,Planned,2023
+INFRA_0441,Manipur,Manipur District 21,Warehouse,459,3614,20,Under Construction,2023
+INFRA_0442,Manipur,Manipur District 22,Warehouse,418,145,20,Operational,2019
+INFRA_0443,Manipur,Manipur District 23,Warehouse,336,3145,4,Planned,2022
+INFRA_0444,Manipur,Manipur District 24,Food Processing Unit,404,3623,24,Planned,2023
+INFRA_0445,Manipur,Manipur District 25,Cold Storage,37,594,4,Under Construction,2022
+INFRA_0446,Manipur,Manipur District 26,Warehouse,289,3117,10,Planned,2018
+INFRA_0447,Manipur,Manipur District 27,Warehouse,308,1357,11,Under Construction,2022
+INFRA_0448,Manipur,Manipur District 28,Food Processing Unit,289,1121,2,Planned,2018
+INFRA_0449,Manipur,Manipur District 29,Food Processing Unit,45,3635,6,Planned,2018
+INFRA_0450,Manipur,Manipur District 30,Dry Storage,74,2958,15,Planned,2019
+INFRA_0451,Meghalaya,Meghalaya District 1,Warehouse,34,5000,22,Under Construction,2020
+INFRA_0452,Meghalaya,Meghalaya District 2,Warehouse,56,3124,2,Operational,2020
+INFRA_0453,Meghalaya,Meghalaya District 3,Warehouse,221,980,3,Planned,2020
+INFRA_0454,Meghalaya,Meghalaya District 4,Mega Food Park,135,4164,4,Operational,2020
+INFRA_0455,Meghalaya,Meghalaya District 5,Mega Food Park,243,1833,6,Operational,2026
+INFRA_0456,Meghalaya,Meghalaya District 6,Mega Food Park,131,308,7,Under Construction,2020
+INFRA_0457,Meghalaya,Meghalaya District 7,Mega Food Park,93,98,15,Operational,2019
+INFRA_0458,Meghalaya,Meghalaya District 8,Cold Storage,59,1819,10,Operational,2022
+INFRA_0459,Meghalaya,Meghalaya District 9,Food Processing Unit,427,601,8,Planned,2024
+INFRA_0460,Meghalaya,Meghalaya District 10,Cold Storage,256,2326,8,Under Construction,2024
+INFRA_0461,Meghalaya,Meghalaya District 11,Mega Food Park,263,1199,10,Under Construction,2025
+INFRA_0462,Meghalaya,Meghalaya District 12,Warehouse,143,2045,19,Planned,2026
+INFRA_0463,Meghalaya,Meghalaya District 13,Cold Storage,283,2911,20,Planned,2025
+INFRA_0464,Meghalaya,Meghalaya District 14,Cold Storage,397,4577,25,Planned,2019
+INFRA_0465,Meghalaya,Meghalaya District 15,Mega Food Park,88,3515,5,Under Construction,2022
+INFRA_0466,Meghalaya,Meghalaya District 16,Warehouse,259,4182,4,Under Construction,2024
+INFRA_0467,Meghalaya,Meghalaya District 17,Dry Storage,244,2106,23,Under Construction,2022
+INFRA_0468,Meghalaya,Meghalaya District 18,Warehouse,500,1594,25,Planned,2020
+INFRA_0469,Meghalaya,Meghalaya District 19,Warehouse,232,129,25,Operational,2018
+INFRA_0470,Meghalaya,Meghalaya District 20,Dry Storage,429,2805,15,Under Construction,2020
+INFRA_0471,Meghalaya,Meghalaya District 21,Dry Storage,422,3148,10,Under Construction,2018
+INFRA_0472,Meghalaya,Meghalaya District 22,Cold Storage,416,3550,14,Operational,2020
+INFRA_0473,Meghalaya,Meghalaya District 23,Food Processing Unit,180,1023,9,Under Construction,2021
+INFRA_0474,Meghalaya,Meghalaya District 24,Mega Food Park,176,3637,20,Under Construction,2022
+INFRA_0475,Meghalaya,Meghalaya District 25,Mega Food Park,360,629,12,Planned,2023
+INFRA_0476,Meghalaya,Meghalaya District 26,Dry Storage,202,89,21,Operational,2018
+INFRA_0477,Meghalaya,Meghalaya District 27,Mega Food Park,286,4169,11,Under Construction,2020
+INFRA_0478,Meghalaya,Meghalaya District 28,Food Processing Unit,240,3304,10,Under Construction,2020
+INFRA_0479,Meghalaya,Meghalaya District 29,Mega Food Park,406,4012,23,Under Construction,2020
+INFRA_0480,Meghalaya,Meghalaya District 30,Mega Food Park,270,1450,25,Planned,2019
+INFRA_0481,Mizoram,Mizoram District 1,Dry Storage,364,2065,4,Planned,2018
+INFRA_0482,Mizoram,Mizoram District 2,Cold Storage,168,2456,18,Planned,2018
+INFRA_0483,Mizoram,Mizoram District 3,Mega Food Park,251,3586,5,Under Construction,2022
+INFRA_0484,Mizoram,Mizoram District 4,Food Processing Unit,329,4141,16,Under Construction,2019
+INFRA_0485,Mizoram,Mizoram District 5,Food Processing Unit,370,570,14,Planned,2019
+INFRA_0486,Mizoram,Mizoram District 6,Mega Food Park,260,2288,5,Planned,2024
+INFRA_0487,Mizoram,Mizoram District 7,Mega Food Park,79,2814,7,Operational,2019
+INFRA_0488,Mizoram,Mizoram District 8,Food Processing Unit,102,727,17,Under Construction,2024
+INFRA_0489,Mizoram,Mizoram District 9,Food Processing Unit,149,3016,23,Planned,2025
+INFRA_0490,Mizoram,Mizoram District 10,Warehouse,24,2918,25,Operational,2025
+INFRA_0491,Mizoram,Mizoram District 11,Cold Storage,253,2390,1,Under Construction,2022
+INFRA_0492,Mizoram,Mizoram District 12,Food Processing Unit,328,1804,8,Operational,2023
+INFRA_0493,Mizoram,Mizoram District 13,Cold Storage,270,3853,21,Planned,2018
+INFRA_0494,Mizoram,Mizoram District 14,Dry Storage,365,706,9,Operational,2025
+INFRA_0495,Mizoram,Mizoram District 15,Dry Storage,439,1144,11,Planned,2026
+INFRA_0496,Mizoram,Mizoram District 16,Warehouse,382,3540,17,Operational,2021
+INFRA_0497,Mizoram,Mizoram District 17,Dry Storage,328,1244,15,Operational,2019
+INFRA_0498,Mizoram,Mizoram District 18,Warehouse,309,489,10,Under Construction,2018
+INFRA_0499,Mizoram,Mizoram District 19,Warehouse,370,4241,14,Planned,2020
+INFRA_0500,Mizoram,Mizoram District 20,Mega Food Park,121,4693,6,Operational,2023
+INFRA_0501,Mizoram,Mizoram District 21,Mega Food Park,328,98,15,Operational,2026
+INFRA_0502,Mizoram,Mizoram District 22,Cold Storage,493,2473,15,Planned,2025
+INFRA_0503,Mizoram,Mizoram District 23,Dry Storage,179,2957,13,Operational,2021
+INFRA_0504,Mizoram,Mizoram District 24,Warehouse,479,4404,25,Planned,2023
+INFRA_0505,Mizoram,Mizoram District 25,Food Processing Unit,268,2436,20,Operational,2020
+INFRA_0506,Mizoram,Mizoram District 26,Cold Storage,60,1240,15,Under Construction,2019
+INFRA_0507,Mizoram,Mizoram District 27,Mega Food Park,349,3802,13,Under Construction,2018
+INFRA_0508,Mizoram,Mizoram District 28,Food Processing Unit,270,1421,8,Planned,2025
+INFRA_0509,Mizoram,Mizoram District 29,Warehouse,169,4502,13,Under Construction,2018
+INFRA_0510,Mizoram,Mizoram District 30,Mega Food Park,36,4804,25,Planned,2026
+INFRA_0511,Nagaland,Nagaland District 1,Mega Food Park,87,3634,10,Operational,2024
+INFRA_0512,Nagaland,Nagaland District 2,Cold Storage,44,398,12,Planned,2021
+INFRA_0513,Nagaland,Nagaland District 3,Dry Storage,171,1557,1,Operational,2018
+INFRA_0514,Nagaland,Nagaland District 4,Warehouse,324,894,12,Planned,2024
+INFRA_0515,Nagaland,Nagaland District 5,Warehouse,101,4442,8,Under Construction,2023
+INFRA_0516,Nagaland,Nagaland District 6,Warehouse,493,4780,25,Under Construction,2020
+INFRA_0517,Nagaland,Nagaland District 7,Dry Storage,312,1146,5,Planned,2020
+INFRA_0518,Nagaland,Nagaland District 8,Food Processing Unit,396,4543,21,Operational,2023
+INFRA_0519,Nagaland,Nagaland District 9,Mega Food Park,105,1665,7,Under Construction,2021
+INFRA_0520,Nagaland,Nagaland District 10,Dry Storage,371,2426,6,Under Construction,2022
+INFRA_0521,Nagaland,Nagaland District 11,Food Processing Unit,77,3572,5,Planned,2026
+INFRA_0522,Nagaland,Nagaland District 12,Food Processing Unit,269,826,9,Planned,2019
+INFRA_0523,Nagaland,Nagaland District 13,Food Processing Unit,92,653,19,Under Construction,2023
+INFRA_0524,Nagaland,Nagaland District 14,Food Processing Unit,284,3937,17,Operational,2024
+INFRA_0525,Nagaland,Nagaland District 15,Dry Storage,274,3792,13,Planned,2020
+INFRA_0526,Nagaland,Nagaland District 16,Food Processing Unit,42,913,2,Operational,2018
+INFRA_0527,Nagaland,Nagaland District 17,Cold Storage,331,2814,2,Under Construction,2023
+INFRA_0528,Nagaland,Nagaland District 18,Dry Storage,433,200,4,Operational,2024
+INFRA_0529,Nagaland,Nagaland District 19,Dry Storage,107,77,4,Planned,2025
+INFRA_0530,Nagaland,Nagaland District 20,Food Processing Unit,309,2751,15,Planned,2023
+INFRA_0531,Nagaland,Nagaland District 21,Cold Storage,29,981,25,Planned,2018
+INFRA_0532,Nagaland,Nagaland District 22,Dry Storage,296,3580,3,Operational,2025
+INFRA_0533,Nagaland,Nagaland District 23,Dry Storage,247,3683,17,Planned,2018
+INFRA_0534,Nagaland,Nagaland District 24,Warehouse,328,3514,17,Planned,2018
+INFRA_0535,Nagaland,Nagaland District 25,Mega Food Park,382,610,10,Under Construction,2026
+INFRA_0536,Nagaland,Nagaland District 26,Food Processing Unit,279,111,6,Planned,2019
+INFRA_0537,Nagaland,Nagaland District 27,Cold Storage,409,2383,9,Under Construction,2020
+INFRA_0538,Nagaland,Nagaland District 28,Cold Storage,155,3147,8,Operational,2026
+INFRA_0539,Nagaland,Nagaland District 29,Mega Food Park,157,1495,19,Planned,2025
+INFRA_0540,Nagaland,Nagaland District 30,Mega Food Park,279,3357,5,Under Construction,2019
+INFRA_0541,Odisha,Odisha District 1,Mega Food Park,421,1309,10,Operational,2018
+INFRA_0542,Odisha,Odisha District 2,Food Processing Unit,157,3134,10,Under Construction,2018
+INFRA_0543,Odisha,Odisha District 3,Warehouse,383,4464,13,Under Construction,2019
+INFRA_0544,Odisha,Odisha District 4,Mega Food Park,167,492,2,Operational,2018
+INFRA_0545,Odisha,Odisha District 5,Dry Storage,56,4547,2,Planned,2026
+INFRA_0546,Odisha,Odisha District 6,Warehouse,445,1176,2,Under Construction,2019
+INFRA_0547,Odisha,Odisha District 7,Warehouse,440,2209,16,Under Construction,2020
+INFRA_0548,Odisha,Odisha District 8,Warehouse,278,3784,25,Operational,2023
+INFRA_0549,Odisha,Odisha District 9,Food Processing Unit,463,4242,11,Under Construction,2021
+INFRA_0550,Odisha,Odisha District 10,Food Processing Unit,353,3542,22,Under Construction,2021
+INFRA_0551,Odisha,Odisha District 11,Warehouse,468,3486,5,Operational,2023
+INFRA_0552,Odisha,Odisha District 12,Food Processing Unit,17,3842,11,Planned,2021
+INFRA_0553,Odisha,Odisha District 13,Dry Storage,165,2996,1,Planned,2020
+INFRA_0554,Odisha,Odisha District 14,Food Processing Unit,358,1367,17,Operational,2018
+INFRA_0555,Odisha,Odisha District 15,Mega Food Park,361,682,4,Planned,2025
+INFRA_0556,Odisha,Odisha District 16,Dry Storage,305,4409,18,Under Construction,2025
+INFRA_0557,Odisha,Odisha District 17,Warehouse,138,3378,5,Operational,2022
+INFRA_0558,Odisha,Odisha District 18,Food Processing Unit,134,2168,19,Under Construction,2020
+INFRA_0559,Odisha,Odisha District 19,Dry Storage,254,3289,25,Operational,2025
+INFRA_0560,Odisha,Odisha District 20,Warehouse,471,855,24,Under Construction,2025
+INFRA_0561,Odisha,Odisha District 21,Food Processing Unit,251,2016,14,Under Construction,2021
+INFRA_0562,Odisha,Odisha District 22,Mega Food Park,167,2726,4,Planned,2022
+INFRA_0563,Odisha,Odisha District 23,Mega Food Park,420,2460,3,Under Construction,2025
+INFRA_0564,Odisha,Odisha District 24,Mega Food Park,125,4821,7,Under Construction,2022
+INFRA_0565,Odisha,Odisha District 25,Cold Storage,252,237,3,Planned,2023
+INFRA_0566,Odisha,Odisha District 26,Warehouse,92,1064,16,Operational,2024
+INFRA_0567,Odisha,Odisha District 27,Food Processing Unit,329,3606,13,Planned,2023
+INFRA_0568,Odisha,Odisha District 28,Dry Storage,449,366,1,Under Construction,2019
+INFRA_0569,Odisha,Odisha District 29,Mega Food Park,286,3734,7,Under Construction,2021
+INFRA_0570,Odisha,Odisha District 30,Warehouse,376,473,1,Operational,2022
+INFRA_0571,Punjab,Punjab District 1,Warehouse,456,3860,13,Operational,2019
+INFRA_0572,Punjab,Punjab District 2,Food Processing Unit,214,242,22,Operational,2019
+INFRA_0573,Punjab,Punjab District 3,Food Processing Unit,431,4963,12,Planned,2022
+INFRA_0574,Punjab,Punjab District 4,Food Processing Unit,96,965,18,Operational,2023
+INFRA_0575,Punjab,Punjab District 5,Food Processing Unit,270,2672,14,Under Construction,2019
+INFRA_0576,Punjab,Punjab District 6,Food Processing Unit,314,1308,3,Planned,2019
+INFRA_0577,Punjab,Punjab District 7,Warehouse,277,2972,9,Operational,2024
+INFRA_0578,Punjab,Punjab District 8,Warehouse,352,4269,4,Operational,2022
+INFRA_0579,Punjab,Punjab District 9,Warehouse,83,4181,22,Operational,2021
+INFRA_0580,Punjab,Punjab District 10,Cold Storage,125,4677,22,Under Construction,2026
+INFRA_0581,Punjab,Punjab District 11,Dry Storage,116,2017,25,Operational,2025
+INFRA_0582,Punjab,Punjab District 12,Warehouse,448,4879,17,Under Construction,2023
+INFRA_0583,Punjab,Punjab District 13,Food Processing Unit,289,3330,16,Planned,2025
+INFRA_0584,Punjab,Punjab District 14,Mega Food Park,292,1879,19,Under Construction,2024
+INFRA_0585,Punjab,Punjab District 15,Warehouse,226,736,16,Under Construction,2025
+INFRA_0586,Punjab,Punjab District 16,Warehouse,428,4771,3,Under Construction,2018
+INFRA_0587,Punjab,Punjab District 17,Mega Food Park,487,3832,12,Under Construction,2025
+INFRA_0588,Punjab,Punjab District 18,Cold Storage,428,2067,7,Operational,2019
+INFRA_0589,Punjab,Punjab District 19,Dry Storage,421,3243,3,Planned,2018
+INFRA_0590,Punjab,Punjab District 20,Cold Storage,269,130,6,Planned,2021
+INFRA_0591,Punjab,Punjab District 21,Dry Storage,109,3964,23,Planned,2022
+INFRA_0592,Punjab,Punjab District 22,Dry Storage,358,1284,16,Operational,2018
+INFRA_0593,Punjab,Punjab District 23,Food Processing Unit,313,1000,1,Planned,2023
+INFRA_0594,Punjab,Punjab District 24,Mega Food Park,440,3313,22,Operational,2024
+INFRA_0595,Punjab,Punjab District 25,Warehouse,389,1428,4,Operational,2025
+INFRA_0596,Punjab,Punjab District 26,Mega Food Park,223,1314,23,Under Construction,2023
+INFRA_0597,Punjab,Punjab District 27,Food Processing Unit,351,4641,8,Operational,2020
+INFRA_0598,Punjab,Punjab District 28,Food Processing Unit,398,4713,5,Under Construction,2025
+INFRA_0599,Punjab,Punjab District 29,Food Processing Unit,266,4364,15,Operational,2022
+INFRA_0600,Punjab,Punjab District 30,Food Processing Unit,236,4816,1,Planned,2025
+INFRA_0601,Rajasthan,Rajasthan District 1,Mega Food Park,334,3714,20,Operational,2023
+INFRA_0602,Rajasthan,Rajasthan District 2,Food Processing Unit,301,2412,7,Under Construction,2021
+INFRA_0603,Rajasthan,Rajasthan District 3,Dry Storage,138,2427,19,Under Construction,2023
+INFRA_0604,Rajasthan,Rajasthan District 4,Dry Storage,32,2833,25,Planned,2020
+INFRA_0605,Rajasthan,Rajasthan District 5,Food Processing Unit,68,3581,10,Operational,2023
+INFRA_0606,Rajasthan,Rajasthan District 6,Mega Food Park,175,4522,15,Under Construction,2021
+INFRA_0607,Rajasthan,Rajasthan District 7,Dry Storage,102,4720,8,Operational,2023
+INFRA_0608,Rajasthan,Rajasthan District 8,Mega Food Park,279,783,19,Planned,2022
+INFRA_0609,Rajasthan,Rajasthan District 9,Cold Storage,319,4157,25,Under Construction,2022
+INFRA_0610,Rajasthan,Rajasthan District 10,Warehouse,386,980,7,Operational,2018
+INFRA_0611,Rajasthan,Rajasthan District 11,Warehouse,405,2555,14,Operational,2021
+INFRA_0612,Rajasthan,Rajasthan District 12,Food Processing Unit,215,788,18,Operational,2022
+INFRA_0613,Rajasthan,Rajasthan District 13,Dry Storage,475,2460,16,Under Construction,2025
+INFRA_0614,Rajasthan,Rajasthan District 14,Warehouse,184,1569,7,Under Construction,2023
+INFRA_0615,Rajasthan,Rajasthan District 15,Cold Storage,42,377,19,Planned,2019
+INFRA_0616,Rajasthan,Rajasthan District 16,Food Processing Unit,275,2838,16,Planned,2021
+INFRA_0617,Rajasthan,Rajasthan District 17,Food Processing Unit,244,1161,22,Operational,2024
+INFRA_0618,Rajasthan,Rajasthan District 18,Warehouse,456,1195,4,Operational,2023
+INFRA_0619,Rajasthan,Rajasthan District 19,Warehouse,482,4509,16,Under Construction,2024
+INFRA_0620,Rajasthan,Rajasthan District 20,Food Processing Unit,142,2623,16,Under Construction,2022
+INFRA_0621,Rajasthan,Rajasthan District 21,Warehouse,181,79,21,Operational,2018
+INFRA_0622,Rajasthan,Rajasthan District 22,Mega Food Park,388,1024,23,Under Construction,2021
+INFRA_0623,Rajasthan,Rajasthan District 23,Warehouse,288,4483,18,Planned,2019
+INFRA_0624,Rajasthan,Rajasthan District 24,Food Processing Unit,121,1705,24,Under Construction,2019
+INFRA_0625,Rajasthan,Rajasthan District 25,Cold Storage,82,4312,10,Under Construction,2025
+INFRA_0626,Rajasthan,Rajasthan District 26,Food Processing Unit,305,4971,5,Under Construction,2020
+INFRA_0627,Rajasthan,Rajasthan District 27,Dry Storage,88,3853,18,Operational,2020
+INFRA_0628,Rajasthan,Rajasthan District 28,Mega Food Park,243,76,1,Under Construction,2026
+INFRA_0629,Rajasthan,Rajasthan District 29,Food Processing Unit,97,2112,13,Operational,2020
+INFRA_0630,Rajasthan,Rajasthan District 30,Cold Storage,248,323,12,Under Construction,2019
+INFRA_0631,Sikkim,Sikkim District 1,Warehouse,319,901,25,Operational,2021
+INFRA_0632,Sikkim,Sikkim District 2,Cold Storage,493,3642,23,Under Construction,2018
+INFRA_0633,Sikkim,Sikkim District 3,Warehouse,92,2925,8,Under Construction,2020
+INFRA_0634,Sikkim,Sikkim District 4,Warehouse,312,2404,4,Operational,2020
+INFRA_0635,Sikkim,Sikkim District 5,Food Processing Unit,58,3702,25,Planned,2025
+INFRA_0636,Sikkim,Sikkim District 6,Dry Storage,329,252,6,Operational,2023
+INFRA_0637,Sikkim,Sikkim District 7,Dry Storage,132,64,15,Under Construction,2023
+INFRA_0638,Sikkim,Sikkim District 8,Cold Storage,212,4466,14,Operational,2026
+INFRA_0639,Sikkim,Sikkim District 9,Food Processing Unit,117,770,6,Planned,2022
+INFRA_0640,Sikkim,Sikkim District 10,Food Processing Unit,17,2975,3,Operational,2024
+INFRA_0641,Sikkim,Sikkim District 11,Dry Storage,109,4367,22,Planned,2026
+INFRA_0642,Sikkim,Sikkim District 12,Cold Storage,101,832,14,Operational,2023
+INFRA_0643,Sikkim,Sikkim District 13,Cold Storage,260,3883,25,Planned,2021
+INFRA_0644,Sikkim,Sikkim District 14,Dry Storage,485,4935,3,Operational,2023
+INFRA_0645,Sikkim,Sikkim District 15,Food Processing Unit,313,2972,8,Under Construction,2022
+INFRA_0646,Sikkim,Sikkim District 16,Warehouse,261,423,13,Under Construction,2018
+INFRA_0647,Sikkim,Sikkim District 17,Cold Storage,189,177,22,Operational,2020
+INFRA_0648,Sikkim,Sikkim District 18,Food Processing Unit,276,2768,18,Under Construction,2020
+INFRA_0649,Sikkim,Sikkim District 19,Dry Storage,353,4748,4,Under Construction,2023
+INFRA_0650,Sikkim,Sikkim District 20,Food Processing Unit,176,3587,16,Under Construction,2021
+INFRA_0651,Sikkim,Sikkim District 21,Cold Storage,236,346,22,Operational,2023
+INFRA_0652,Sikkim,Sikkim District 22,Mega Food Park,404,1058,2,Under Construction,2021
+INFRA_0653,Sikkim,Sikkim District 23,Food Processing Unit,25,3884,9,Planned,2018
+INFRA_0654,Sikkim,Sikkim District 24,Warehouse,148,4233,25,Operational,2019
+INFRA_0655,Sikkim,Sikkim District 25,Cold Storage,287,1927,22,Operational,2022
+INFRA_0656,Sikkim,Sikkim District 26,Food Processing Unit,96,1241,20,Planned,2021
+INFRA_0657,Sikkim,Sikkim District 27,Warehouse,216,470,17,Operational,2023
+INFRA_0658,Sikkim,Sikkim District 28,Cold Storage,166,4751,15,Under Construction,2019
+INFRA_0659,Sikkim,Sikkim District 29,Warehouse,409,3562,2,Under Construction,2018
+INFRA_0660,Sikkim,Sikkim District 30,Warehouse,329,3597,25,Planned,2022
+INFRA_0661,Tamil Nadu,Tamil Nadu District 1,Food Processing Unit,56,3000,15,Under Construction,2023
+INFRA_0662,Tamil Nadu,Tamil Nadu District 2,Warehouse,377,2392,18,Under Construction,2023
+INFRA_0663,Tamil Nadu,Tamil Nadu District 3,Dry Storage,452,2251,17,Planned,2020
+INFRA_0664,Tamil Nadu,Tamil Nadu District 4,Dry Storage,234,2641,24,Planned,2022
+INFRA_0665,Tamil Nadu,Tamil Nadu District 5,Warehouse,404,3549,1,Planned,2023
+INFRA_0666,Tamil Nadu,Tamil Nadu District 6,Warehouse,376,4539,4,Planned,2021
+INFRA_0667,Tamil Nadu,Tamil Nadu District 7,Warehouse,28,4785,21,Under Construction,2019
+INFRA_0668,Tamil Nadu,Tamil Nadu District 8,Mega Food Park,255,2995,22,Under Construction,2020
+INFRA_0669,Tamil Nadu,Tamil Nadu District 9,Mega Food Park,325,3397,6,Under Construction,2019
+INFRA_0670,Tamil Nadu,Tamil Nadu District 10,Cold Storage,103,1330,5,Planned,2023
+INFRA_0671,Tamil Nadu,Tamil Nadu District 11,Cold Storage,32,671,25,Planned,2020
+INFRA_0672,Tamil Nadu,Tamil Nadu District 12,Food Processing Unit,450,470,5,Operational,2018
+INFRA_0673,Tamil Nadu,Tamil Nadu District 13,Food Processing Unit,165,4976,1,Operational,2026
+INFRA_0674,Tamil Nadu,Tamil Nadu District 14,Dry Storage,470,4419,8,Under Construction,2023
+INFRA_0675,Tamil Nadu,Tamil Nadu District 15,Cold Storage,186,3992,16,Planned,2022
+INFRA_0676,Tamil Nadu,Tamil Nadu District 16,Mega Food Park,319,4521,7,Planned,2023
+INFRA_0677,Tamil Nadu,Tamil Nadu District 17,Warehouse,197,1084,20,Operational,2019
+INFRA_0678,Tamil Nadu,Tamil Nadu District 18,Food Processing Unit,396,4584,12,Under Construction,2024
+INFRA_0679,Tamil Nadu,Tamil Nadu District 19,Food Processing Unit,64,4812,25,Under Construction,2026
+INFRA_0680,Tamil Nadu,Tamil Nadu District 20,Dry Storage,119,792,21,Operational,2022
+INFRA_0681,Tamil Nadu,Tamil Nadu District 21,Cold Storage,303,796,2,Operational,2019
+INFRA_0682,Tamil Nadu,Tamil Nadu District 22,Cold Storage,176,128,16,Planned,2021
+INFRA_0683,Tamil Nadu,Tamil Nadu District 23,Dry Storage,212,2692,22,Planned,2018
+INFRA_0684,Tamil Nadu,Tamil Nadu District 24,Dry Storage,256,3549,19,Operational,2022
+INFRA_0685,Tamil Nadu,Tamil Nadu District 25,Cold Storage,487,1985,19,Operational,2020
+INFRA_0686,Tamil Nadu,Tamil Nadu District 26,Cold Storage,40,4147,23,Under Construction,2024
+INFRA_0687,Tamil Nadu,Tamil Nadu District 27,Warehouse,415,2627,18,Under Construction,2022
+INFRA_0688,Tamil Nadu,Tamil Nadu District 28,Dry Storage,272,3267,22,Operational,2021
+INFRA_0689,Tamil Nadu,Tamil Nadu District 29,Food Processing Unit,128,2639,23,Operational,2021
+INFRA_0690,Tamil Nadu,Tamil Nadu District 30,Food Processing Unit,435,1016,1,Under Construction,2022
+INFRA_0691,Telangana,Telangana District 1,Food Processing Unit,421,688,23,Planned,2020
+INFRA_0692,Telangana,Telangana District 2,Warehouse,236,678,23,Operational,2018
+INFRA_0693,Telangana,Telangana District 3,Mega Food Park,339,4493,4,Under Construction,2018
+INFRA_0694,Telangana,Telangana District 4,Food Processing Unit,81,4689,20,Planned,2021
+INFRA_0695,Telangana,Telangana District 5,Mega Food Park,258,2917,23,Planned,2024
+INFRA_0696,Telangana,Telangana District 6,Mega Food Park,337,3091,5,Operational,2019
+INFRA_0697,Telangana,Telangana District 7,Dry Storage,122,4363,23,Operational,2023
+INFRA_0698,Telangana,Telangana District 8,Food Processing Unit,356,2760,23,Operational,2025
+INFRA_0699,Telangana,Telangana District 9,Dry Storage,211,2475,25,Under Construction,2018
+INFRA_0700,Telangana,Telangana District 10,Food Processing Unit,484,539,22,Under Construction,2022
+INFRA_0701,Telangana,Telangana District 11,Dry Storage,164,1005,4,Planned,2022
+INFRA_0702,Telangana,Telangana District 12,Mega Food Park,225,1300,22,Operational,2025
+INFRA_0703,Telangana,Telangana District 13,Cold Storage,179,1652,18,Planned,2022
+INFRA_0704,Telangana,Telangana District 14,Cold Storage,81,4063,3,Planned,2026
+INFRA_0705,Telangana,Telangana District 15,Dry Storage,412,222,8,Planned,2019
+INFRA_0706,Telangana,Telangana District 16,Warehouse,78,2128,25,Operational,2019
+INFRA_0707,Telangana,Telangana District 17,Cold Storage,389,1826,4,Planned,2018
+INFRA_0708,Telangana,Telangana District 18,Cold Storage,190,2392,22,Under Construction,2025
+INFRA_0709,Telangana,Telangana District 19,Warehouse,318,1989,7,Planned,2022
+INFRA_0710,Telangana,Telangana District 20,Dry Storage,406,1916,12,Under Construction,2024
+INFRA_0711,Telangana,Telangana District 21,Food Processing Unit,166,2898,4,Operational,2021
+INFRA_0712,Telangana,Telangana District 22,Cold Storage,69,1587,9,Under Construction,2025
+INFRA_0713,Telangana,Telangana District 23,Cold Storage,91,3051,1,Under Construction,2019
+INFRA_0714,Telangana,Telangana District 24,Food Processing Unit,465,1714,15,Operational,2024
+INFRA_0715,Telangana,Telangana District 25,Dry Storage,265,871,20,Operational,2021
+INFRA_0716,Telangana,Telangana District 26,Mega Food Park,277,1521,9,Under Construction,2022
+INFRA_0717,Telangana,Telangana District 27,Warehouse,31,387,20,Planned,2021
+INFRA_0718,Telangana,Telangana District 28,Warehouse,41,4153,25,Planned,2021
+INFRA_0719,Telangana,Telangana District 29,Mega Food Park,472,1030,6,Operational,2025
+INFRA_0720,Telangana,Telangana District 30,Cold Storage,147,2354,17,Operational,2021
+INFRA_0721,Tripura,Tripura District 1,Dry Storage,400,1332,6,Under Construction,2022
+INFRA_0722,Tripura,Tripura District 2,Mega Food Park,319,2463,5,Planned,2026
+INFRA_0723,Tripura,Tripura District 3,Cold Storage,47,1785,11,Operational,2024
+INFRA_0724,Tripura,Tripura District 4,Dry Storage,324,3740,3,Under Construction,2022
+INFRA_0725,Tripura,Tripura District 5,Mega Food Park,198,1923,15,Operational,2025
+INFRA_0726,Tripura,Tripura District 6,Mega Food Park,475,3873,25,Under Construction,2021
+INFRA_0727,Tripura,Tripura District 7,Mega Food Park,375,100,6,Planned,2023
+INFRA_0728,Tripura,Tripura District 8,Mega Food Park,93,2068,10,Operational,2020
+INFRA_0729,Tripura,Tripura District 9,Mega Food Park,128,1192,16,Operational,2020
+INFRA_0730,Tripura,Tripura District 10,Dry Storage,320,2283,24,Planned,2021
+INFRA_0731,Tripura,Tripura District 11,Food Processing Unit,14,4081,10,Operational,2020
+INFRA_0732,Tripura,Tripura District 12,Dry Storage,314,2028,21,Under Construction,2021
+INFRA_0733,Tripura,Tripura District 13,Mega Food Park,384,2295,4,Under Construction,2018
+INFRA_0734,Tripura,Tripura District 14,Warehouse,45,387,3,Operational,2018
+INFRA_0735,Tripura,Tripura District 15,Dry Storage,416,4092,3,Planned,2024
+INFRA_0736,Tripura,Tripura District 16,Mega Food Park,145,1847,17,Operational,2023
+INFRA_0737,Tripura,Tripura District 17,Dry Storage,12,908,23,Operational,2019
+INFRA_0738,Tripura,Tripura District 18,Food Processing Unit,477,1155,2,Operational,2018
+INFRA_0739,Tripura,Tripura District 19,Mega Food Park,53,3672,21,Under Construction,2023
+INFRA_0740,Tripura,Tripura District 20,Cold Storage,340,1563,21,Planned,2019
+INFRA_0741,Tripura,Tripura District 21,Cold Storage,162,599,21,Operational,2020
+INFRA_0742,Tripura,Tripura District 22,Mega Food Park,345,2808,16,Operational,2024
+INFRA_0743,Tripura,Tripura District 23,Food Processing Unit,404,2336,20,Under Construction,2018
+INFRA_0744,Tripura,Tripura District 24,Food Processing Unit,17,2407,25,Planned,2025
+INFRA_0745,Tripura,Tripura District 25,Cold Storage,179,3993,13,Under Construction,2018
+INFRA_0746,Tripura,Tripura District 26,Warehouse,496,4994,6,Planned,2022
+INFRA_0747,Tripura,Tripura District 27,Cold Storage,311,5000,13,Planned,2020
+INFRA_0748,Tripura,Tripura District 28,Cold Storage,128,664,6,Under Construction,2021
+INFRA_0749,Tripura,Tripura District 29,Food Processing Unit,486,1247,1,Under Construction,2019
+INFRA_0750,Tripura,Tripura District 30,Food Processing Unit,491,215,14,Under Construction,2020
+INFRA_0751,Uttar Pradesh,Uttar Pradesh District 1,Dry Storage,430,2061,4,Under Construction,2022
+INFRA_0752,Uttar Pradesh,Uttar Pradesh District 2,Food Processing Unit,38,901,23,Planned,2022
+INFRA_0753,Uttar Pradesh,Uttar Pradesh District 3,Dry Storage,34,1753,7,Under Construction,2022
+INFRA_0754,Uttar Pradesh,Uttar Pradesh District 4,Dry Storage,205,1548,20,Operational,2018
+INFRA_0755,Uttar Pradesh,Uttar Pradesh District 5,Dry Storage,493,4740,2,Operational,2018
+INFRA_0756,Uttar Pradesh,Uttar Pradesh District 6,Food Processing Unit,460,831,6,Under Construction,2018
+INFRA_0757,Uttar Pradesh,Uttar Pradesh District 7,Mega Food Park,108,3071,2,Under Construction,2025
+INFRA_0758,Uttar Pradesh,Uttar Pradesh District 8,Dry Storage,359,1640,12,Operational,2022
+INFRA_0759,Uttar Pradesh,Uttar Pradesh District 9,Warehouse,175,1414,18,Planned,2023
+INFRA_0760,Uttar Pradesh,Uttar Pradesh District 10,Warehouse,274,2551,9,Operational,2021
+INFRA_0761,Uttar Pradesh,Uttar Pradesh District 11,Warehouse,496,1673,7,Under Construction,2026
+INFRA_0762,Uttar Pradesh,Uttar Pradesh District 12,Food Processing Unit,380,2918,17,Under Construction,2025
+INFRA_0763,Uttar Pradesh,Uttar Pradesh District 13,Dry Storage,429,1395,17,Planned,2025
+INFRA_0764,Uttar Pradesh,Uttar Pradesh District 14,Mega Food Park,167,1680,13,Planned,2021
+INFRA_0765,Uttar Pradesh,Uttar Pradesh District 15,Cold Storage,438,4332,15,Operational,2020
+INFRA_0766,Uttar Pradesh,Uttar Pradesh District 16,Cold Storage,273,2632,8,Operational,2021
+INFRA_0767,Uttar Pradesh,Uttar Pradesh District 17,Mega Food Park,101,3521,1,Under Construction,2025
+INFRA_0768,Uttar Pradesh,Uttar Pradesh District 18,Cold Storage,409,2708,19,Planned,2018
+INFRA_0769,Uttar Pradesh,Uttar Pradesh District 19,Warehouse,201,4037,25,Operational,2026
+INFRA_0770,Uttar Pradesh,Uttar Pradesh District 20,Warehouse,129,2798,20,Operational,2019
+INFRA_0771,Uttar Pradesh,Uttar Pradesh District 21,Food Processing Unit,430,1045,17,Planned,2021
+INFRA_0772,Uttar Pradesh,Uttar Pradesh District 22,Mega Food Park,399,426,12,Planned,2019
+INFRA_0773,Uttar Pradesh,Uttar Pradesh District 23,Dry Storage,337,2213,18,Operational,2019
+INFRA_0774,Uttar Pradesh,Uttar Pradesh District 24,Dry Storage,129,3020,20,Operational,2022
+INFRA_0775,Uttar Pradesh,Uttar Pradesh District 25,Warehouse,440,3980,20,Under Construction,2025
+INFRA_0776,Uttar Pradesh,Uttar Pradesh District 26,Dry Storage,361,4135,13,Planned,2022
+INFRA_0777,Uttar Pradesh,Uttar Pradesh District 27,Dry Storage,166,3391,12,Operational,2021
+INFRA_0778,Uttar Pradesh,Uttar Pradesh District 28,Mega Food Park,192,3810,5,Under Construction,2019
+INFRA_0779,Uttar Pradesh,Uttar Pradesh District 29,Dry Storage,129,1683,17,Operational,2026
+INFRA_0780,Uttar Pradesh,Uttar Pradesh District 30,Cold Storage,202,3962,21,Planned,2018
+INFRA_0781,Uttarakhand,Uttarakhand District 1,Dry Storage,59,4281,23,Operational,2025
+INFRA_0782,Uttarakhand,Uttarakhand District 2,Warehouse,253,2970,7,Planned,2018
+INFRA_0783,Uttarakhand,Uttarakhand District 3,Food Processing Unit,433,319,5,Planned,2019
+INFRA_0784,Uttarakhand,Uttarakhand District 4,Food Processing Unit,82,187,2,Under Construction,2025
+INFRA_0785,Uttarakhand,Uttarakhand District 5,Warehouse,267,2059,13,Operational,2021
+INFRA_0786,Uttarakhand,Uttarakhand District 6,Mega Food Park,224,4872,3,Under Construction,2019
+INFRA_0787,Uttarakhand,Uttarakhand District 7,Mega Food Park,143,3297,18,Planned,2024
+INFRA_0788,Uttarakhand,Uttarakhand District 8,Cold Storage,50,3115,12,Planned,2021
+INFRA_0789,Uttarakhand,Uttarakhand District 9,Warehouse,339,1621,20,Operational,2022
+INFRA_0790,Uttarakhand,Uttarakhand District 10,Dry Storage,278,4880,22,Operational,2021
+INFRA_0791,Uttarakhand,Uttarakhand District 11,Cold Storage,271,3074,14,Under Construction,2018
+INFRA_0792,Uttarakhand,Uttarakhand District 12,Mega Food Park,410,3713,3,Operational,2021
+INFRA_0793,Uttarakhand,Uttarakhand District 13,Food Processing Unit,192,2147,11,Planned,2026
+INFRA_0794,Uttarakhand,Uttarakhand District 14,Dry Storage,118,4396,24,Planned,2019
+INFRA_0795,Uttarakhand,Uttarakhand District 15,Food Processing Unit,347,396,11,Operational,2018
+INFRA_0796,Uttarakhand,Uttarakhand District 16,Warehouse,365,1800,21,Under Construction,2023
+INFRA_0797,Uttarakhand,Uttarakhand District 17,Dry Storage,277,1486,2,Operational,2024
+INFRA_0798,Uttarakhand,Uttarakhand District 18,Warehouse,377,3993,4,Operational,2020
+INFRA_0799,Uttarakhand,Uttarakhand District 19,Cold Storage,217,3241,5,Under Construction,2023
+INFRA_0800,Uttarakhand,Uttarakhand District 20,Food Processing Unit,315,3179,9,Planned,2023
+INFRA_0801,Uttarakhand,Uttarakhand District 21,Mega Food Park,394,281,14,Under Construction,2019
+INFRA_0802,Uttarakhand,Uttarakhand District 22,Mega Food Park,109,4090,17,Planned,2018
+INFRA_0803,Uttarakhand,Uttarakhand District 23,Cold Storage,29,4143,10,Operational,2018
+INFRA_0804,Uttarakhand,Uttarakhand District 24,Cold Storage,133,1459,5,Planned,2022
+INFRA_0805,Uttarakhand,Uttarakhand District 25,Mega Food Park,59,2828,24,Planned,2022
+INFRA_0806,Uttarakhand,Uttarakhand District 26,Warehouse,159,2330,10,Planned,2022
+INFRA_0807,Uttarakhand,Uttarakhand District 27,Food Processing Unit,66,2657,17,Under Construction,2021
+INFRA_0808,Uttarakhand,Uttarakhand District 28,Mega Food Park,168,1484,1,Operational,2026
+INFRA_0809,Uttarakhand,Uttarakhand District 29,Warehouse,41,2785,7,Under Construction,2019
+INFRA_0810,Uttarakhand,Uttarakhand District 30,Food Processing Unit,51,3355,15,Operational,2022
+INFRA_0811,West Bengal,West Bengal District 1,Warehouse,84,4134,8,Operational,2022
+INFRA_0812,West Bengal,West Bengal District 2,Mega Food Park,281,2982,19,Planned,2018
+INFRA_0813,West Bengal,West Bengal District 3,Mega Food Park,241,739,24,Operational,2018
+INFRA_0814,West Bengal,West Bengal District 4,Dry Storage,160,3737,15,Under Construction,2022
+INFRA_0815,West Bengal,West Bengal District 5,Cold Storage,459,843,2,Operational,2020
+INFRA_0816,West Bengal,West Bengal District 6,Cold Storage,209,2767,15,Operational,2026
+INFRA_0817,West Bengal,West Bengal District 7,Cold Storage,292,2107,10,Operational,2026
+INFRA_0818,West Bengal,West Bengal District 8,Warehouse,68,883,7,Operational,2023
+INFRA_0819,West Bengal,West Bengal District 9,Cold Storage,334,991,19,Operational,2020
+INFRA_0820,West Bengal,West Bengal District 10,Warehouse,395,3504,3,Under Construction,2026
+INFRA_0821,West Bengal,West Bengal District 11,Mega Food Park,309,2381,4,Operational,2024
+INFRA_0822,West Bengal,West Bengal District 12,Warehouse,315,4104,11,Under Construction,2018
+INFRA_0823,West Bengal,West Bengal District 13,Mega Food Park,458,1458,16,Operational,2021
+INFRA_0824,West Bengal,West Bengal District 14,Warehouse,75,4969,6,Under Construction,2024
+INFRA_0825,West Bengal,West Bengal District 15,Dry Storage,444,3769,16,Planned,2025
+INFRA_0826,West Bengal,West Bengal District 16,Warehouse,48,854,17,Under Construction,2018
+INFRA_0827,West Bengal,West Bengal District 17,Mega Food Park,157,4495,8,Planned,2023
+INFRA_0828,West Bengal,West Bengal District 18,Dry Storage,135,1444,21,Planned,2025
+INFRA_0829,West Bengal,West Bengal District 19,Warehouse,260,4118,21,Under Construction,2025
+INFRA_0830,West Bengal,West Bengal District 20,Food Processing Unit,439,86,5,Operational,2019
+INFRA_0831,West Bengal,West Bengal District 21,Dry Storage,223,4782,18,Operational,2022
+INFRA_0832,West Bengal,West Bengal District 22,Dry Storage,420,1262,3,Under Construction,2020
+INFRA_0833,West Bengal,West Bengal District 23,Warehouse,67,4409,17,Planned,2022
+INFRA_0834,West Bengal,West Bengal District 24,Mega Food Park,75,356,11,Planned,2024
+INFRA_0835,West Bengal,West Bengal District 25,Food Processing Unit,362,552,13,Planned,2018
+INFRA_0836,West Bengal,West Bengal District 26,Food Processing Unit,177,1859,6,Operational,2022
+INFRA_0837,West Bengal,West Bengal District 27,Mega Food Park,223,3897,20,Under Construction,2019
+INFRA_0838,West Bengal,West Bengal District 28,Warehouse,175,2641,8,Under Construction,2025
+INFRA_0839,West Bengal,West Bengal District 29,Food Processing Unit,42,1316,11,Under Construction,2018
+INFRA_0840,West Bengal,West Bengal District 30,Food Processing Unit,59,2342,6,Planned,2025
+INFRA_0841,Andhra Pradesh,Andhra Pradesh District 1,Mega Food Park,278,4232,25,Planned,2018
+INFRA_0842,Andhra Pradesh,Andhra Pradesh District 2,Warehouse,257,863,3,Under Construction,2022
+INFRA_0843,Andhra Pradesh,Andhra Pradesh District 3,Dry Storage,337,1475,8,Planned,2023
+INFRA_0844,Andhra Pradesh,Andhra Pradesh District 4,Dry Storage,90,1539,18,Operational,2026
+INFRA_0845,Andhra Pradesh,Andhra Pradesh District 5,Dry Storage,427,4562,7,Operational,2025
+INFRA_0846,Andhra Pradesh,Andhra Pradesh District 6,Food Processing Unit,225,1452,19,Operational,2026
+INFRA_0847,Andhra Pradesh,Andhra Pradesh District 7,Warehouse,81,2993,15,Under Construction,2024
+INFRA_0848,Andhra Pradesh,Andhra Pradesh District 8,Food Processing Unit,145,1594,20,Under Construction,2024
+INFRA_0849,Andhra Pradesh,Andhra Pradesh District 9,Cold Storage,50,3452,2,Planned,2020
+INFRA_0850,Andhra Pradesh,Andhra Pradesh District 10,Food Processing Unit,148,1726,24,Operational,2020
+INFRA_0851,Andhra Pradesh,Andhra Pradesh District 11,Food Processing Unit,18,1434,16,Under Construction,2019
+INFRA_0852,Andhra Pradesh,Andhra Pradesh District 12,Dry Storage,199,2194,4,Planned,2025
+INFRA_0853,Andhra Pradesh,Andhra Pradesh District 13,Mega Food Park,465,2530,4,Operational,2026
+INFRA_0854,Andhra Pradesh,Andhra Pradesh District 14,Dry Storage,68,4718,23,Operational,2023
+INFRA_0855,Andhra Pradesh,Andhra Pradesh District 15,Cold Storage,409,3836,8,Planned,2026
+INFRA_0856,Andhra Pradesh,Andhra Pradesh District 16,Cold Storage,263,3303,6,Under Construction,2025
+INFRA_0857,Andhra Pradesh,Andhra Pradesh District 17,Cold Storage,109,1978,3,Under Construction,2018
+INFRA_0858,Andhra Pradesh,Andhra Pradesh District 18,Dry Storage,428,2244,9,Under Construction,2021
+INFRA_0859,Andhra Pradesh,Andhra Pradesh District 19,Cold Storage,19,4102,5,Planned,2018
+INFRA_0860,Andhra Pradesh,Andhra Pradesh District 20,Warehouse,58,1758,10,Under Construction,2026
+INFRA_0861,Andhra Pradesh,Andhra Pradesh District 21,Cold Storage,82,2412,25,Under Construction,2020
+INFRA_0862,Andhra Pradesh,Andhra Pradesh District 22,Cold Storage,283,4629,18,Under Construction,2020
+INFRA_0863,Andhra Pradesh,Andhra Pradesh District 23,Warehouse,188,3066,22,Under Construction,2025
+INFRA_0864,Andhra Pradesh,Andhra Pradesh District 24,Mega Food Park,401,2854,25,Under Construction,2026
+INFRA_0865,Andhra Pradesh,Andhra Pradesh District 25,Warehouse,463,2330,9,Under Construction,2026
+INFRA_0866,Andhra Pradesh,Andhra Pradesh District 26,Food Processing Unit,210,1227,11,Planned,2020
+INFRA_0867,Andhra Pradesh,Andhra Pradesh District 27,Dry Storage,368,1644,25,Under Construction,2018
+INFRA_0868,Andhra Pradesh,Andhra Pradesh District 28,Mega Food Park,310,431,24,Operational,2020
+INFRA_0869,Andhra Pradesh,Andhra Pradesh District 29,Food Processing Unit,303,3351,4,Planned,2025
+INFRA_0870,Andhra Pradesh,Andhra Pradesh District 30,Dry Storage,482,3164,13,Planned,2026
+INFRA_0871,Arunachal Pradesh,Arunachal Pradesh District 1,Dry Storage,161,4963,4,Planned,2024
+INFRA_0872,Arunachal Pradesh,Arunachal Pradesh District 2,Mega Food Park,346,4716,23,Operational,2021
+INFRA_0873,Arunachal Pradesh,Arunachal Pradesh District 3,Food Processing Unit,284,3712,22,Planned,2018
+INFRA_0874,Arunachal Pradesh,Arunachal Pradesh District 4,Cold Storage,454,2827,10,Planned,2018
+INFRA_0875,Arunachal Pradesh,Arunachal Pradesh District 5,Food Processing Unit,32,4696,11,Planned,2021
+INFRA_0876,Arunachal Pradesh,Arunachal Pradesh District 6,Mega Food Park,158,4257,3,Planned,2021
+INFRA_0877,Arunachal Pradesh,Arunachal Pradesh District 7,Mega Food Park,127,3398,20,Under Construction,2025
+INFRA_0878,Arunachal Pradesh,Arunachal Pradesh District 8,Dry Storage,458,2492,22,Under Construction,2024
+INFRA_0879,Arunachal Pradesh,Arunachal Pradesh District 9,Mega Food Park,110,2183,7,Operational,2021
+INFRA_0880,Arunachal Pradesh,Arunachal Pradesh District 10,Food Processing Unit,119,4081,20,Operational,2021
+INFRA_0881,Arunachal Pradesh,Arunachal Pradesh District 11,Warehouse,231,2544,4,Under Construction,2026
+INFRA_0882,Arunachal Pradesh,Arunachal Pradesh District 12,Warehouse,437,4553,18,Operational,2026
+INFRA_0883,Arunachal Pradesh,Arunachal Pradesh District 13,Mega Food Park,156,1080,14,Operational,2026
+INFRA_0884,Arunachal Pradesh,Arunachal Pradesh District 14,Mega Food Park,382,3023,24,Operational,2018
+INFRA_0885,Arunachal Pradesh,Arunachal Pradesh District 15,Mega Food Park,12,1566,12,Under Construction,2022
+INFRA_0886,Arunachal Pradesh,Arunachal Pradesh District 16,Cold Storage,485,263,11,Operational,2024
+INFRA_0887,Arunachal Pradesh,Arunachal Pradesh District 17,Warehouse,149,1753,5,Under Construction,2025
+INFRA_0888,Arunachal Pradesh,Arunachal Pradesh District 18,Food Processing Unit,189,1046,19,Under Construction,2023
+INFRA_0889,Arunachal Pradesh,Arunachal Pradesh District 19,Cold Storage,236,3881,24,Under Construction,2021
+INFRA_0890,Arunachal Pradesh,Arunachal Pradesh District 20,Food Processing Unit,134,3319,22,Planned,2025
+INFRA_0891,Arunachal Pradesh,Arunachal Pradesh District 21,Cold Storage,249,581,24,Operational,2024
+INFRA_0892,Arunachal Pradesh,Arunachal Pradesh District 22,Warehouse,459,3226,23,Under Construction,2025
+INFRA_0893,Arunachal Pradesh,Arunachal Pradesh District 23,Dry Storage,15,3842,12,Under Construction,2026
+INFRA_0894,Arunachal Pradesh,Arunachal Pradesh District 24,Warehouse,87,3543,14,Under Construction,2023
+INFRA_0895,Arunachal Pradesh,Arunachal Pradesh District 25,Dry Storage,349,4991,4,Under Construction,2023
+INFRA_0896,Arunachal Pradesh,Arunachal Pradesh District 26,Warehouse,192,2092,23,Under Construction,2021
+INFRA_0897,Arunachal Pradesh,Arunachal Pradesh District 27,Food Processing Unit,231,4952,24,Operational,2024
+INFRA_0898,Arunachal Pradesh,Arunachal Pradesh District 28,Warehouse,433,2236,10,Under Construction,2022
+INFRA_0899,Arunachal Pradesh,Arunachal Pradesh District 29,Mega Food Park,404,3092,12,Planned,2018
+INFRA_0900,Arunachal Pradesh,Arunachal Pradesh District 30,Food Processing Unit,448,1870,15,Under Construction,2026
+INFRA_0901,Assam,Assam District 1,Dry Storage,226,704,15,Under Construction,2025
+INFRA_0902,Assam,Assam District 2,Cold Storage,106,1575,24,Under Construction,2023
+INFRA_0903,Assam,Assam District 3,Mega Food Park,112,2063,10,Under Construction,2024
+INFRA_0904,Assam,Assam District 4,Mega Food Park,273,1047,6,Operational,2026
+INFRA_0905,Assam,Assam District 5,Cold Storage,74,2437,9,Operational,2025
+INFRA_0906,Assam,Assam District 6,Warehouse,426,2865,21,Under Construction,2023
+INFRA_0907,Assam,Assam District 7,Food Processing Unit,469,3863,14,Operational,2024
+INFRA_0908,Assam,Assam District 8,Dry Storage,116,4810,8,Planned,2019
+INFRA_0909,Assam,Assam District 9,Mega Food Park,232,3222,23,Operational,2026
+INFRA_0910,Assam,Assam District 10,Cold Storage,191,3038,23,Planned,2019
+INFRA_0911,Assam,Assam District 11,Warehouse,292,93,9,Planned,2020
+INFRA_0912,Assam,Assam District 12,Mega Food Park,70,2338,17,Planned,2026
+INFRA_0913,Assam,Assam District 13,Cold Storage,400,3701,7,Under Construction,2021
+INFRA_0914,Assam,Assam District 14,Dry Storage,212,2513,20,Operational,2025
+INFRA_0915,Assam,Assam District 15,Food Processing Unit,320,58,13,Under Construction,2018
+INFRA_0916,Assam,Assam District 16,Cold Storage,222,2327,10,Operational,2019
+INFRA_0917,Assam,Assam District 17,Dry Storage,411,4605,3,Operational,2022
+INFRA_0918,Assam,Assam District 18,Food Processing Unit,397,4754,24,Under Construction,2022
+INFRA_0919,Assam,Assam District 19,Mega Food Park,155,2370,17,Under Construction,2018
+INFRA_0920,Assam,Assam District 20,Mega Food Park,247,2456,11,Operational,2023
+INFRA_0921,Assam,Assam District 21,Warehouse,91,1906,17,Under Construction,2018
+INFRA_0922,Assam,Assam District 22,Mega Food Park,263,3676,3,Planned,2026
+INFRA_0923,Assam,Assam District 23,Dry Storage,451,2552,13,Planned,2020
+INFRA_0924,Assam,Assam District 24,Warehouse,17,1043,15,Planned,2018
+INFRA_0925,Assam,Assam District 25,Food Processing Unit,379,3495,23,Planned,2018
+INFRA_0926,Assam,Assam District 26,Cold Storage,136,177,9,Planned,2021
+INFRA_0927,Assam,Assam District 27,Warehouse,371,2905,21,Under Construction,2021
+INFRA_0928,Assam,Assam District 28,Warehouse,29,4681,6,Planned,2024
+INFRA_0929,Assam,Assam District 29,Mega Food Park,173,3079,14,Planned,2023
+INFRA_0930,Assam,Assam District 30,Cold Storage,216,1675,22,Operational,2020
+INFRA_0931,Bihar,Bihar District 1,Food Processing Unit,214,1073,15,Operational,2018
+INFRA_0932,Bihar,Bihar District 2,Mega Food Park,76,4159,1,Planned,2019
+INFRA_0933,Bihar,Bihar District 3,Warehouse,112,166,10,Operational,2020
+INFRA_0934,Bihar,Bihar District 4,Food Processing Unit,301,1298,22,Operational,2024
+INFRA_0935,Bihar,Bihar District 5,Dry Storage,406,4338,8,Under Construction,2019
+INFRA_0936,Bihar,Bihar District 6,Mega Food Park,139,2523,8,Planned,2024
+INFRA_0937,Bihar,Bihar District 7,Warehouse,275,699,25,Planned,2021
+INFRA_0938,Bihar,Bihar District 8,Cold Storage,453,620,22,Planned,2026
+INFRA_0939,Bihar,Bihar District 9,Mega Food Park,267,3790,20,Under Construction,2023
+INFRA_0940,Bihar,Bihar District 10,Cold Storage,450,2247,1,Under Construction,2026
+INFRA_0941,Bihar,Bihar District 11,Mega Food Park,117,4917,16,Under Construction,2019
+INFRA_0942,Bihar,Bihar District 12,Food Processing Unit,54,1806,7,Operational,2020
+INFRA_0943,Bihar,Bihar District 13,Warehouse,369,1382,9,Under Construction,2024
+INFRA_0944,Bihar,Bihar District 14,Mega Food Park,112,1069,11,Operational,2018
+INFRA_0945,Bihar,Bihar District 15,Cold Storage,217,1869,21,Under Construction,2026
+INFRA_0946,Bihar,Bihar District 16,Dry Storage,238,4353,10,Under Construction,2018
+INFRA_0947,Bihar,Bihar District 17,Mega Food Park,159,2394,1,Operational,2023
+INFRA_0948,Bihar,Bihar District 18,Warehouse,266,981,6,Under Construction,2019
+INFRA_0949,Bihar,Bihar District 19,Dry Storage,360,303,19,Planned,2020
+INFRA_0950,Bihar,Bihar District 20,Cold Storage,243,2322,2,Operational,2025
+INFRA_0951,Bihar,Bihar District 21,Food Processing Unit,402,784,13,Under Construction,2025
+INFRA_0952,Bihar,Bihar District 22,Food Processing Unit,50,3541,20,Planned,2023
+INFRA_0953,Bihar,Bihar District 23,Cold Storage,299,2168,15,Under Construction,2022
+INFRA_0954,Bihar,Bihar District 24,Mega Food Park,87,2359,10,Under Construction,2021
+INFRA_0955,Bihar,Bihar District 25,Cold Storage,53,992,11,Planned,2023
+INFRA_0956,Bihar,Bihar District 26,Dry Storage,168,2119,12,Planned,2023
+INFRA_0957,Bihar,Bihar District 27,Food Processing Unit,160,1639,17,Operational,2020
+INFRA_0958,Bihar,Bihar District 28,Food Processing Unit,282,1944,10,Under Construction,2022
+INFRA_0959,Bihar,Bihar District 29,Mega Food Park,478,2442,22,Under Construction,2023
+INFRA_0960,Bihar,Bihar District 30,Cold Storage,183,2010,15,Planned,2021
+INFRA_0961,Chhattisgarh,Chhattisgarh District 1,Dry Storage,280,141,9,Operational,2021
+INFRA_0962,Chhattisgarh,Chhattisgarh District 2,Warehouse,421,1603,24,Planned,2020
+INFRA_0963,Chhattisgarh,Chhattisgarh District 3,Warehouse,17,3399,1,Under Construction,2019
+INFRA_0964,Chhattisgarh,Chhattisgarh District 4,Mega Food Park,75,1385,3,Planned,2019
+INFRA_0965,Chhattisgarh,Chhattisgarh District 5,Dry Storage,350,1047,3,Planned,2021
+INFRA_0966,Chhattisgarh,Chhattisgarh District 6,Dry Storage,409,1042,2,Under Construction,2022
+INFRA_0967,Chhattisgarh,Chhattisgarh District 7,Mega Food Park,460,3374,25,Operational,2026
+INFRA_0968,Chhattisgarh,Chhattisgarh District 8,Mega Food Park,203,1351,14,Planned,2019
+INFRA_0969,Chhattisgarh,Chhattisgarh District 9,Dry Storage,281,2950,9,Under Construction,2020
+INFRA_0970,Chhattisgarh,Chhattisgarh District 10,Dry Storage,324,1136,10,Operational,2021
+INFRA_0971,Chhattisgarh,Chhattisgarh District 11,Cold Storage,138,1230,23,Planned,2026
+INFRA_0972,Chhattisgarh,Chhattisgarh District 12,Cold Storage,152,2533,21,Operational,2020
+INFRA_0973,Chhattisgarh,Chhattisgarh District 13,Warehouse,27,1293,6,Operational,2018
+INFRA_0974,Chhattisgarh,Chhattisgarh District 14,Mega Food Park,399,3261,21,Operational,2020
+INFRA_0975,Chhattisgarh,Chhattisgarh District 15,Warehouse,262,1215,10,Planned,2020
+INFRA_0976,Chhattisgarh,Chhattisgarh District 16,Warehouse,127,2493,3,Under Construction,2018
+INFRA_0977,Chhattisgarh,Chhattisgarh District 17,Cold Storage,19,4200,24,Planned,2024
+INFRA_0978,Chhattisgarh,Chhattisgarh District 18,Dry Storage,66,2391,13,Planned,2020
+INFRA_0979,Chhattisgarh,Chhattisgarh District 19,Cold Storage,100,3350,15,Planned,2020
+INFRA_0980,Chhattisgarh,Chhattisgarh District 20,Warehouse,214,820,7,Planned,2025
+INFRA_0981,Chhattisgarh,Chhattisgarh District 21,Mega Food Park,496,2241,22,Under Construction,2025
+INFRA_0982,Chhattisgarh,Chhattisgarh District 22,Warehouse,450,1960,18,Planned,2023
+INFRA_0983,Chhattisgarh,Chhattisgarh District 23,Dry Storage,298,3492,3,Under Construction,2021
+INFRA_0984,Chhattisgarh,Chhattisgarh District 24,Cold Storage,201,1962,1,Operational,2025
+INFRA_0985,Chhattisgarh,Chhattisgarh District 25,Cold Storage,481,1497,5,Operational,2021
+INFRA_0986,Chhattisgarh,Chhattisgarh District 26,Warehouse,168,2732,24,Planned,2019
+INFRA_0987,Chhattisgarh,Chhattisgarh District 27,Mega Food Park,395,1775,19,Operational,2020
+INFRA_0988,Chhattisgarh,Chhattisgarh District 28,Mega Food Park,291,3411,9,Planned,2026
+INFRA_0989,Chhattisgarh,Chhattisgarh District 29,Food Processing Unit,10,3987,13,Planned,2026
+INFRA_0990,Chhattisgarh,Chhattisgarh District 30,Dry Storage,370,3940,25,Under Construction,2020
+INFRA_0991,Goa,Goa District 1,Dry Storage,470,177,11,Under Construction,2020
+INFRA_0992,Goa,Goa District 2,Food Processing Unit,120,2788,23,Planned,2022
+INFRA_0993,Goa,Goa District 3,Dry Storage,376,1234,7,Planned,2019
+INFRA_0994,Goa,Goa District 4,Food Processing Unit,386,3014,24,Planned,2024
+INFRA_0995,Goa,Goa District 5,Food Processing Unit,283,4748,5,Operational,2021
+INFRA_0996,Goa,Goa District 6,Warehouse,59,2416,10,Operational,2025
+INFRA_0997,Goa,Goa District 7,Cold Storage,487,338,15,Under Construction,2018
+INFRA_0998,Goa,Goa District 8,Cold Storage,226,4778,23,Operational,2020
+INFRA_0999,Goa,Goa District 9,Cold Storage,121,3503,7,Planned,2024
+INFRA_1000,Goa,Goa District 10,Dry Storage,350,4428,3,Operational,2019

@@ -1,0 +1,1001 @@
+scheme_id,scheme_name,state,district,sector,subsidy_percent,max_funding_inr,beneficiary_type,application_mode
+SCHEME_0001,Operation Greens,Sikkim,Sikkim District 1,Spices,35,486000000,MSME,State Nodal Agency
+SCHEME_0002,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 20,Multi-sector,35,469000000,MSME,Online
+SCHEME_0003,PM Formalisation of Micro Food Processing Enterprises (PMFME),Karnataka,Karnataka District 25,Grains,50,330000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0004,Mega Food Park Scheme,Andhra Pradesh,Andhra Pradesh District 24,Dairy,50,154000000,Cooperative,Online
+SCHEME_0005,Food Safety & Quality Assurance Infrastructure,Tamil Nadu,Tamil Nadu District 30,Grains,35,474000000,Cooperative,Online
+SCHEME_0006,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 14,Grains,25,338000000,Cooperative,Online
+SCHEME_0007,Pradhan Mantri Kisan Sampada Yojana,Uttarakhand,Uttarakhand District 17,Fisheries,50,309000000,Startup,Online
+SCHEME_0008,Cold Chain Infrastructure Scheme,Rajasthan,Rajasthan District 15,Meat Processing,50,325000000,MSME,Online
+SCHEME_0009,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tamil Nadu,Tamil Nadu District 14,Multi-sector,60,254000000,Startup,Online
+SCHEME_0010,Operation Greens,Himachal Pradesh,Himachal Pradesh District 21,Grains,50,15000000,MSME,Online
+SCHEME_0011,Cold Chain Infrastructure Scheme,Assam,Assam District 9,Dairy,60,161000000,Startup,Online
+SCHEME_0012,Operation Greens,Chhattisgarh,Chhattisgarh District 24,Dairy,25,153000000,Startup,Online
+SCHEME_0013,Food Safety & Quality Assurance Infrastructure,Madhya Pradesh,Madhya Pradesh District 1,Dairy,25,389000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0014,Food Safety & Quality Assurance Infrastructure,Arunachal Pradesh,Arunachal Pradesh District 9,Spices,60,30000000,Farmer Producer Organization,Online
+SCHEME_0015,Agro Processing Cluster Scheme,Telangana,Telangana District 4,Fisheries,35,214000000,Startup,Online
+SCHEME_0016,Mega Food Park Scheme,Haryana,Haryana District 19,Grains,50,70000000,MSME,State Nodal Agency
+SCHEME_0017,Mega Food Park Scheme,Nagaland,Nagaland District 12,Multi-sector,60,450000000,MSME,State Nodal Agency
+SCHEME_0018,Cold Chain Infrastructure Scheme,Tripura,Tripura District 17,Spices,60,16000000,MSME,Online
+SCHEME_0019,Mega Food Park Scheme,Kerala,Kerala District 3,Fisheries,35,16000000,Farmer Producer Organization,Online
+SCHEME_0020,Operation Greens,Manipur,Manipur District 27,Multi-sector,60,111000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0021,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 6,Meat Processing,25,20000000,Startup,Online
+SCHEME_0022,Cold Chain Infrastructure Scheme,Rajasthan,Rajasthan District 9,Fisheries,60,144000000,MSME,State Nodal Agency
+SCHEME_0023,PM Formalisation of Micro Food Processing Enterprises (PMFME),Meghalaya,Meghalaya District 24,Fruits & Vegetables,35,341000000,Cooperative,Online
+SCHEME_0024,Food Safety & Quality Assurance Infrastructure,Manipur,Manipur District 15,Spices,50,230000000,MSME,Online
+SCHEME_0025,PM Formalisation of Micro Food Processing Enterprises (PMFME),Bihar,Bihar District 3,Dairy,25,500000000,MSME,State Nodal Agency
+SCHEME_0026,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 2,Multi-sector,50,82000000,Farmer Producer Organization,Online
+SCHEME_0027,Agro Processing Cluster Scheme,Tripura,Tripura District 16,Grains,35,274000000,Startup,Online
+SCHEME_0028,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 16,Fisheries,60,428000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0029,Food Safety & Quality Assurance Infrastructure,Nagaland,Nagaland District 27,Grains,60,85000000,Farmer Producer Organization,Online
+SCHEME_0030,Food Safety & Quality Assurance Infrastructure,Odisha,Odisha District 11,Fruits & Vegetables,50,28000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0031,Food Safety & Quality Assurance Infrastructure,Andhra Pradesh,Andhra Pradesh District 1,Fisheries,35,311000000,MSME,State Nodal Agency
+SCHEME_0032,Operation Greens,Rajasthan,Rajasthan District 29,Fruits & Vegetables,25,10000000,Cooperative,State Nodal Agency
+SCHEME_0033,Pradhan Mantri Kisan Sampada Yojana,Tripura,Tripura District 11,Meat Processing,50,163000000,Farmer Producer Organization,Online
+SCHEME_0034,Operation Greens,Meghalaya,Meghalaya District 4,Multi-sector,25,123000000,Startup,State Nodal Agency
+SCHEME_0035,Cold Chain Infrastructure Scheme,Andhra Pradesh,Andhra Pradesh District 4,Meat Processing,25,66000000,MSME,State Nodal Agency
+SCHEME_0036,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 12,Fruits & Vegetables,25,224000000,Farmer Producer Organization,Online
+SCHEME_0037,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 24,Spices,60,267000000,Cooperative,Online
+SCHEME_0038,Operation Greens,Manipur,Manipur District 2,Multi-sector,60,63000000,Startup,State Nodal Agency
+SCHEME_0039,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 6,Spices,25,238000000,Cooperative,State Nodal Agency
+SCHEME_0040,Cold Chain Infrastructure Scheme,Karnataka,Karnataka District 30,Multi-sector,60,95000000,Cooperative,Online
+SCHEME_0041,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 17,Fruits & Vegetables,35,456000000,Cooperative,Online
+SCHEME_0042,Pradhan Mantri Kisan Sampada Yojana,Telangana,Telangana District 13,Fruits & Vegetables,60,224000000,Cooperative,State Nodal Agency
+SCHEME_0043,Cold Chain Infrastructure Scheme,Mizoram,Mizoram District 24,Multi-sector,25,359000000,Startup,State Nodal Agency
+SCHEME_0044,Pradhan Mantri Kisan Sampada Yojana,Karnataka,Karnataka District 25,Multi-sector,60,106000000,Cooperative,State Nodal Agency
+SCHEME_0045,Food Safety & Quality Assurance Infrastructure,Punjab,Punjab District 13,Spices,60,407000000,Cooperative,State Nodal Agency
+SCHEME_0046,Cold Chain Infrastructure Scheme,Haryana,Haryana District 13,Fisheries,50,304000000,Cooperative,Online
+SCHEME_0047,Food Safety & Quality Assurance Infrastructure,Tamil Nadu,Tamil Nadu District 3,Multi-sector,60,301000000,Startup,Online
+SCHEME_0048,Operation Greens,Bihar,Bihar District 1,Spices,50,17000000,Cooperative,Online
+SCHEME_0049,Operation Greens,Uttarakhand,Uttarakhand District 27,Meat Processing,35,239000000,MSME,Online
+SCHEME_0050,Operation Greens,Andhra Pradesh,Andhra Pradesh District 17,Fisheries,25,103000000,Startup,State Nodal Agency
+SCHEME_0051,Mega Food Park Scheme,Mizoram,Mizoram District 27,Fisheries,35,129000000,MSME,State Nodal Agency
+SCHEME_0052,Pradhan Mantri Kisan Sampada Yojana,Himachal Pradesh,Himachal Pradesh District 20,Grains,50,194000000,Startup,Online
+SCHEME_0053,Food Safety & Quality Assurance Infrastructure,Madhya Pradesh,Madhya Pradesh District 5,Grains,50,289000000,Farmer Producer Organization,Online
+SCHEME_0054,Pradhan Mantri Kisan Sampada Yojana,Maharashtra,Maharashtra District 24,Fruits & Vegetables,35,88000000,Farmer Producer Organization,Online
+SCHEME_0055,Operation Greens,Goa,Goa District 9,Grains,25,162000000,Cooperative,State Nodal Agency
+SCHEME_0056,Agro Processing Cluster Scheme,Maharashtra,Maharashtra District 13,Multi-sector,35,52000000,MSME,State Nodal Agency
+SCHEME_0057,Agro Processing Cluster Scheme,Sikkim,Sikkim District 9,Dairy,25,123000000,MSME,Online
+SCHEME_0058,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 10,Fruits & Vegetables,35,125000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0059,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 4,Spices,60,336000000,Startup,Online
+SCHEME_0060,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 2,Grains,50,114000000,MSME,Online
+SCHEME_0061,Operation Greens,Haryana,Haryana District 13,Multi-sector,50,299000000,MSME,State Nodal Agency
+SCHEME_0062,Pradhan Mantri Kisan Sampada Yojana,Haryana,Haryana District 26,Fruits & Vegetables,50,427000000,Farmer Producer Organization,Online
+SCHEME_0063,Mega Food Park Scheme,Goa,Goa District 15,Dairy,50,391000000,MSME,Online
+SCHEME_0064,Food Safety & Quality Assurance Infrastructure,Karnataka,Karnataka District 18,Fruits & Vegetables,50,84000000,Startup,State Nodal Agency
+SCHEME_0065,Operation Greens,Sikkim,Sikkim District 9,Grains,35,183000000,Cooperative,State Nodal Agency
+SCHEME_0066,Food Safety & Quality Assurance Infrastructure,West Bengal,West Bengal District 19,Fruits & Vegetables,60,166000000,Cooperative,State Nodal Agency
+SCHEME_0067,Food Safety & Quality Assurance Infrastructure,Jharkhand,Jharkhand District 5,Fisheries,60,278000000,Cooperative,Online
+SCHEME_0068,PM Formalisation of Micro Food Processing Enterprises (PMFME),Gujarat,Gujarat District 30,Fruits & Vegetables,35,332000000,MSME,Online
+SCHEME_0069,Agro Processing Cluster Scheme,West Bengal,West Bengal District 22,Fruits & Vegetables,60,360000000,Startup,Online
+SCHEME_0070,Agro Processing Cluster Scheme,Tripura,Tripura District 2,Fisheries,35,80000000,Farmer Producer Organization,Online
+SCHEME_0071,Operation Greens,Madhya Pradesh,Madhya Pradesh District 4,Grains,60,432000000,Cooperative,State Nodal Agency
+SCHEME_0072,Pradhan Mantri Kisan Sampada Yojana,Jharkhand,Jharkhand District 24,Multi-sector,25,383000000,MSME,State Nodal Agency
+SCHEME_0073,Operation Greens,Bihar,Bihar District 29,Fisheries,25,486000000,Cooperative,State Nodal Agency
+SCHEME_0074,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 2,Fisheries,25,250000000,Cooperative,State Nodal Agency
+SCHEME_0075,Operation Greens,Tripura,Tripura District 10,Grains,50,355000000,Startup,State Nodal Agency
+SCHEME_0076,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 25,Meat Processing,25,466000000,Farmer Producer Organization,Online
+SCHEME_0077,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 19,Meat Processing,50,268000000,Farmer Producer Organization,Online
+SCHEME_0078,PM Formalisation of Micro Food Processing Enterprises (PMFME),Uttarakhand,Uttarakhand District 5,Meat Processing,60,495000000,Cooperative,Online
+SCHEME_0079,Cold Chain Infrastructure Scheme,Nagaland,Nagaland District 6,Fisheries,25,421000000,Cooperative,Online
+SCHEME_0080,Cold Chain Infrastructure Scheme,Uttarakhand,Uttarakhand District 29,Dairy,25,121000000,MSME,State Nodal Agency
+SCHEME_0081,Operation Greens,Maharashtra,Maharashtra District 8,Dairy,35,142000000,MSME,Online
+SCHEME_0082,Agro Processing Cluster Scheme,Assam,Assam District 28,Spices,50,130000000,MSME,State Nodal Agency
+SCHEME_0083,Operation Greens,West Bengal,West Bengal District 30,Fisheries,25,347000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0084,PM Formalisation of Micro Food Processing Enterprises (PMFME),Himachal Pradesh,Himachal Pradesh District 1,Meat Processing,50,88000000,MSME,State Nodal Agency
+SCHEME_0085,Cold Chain Infrastructure Scheme,Assam,Assam District 8,Fisheries,35,365000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0086,Food Safety & Quality Assurance Infrastructure,Jharkhand,Jharkhand District 11,Spices,50,441000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0087,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 11,Dairy,25,157000000,Cooperative,Online
+SCHEME_0088,Mega Food Park Scheme,Karnataka,Karnataka District 30,Meat Processing,50,37000000,Startup,State Nodal Agency
+SCHEME_0089,Cold Chain Infrastructure Scheme,Telangana,Telangana District 17,Spices,35,298000000,MSME,Online
+SCHEME_0090,Cold Chain Infrastructure Scheme,Mizoram,Mizoram District 15,Fisheries,35,296000000,MSME,Online
+SCHEME_0091,Food Safety & Quality Assurance Infrastructure,Goa,Goa District 17,Multi-sector,50,285000000,Startup,State Nodal Agency
+SCHEME_0092,Food Safety & Quality Assurance Infrastructure,West Bengal,West Bengal District 3,Fisheries,35,496000000,MSME,State Nodal Agency
+SCHEME_0093,Operation Greens,Sikkim,Sikkim District 24,Grains,25,466000000,Startup,Online
+SCHEME_0094,Pradhan Mantri Kisan Sampada Yojana,Kerala,Kerala District 22,Spices,35,308000000,Startup,State Nodal Agency
+SCHEME_0095,Agro Processing Cluster Scheme,Himachal Pradesh,Himachal Pradesh District 24,Grains,50,233000000,Cooperative,State Nodal Agency
+SCHEME_0096,Mega Food Park Scheme,Odisha,Odisha District 26,Spices,60,68000000,Startup,Online
+SCHEME_0097,Mega Food Park Scheme,Gujarat,Gujarat District 7,Fruits & Vegetables,25,395000000,Farmer Producer Organization,Online
+SCHEME_0098,Mega Food Park Scheme,Arunachal Pradesh,Arunachal Pradesh District 20,Fruits & Vegetables,50,122000000,Cooperative,Online
+SCHEME_0099,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 25,Spices,25,270000000,Cooperative,Online
+SCHEME_0100,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 21,Fisheries,35,369000000,MSME,Online
+SCHEME_0101,Mega Food Park Scheme,Rajasthan,Rajasthan District 3,Spices,50,48000000,Farmer Producer Organization,Online
+SCHEME_0102,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 6,Meat Processing,60,290000000,Cooperative,State Nodal Agency
+SCHEME_0103,Mega Food Park Scheme,Mizoram,Mizoram District 15,Fruits & Vegetables,25,260000000,Startup,Online
+SCHEME_0104,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 23,Spices,60,210000000,MSME,State Nodal Agency
+SCHEME_0105,Agro Processing Cluster Scheme,Uttar Pradesh,Uttar Pradesh District 8,Meat Processing,50,166000000,MSME,State Nodal Agency
+SCHEME_0106,Mega Food Park Scheme,Goa,Goa District 15,Spices,60,356000000,Startup,State Nodal Agency
+SCHEME_0107,PM Formalisation of Micro Food Processing Enterprises (PMFME),Goa,Goa District 20,Dairy,25,304000000,MSME,State Nodal Agency
+SCHEME_0108,Pradhan Mantri Kisan Sampada Yojana,Kerala,Kerala District 27,Meat Processing,60,290000000,MSME,Online
+SCHEME_0109,Pradhan Mantri Kisan Sampada Yojana,Telangana,Telangana District 12,Fisheries,50,50000000,MSME,Online
+SCHEME_0110,Operation Greens,Jharkhand,Jharkhand District 6,Dairy,60,300000000,Startup,State Nodal Agency
+SCHEME_0111,PM Formalisation of Micro Food Processing Enterprises (PMFME),Meghalaya,Meghalaya District 17,Fruits & Vegetables,25,394000000,MSME,Online
+SCHEME_0112,Cold Chain Infrastructure Scheme,Manipur,Manipur District 10,Fisheries,50,404000000,MSME,Online
+SCHEME_0113,PM Formalisation of Micro Food Processing Enterprises (PMFME),Andhra Pradesh,Andhra Pradesh District 4,Multi-sector,50,68000000,Startup,State Nodal Agency
+SCHEME_0114,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 22,Grains,50,164000000,Startup,Online
+SCHEME_0115,Operation Greens,Chhattisgarh,Chhattisgarh District 1,Multi-sector,50,496000000,Cooperative,Online
+SCHEME_0116,Mega Food Park Scheme,Karnataka,Karnataka District 15,Spices,60,43000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0117,Mega Food Park Scheme,Sikkim,Sikkim District 7,Fisheries,60,264000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0118,Mega Food Park Scheme,Uttarakhand,Uttarakhand District 24,Dairy,50,416000000,Cooperative,Online
+SCHEME_0119,Agro Processing Cluster Scheme,Nagaland,Nagaland District 30,Fruits & Vegetables,35,111000000,MSME,Online
+SCHEME_0120,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 21,Fruits & Vegetables,50,138000000,Cooperative,Online
+SCHEME_0121,Pradhan Mantri Kisan Sampada Yojana,Tamil Nadu,Tamil Nadu District 26,Fisheries,35,25000000,Startup,State Nodal Agency
+SCHEME_0122,Mega Food Park Scheme,Bihar,Bihar District 3,Meat Processing,60,295000000,MSME,Online
+SCHEME_0123,Operation Greens,Uttar Pradesh,Uttar Pradesh District 23,Meat Processing,25,51000000,Cooperative,State Nodal Agency
+SCHEME_0124,Operation Greens,Jharkhand,Jharkhand District 10,Multi-sector,25,378000000,Farmer Producer Organization,Online
+SCHEME_0125,Food Safety & Quality Assurance Infrastructure,Jharkhand,Jharkhand District 24,Dairy,50,422000000,Cooperative,Online
+SCHEME_0126,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 17,Fisheries,50,429000000,Startup,Online
+SCHEME_0127,Pradhan Mantri Kisan Sampada Yojana,Punjab,Punjab District 12,Meat Processing,35,184000000,MSME,State Nodal Agency
+SCHEME_0128,Pradhan Mantri Kisan Sampada Yojana,Manipur,Manipur District 13,Multi-sector,60,225000000,Cooperative,Online
+SCHEME_0129,PM Formalisation of Micro Food Processing Enterprises (PMFME),Telangana,Telangana District 27,Grains,60,287000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0130,Cold Chain Infrastructure Scheme,Arunachal Pradesh,Arunachal Pradesh District 17,Meat Processing,25,123000000,Cooperative,State Nodal Agency
+SCHEME_0131,Cold Chain Infrastructure Scheme,Jharkhand,Jharkhand District 17,Spices,50,487000000,Startup,Online
+SCHEME_0132,Agro Processing Cluster Scheme,Andhra Pradesh,Andhra Pradesh District 19,Dairy,60,418000000,MSME,State Nodal Agency
+SCHEME_0133,PM Formalisation of Micro Food Processing Enterprises (PMFME),Maharashtra,Maharashtra District 14,Spices,60,406000000,MSME,Online
+SCHEME_0134,Pradhan Mantri Kisan Sampada Yojana,Manipur,Manipur District 12,Meat Processing,25,147000000,Startup,State Nodal Agency
+SCHEME_0135,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 7,Fruits & Vegetables,35,423000000,Cooperative,State Nodal Agency
+SCHEME_0136,PM Formalisation of Micro Food Processing Enterprises (PMFME),Punjab,Punjab District 10,Multi-sector,35,70000000,Cooperative,Online
+SCHEME_0137,Mega Food Park Scheme,Arunachal Pradesh,Arunachal Pradesh District 13,Multi-sector,60,426000000,Startup,State Nodal Agency
+SCHEME_0138,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 16,Grains,25,420000000,Startup,Online
+SCHEME_0139,Pradhan Mantri Kisan Sampada Yojana,Himachal Pradesh,Himachal Pradesh District 22,Fruits & Vegetables,25,350000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0140,PM Formalisation of Micro Food Processing Enterprises (PMFME),Himachal Pradesh,Himachal Pradesh District 16,Meat Processing,60,451000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0141,Agro Processing Cluster Scheme,Nagaland,Nagaland District 14,Multi-sector,25,264000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0142,Food Safety & Quality Assurance Infrastructure,Assam,Assam District 20,Fisheries,60,143000000,MSME,Online
+SCHEME_0143,Food Safety & Quality Assurance Infrastructure,Uttarakhand,Uttarakhand District 2,Fruits & Vegetables,50,235000000,Cooperative,Online
+SCHEME_0144,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 30,Meat Processing,60,69000000,Cooperative,Online
+SCHEME_0145,Food Safety & Quality Assurance Infrastructure,Telangana,Telangana District 3,Meat Processing,60,115000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0146,Mega Food Park Scheme,Andhra Pradesh,Andhra Pradesh District 13,Fruits & Vegetables,35,221000000,MSME,State Nodal Agency
+SCHEME_0147,Food Safety & Quality Assurance Infrastructure,Karnataka,Karnataka District 4,Grains,25,70000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0148,Mega Food Park Scheme,Manipur,Manipur District 12,Fruits & Vegetables,35,454000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0149,Mega Food Park Scheme,Karnataka,Karnataka District 1,Fruits & Vegetables,60,236000000,MSME,Online
+SCHEME_0150,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 18,Fisheries,25,43000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0151,Cold Chain Infrastructure Scheme,Tamil Nadu,Tamil Nadu District 27,Fruits & Vegetables,50,444000000,Cooperative,State Nodal Agency
+SCHEME_0152,Operation Greens,Gujarat,Gujarat District 4,Multi-sector,25,415000000,MSME,Online
+SCHEME_0153,Agro Processing Cluster Scheme,Mizoram,Mizoram District 19,Grains,60,236000000,MSME,Online
+SCHEME_0154,Mega Food Park Scheme,Rajasthan,Rajasthan District 4,Multi-sector,50,210000000,Cooperative,State Nodal Agency
+SCHEME_0155,Operation Greens,Tamil Nadu,Tamil Nadu District 15,Grains,50,489000000,Farmer Producer Organization,Online
+SCHEME_0156,Cold Chain Infrastructure Scheme,Haryana,Haryana District 5,Fruits & Vegetables,50,157000000,Startup,State Nodal Agency
+SCHEME_0157,Agro Processing Cluster Scheme,Andhra Pradesh,Andhra Pradesh District 3,Grains,25,500000000,Cooperative,State Nodal Agency
+SCHEME_0158,Agro Processing Cluster Scheme,Sikkim,Sikkim District 6,Grains,60,44000000,Cooperative,Online
+SCHEME_0159,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 14,Multi-sector,50,491000000,MSME,Online
+SCHEME_0160,Mega Food Park Scheme,Himachal Pradesh,Himachal Pradesh District 5,Fruits & Vegetables,35,177000000,MSME,Online
+SCHEME_0161,Operation Greens,Odisha,Odisha District 4,Multi-sector,50,241000000,Farmer Producer Organization,Online
+SCHEME_0162,Agro Processing Cluster Scheme,Telangana,Telangana District 24,Dairy,35,353000000,Startup,State Nodal Agency
+SCHEME_0163,Pradhan Mantri Kisan Sampada Yojana,Jharkhand,Jharkhand District 24,Meat Processing,60,497000000,MSME,State Nodal Agency
+SCHEME_0164,PM Formalisation of Micro Food Processing Enterprises (PMFME),Goa,Goa District 20,Spices,35,416000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0165,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tripura,Tripura District 26,Fisheries,50,473000000,MSME,State Nodal Agency
+SCHEME_0166,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 8,Dairy,50,313000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0167,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 2,Meat Processing,25,323000000,MSME,State Nodal Agency
+SCHEME_0168,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 6,Fruits & Vegetables,25,183000000,MSME,Online
+SCHEME_0169,Food Safety & Quality Assurance Infrastructure,Tamil Nadu,Tamil Nadu District 27,Spices,50,75000000,Startup,Online
+SCHEME_0170,Agro Processing Cluster Scheme,Telangana,Telangana District 22,Fisheries,35,63000000,Startup,Online
+SCHEME_0171,PM Formalisation of Micro Food Processing Enterprises (PMFME),Manipur,Manipur District 24,Meat Processing,50,324000000,Startup,Online
+SCHEME_0172,Food Safety & Quality Assurance Infrastructure,Punjab,Punjab District 15,Dairy,35,488000000,MSME,State Nodal Agency
+SCHEME_0173,Operation Greens,Uttar Pradesh,Uttar Pradesh District 22,Spices,25,430000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0174,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 28,Spices,25,287000000,MSME,State Nodal Agency
+SCHEME_0175,Agro Processing Cluster Scheme,Assam,Assam District 4,Fisheries,50,268000000,MSME,Online
+SCHEME_0176,Cold Chain Infrastructure Scheme,Uttarakhand,Uttarakhand District 10,Meat Processing,25,102000000,Startup,Online
+SCHEME_0177,Cold Chain Infrastructure Scheme,Uttarakhand,Uttarakhand District 2,Grains,25,216000000,Cooperative,State Nodal Agency
+SCHEME_0178,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 11,Dairy,25,152000000,MSME,Online
+SCHEME_0179,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 22,Fisheries,60,84000000,Startup,State Nodal Agency
+SCHEME_0180,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 22,Dairy,60,46000000,MSME,State Nodal Agency
+SCHEME_0181,Mega Food Park Scheme,Telangana,Telangana District 2,Spices,25,141000000,Cooperative,Online
+SCHEME_0182,PM Formalisation of Micro Food Processing Enterprises (PMFME),Meghalaya,Meghalaya District 5,Meat Processing,60,69000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0183,Mega Food Park Scheme,Mizoram,Mizoram District 20,Multi-sector,50,404000000,MSME,Online
+SCHEME_0184,Cold Chain Infrastructure Scheme,Assam,Assam District 3,Dairy,25,461000000,Startup,State Nodal Agency
+SCHEME_0185,Agro Processing Cluster Scheme,Manipur,Manipur District 12,Multi-sector,60,45000000,Farmer Producer Organization,Online
+SCHEME_0186,Operation Greens,Manipur,Manipur District 8,Meat Processing,60,238000000,Startup,Online
+SCHEME_0187,Food Safety & Quality Assurance Infrastructure,Tamil Nadu,Tamil Nadu District 7,Spices,60,71000000,Farmer Producer Organization,Online
+SCHEME_0188,Operation Greens,Haryana,Haryana District 14,Fruits & Vegetables,60,405000000,MSME,State Nodal Agency
+SCHEME_0189,Food Safety & Quality Assurance Infrastructure,Manipur,Manipur District 16,Grains,25,323000000,MSME,Online
+SCHEME_0190,Pradhan Mantri Kisan Sampada Yojana,West Bengal,West Bengal District 30,Meat Processing,50,152000000,MSME,Online
+SCHEME_0191,Agro Processing Cluster Scheme,Madhya Pradesh,Madhya Pradesh District 13,Fisheries,50,261000000,Startup,Online
+SCHEME_0192,PM Formalisation of Micro Food Processing Enterprises (PMFME),Bihar,Bihar District 21,Dairy,35,422000000,Cooperative,State Nodal Agency
+SCHEME_0193,Mega Food Park Scheme,Rajasthan,Rajasthan District 9,Fisheries,25,62000000,Startup,State Nodal Agency
+SCHEME_0194,Mega Food Park Scheme,Tamil Nadu,Tamil Nadu District 27,Meat Processing,25,417000000,Startup,Online
+SCHEME_0195,PM Formalisation of Micro Food Processing Enterprises (PMFME),Nagaland,Nagaland District 24,Fruits & Vegetables,25,100000000,Startup,Online
+SCHEME_0196,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 13,Multi-sector,50,465000000,MSME,State Nodal Agency
+SCHEME_0197,Mega Food Park Scheme,Manipur,Manipur District 26,Spices,60,201000000,MSME,Online
+SCHEME_0198,Operation Greens,Himachal Pradesh,Himachal Pradesh District 6,Meat Processing,50,257000000,Startup,Online
+SCHEME_0199,Agro Processing Cluster Scheme,Himachal Pradesh,Himachal Pradesh District 21,Meat Processing,50,283000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0200,PM Formalisation of Micro Food Processing Enterprises (PMFME),Chhattisgarh,Chhattisgarh District 26,Fruits & Vegetables,50,57000000,Startup,State Nodal Agency
+SCHEME_0201,Mega Food Park Scheme,Uttar Pradesh,Uttar Pradesh District 9,Fruits & Vegetables,35,264000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0202,Mega Food Park Scheme,West Bengal,West Bengal District 21,Meat Processing,50,287000000,Startup,State Nodal Agency
+SCHEME_0203,Cold Chain Infrastructure Scheme,Bihar,Bihar District 29,Dairy,60,323000000,Cooperative,State Nodal Agency
+SCHEME_0204,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 14,Spices,25,284000000,MSME,State Nodal Agency
+SCHEME_0205,Operation Greens,Madhya Pradesh,Madhya Pradesh District 15,Meat Processing,35,397000000,Startup,Online
+SCHEME_0206,Agro Processing Cluster Scheme,Rajasthan,Rajasthan District 21,Fruits & Vegetables,50,313000000,Farmer Producer Organization,Online
+SCHEME_0207,Agro Processing Cluster Scheme,Uttar Pradesh,Uttar Pradesh District 24,Spices,60,313000000,Startup,Online
+SCHEME_0208,PM Formalisation of Micro Food Processing Enterprises (PMFME),Manipur,Manipur District 29,Spices,60,119000000,Cooperative,Online
+SCHEME_0209,Mega Food Park Scheme,Nagaland,Nagaland District 25,Multi-sector,60,492000000,Startup,State Nodal Agency
+SCHEME_0210,Operation Greens,Meghalaya,Meghalaya District 21,Multi-sector,35,377000000,Startup,State Nodal Agency
+SCHEME_0211,Agro Processing Cluster Scheme,Karnataka,Karnataka District 4,Fisheries,60,66000000,Cooperative,State Nodal Agency
+SCHEME_0212,Food Safety & Quality Assurance Infrastructure,Madhya Pradesh,Madhya Pradesh District 18,Fruits & Vegetables,50,173000000,Cooperative,State Nodal Agency
+SCHEME_0213,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 6,Spices,60,296000000,Cooperative,State Nodal Agency
+SCHEME_0214,Mega Food Park Scheme,Uttarakhand,Uttarakhand District 30,Fisheries,35,193000000,MSME,State Nodal Agency
+SCHEME_0215,Mega Food Park Scheme,Nagaland,Nagaland District 12,Fisheries,25,348000000,Farmer Producer Organization,Online
+SCHEME_0216,Cold Chain Infrastructure Scheme,Nagaland,Nagaland District 8,Grains,50,164000000,Startup,State Nodal Agency
+SCHEME_0217,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 17,Multi-sector,25,312000000,Cooperative,State Nodal Agency
+SCHEME_0218,Operation Greens,Odisha,Odisha District 19,Multi-sector,25,169000000,MSME,Online
+SCHEME_0219,Agro Processing Cluster Scheme,Bihar,Bihar District 30,Fisheries,60,180000000,Startup,State Nodal Agency
+SCHEME_0220,Agro Processing Cluster Scheme,Sikkim,Sikkim District 8,Grains,35,329000000,Cooperative,State Nodal Agency
+SCHEME_0221,Mega Food Park Scheme,Gujarat,Gujarat District 30,Fisheries,25,151000000,MSME,State Nodal Agency
+SCHEME_0222,PM Formalisation of Micro Food Processing Enterprises (PMFME),Sikkim,Sikkim District 6,Grains,50,485000000,MSME,State Nodal Agency
+SCHEME_0223,Pradhan Mantri Kisan Sampada Yojana,Kerala,Kerala District 18,Dairy,25,190000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0224,Operation Greens,Karnataka,Karnataka District 7,Spices,25,415000000,Cooperative,Online
+SCHEME_0225,Mega Food Park Scheme,Andhra Pradesh,Andhra Pradesh District 21,Meat Processing,35,220000000,Farmer Producer Organization,Online
+SCHEME_0226,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 19,Spices,50,159000000,Startup,Online
+SCHEME_0227,Operation Greens,Haryana,Haryana District 18,Grains,35,162000000,Startup,State Nodal Agency
+SCHEME_0228,Operation Greens,Maharashtra,Maharashtra District 23,Meat Processing,35,33000000,Startup,State Nodal Agency
+SCHEME_0229,Pradhan Mantri Kisan Sampada Yojana,Punjab,Punjab District 17,Dairy,60,117000000,Startup,State Nodal Agency
+SCHEME_0230,Food Safety & Quality Assurance Infrastructure,Nagaland,Nagaland District 7,Fisheries,50,132000000,MSME,Online
+SCHEME_0231,Food Safety & Quality Assurance Infrastructure,Madhya Pradesh,Madhya Pradesh District 12,Multi-sector,60,473000000,Startup,State Nodal Agency
+SCHEME_0232,PM Formalisation of Micro Food Processing Enterprises (PMFME),Punjab,Punjab District 16,Fruits & Vegetables,35,163000000,Farmer Producer Organization,Online
+SCHEME_0233,Operation Greens,Bihar,Bihar District 12,Grains,35,218000000,Cooperative,State Nodal Agency
+SCHEME_0234,Pradhan Mantri Kisan Sampada Yojana,Himachal Pradesh,Himachal Pradesh District 22,Multi-sector,35,278000000,MSME,State Nodal Agency
+SCHEME_0235,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 1,Spices,35,451000000,MSME,Online
+SCHEME_0236,Mega Food Park Scheme,Gujarat,Gujarat District 14,Fruits & Vegetables,50,162000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0237,Mega Food Park Scheme,Odisha,Odisha District 8,Grains,25,63000000,Startup,Online
+SCHEME_0238,PM Formalisation of Micro Food Processing Enterprises (PMFME),Sikkim,Sikkim District 28,Spices,25,465000000,MSME,Online
+SCHEME_0239,Mega Food Park Scheme,Nagaland,Nagaland District 24,Dairy,60,158000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0240,Mega Food Park Scheme,Madhya Pradesh,Madhya Pradesh District 12,Multi-sector,50,148000000,MSME,State Nodal Agency
+SCHEME_0241,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 1,Dairy,35,138000000,Startup,Online
+SCHEME_0242,Cold Chain Infrastructure Scheme,Jharkhand,Jharkhand District 2,Dairy,35,122000000,Farmer Producer Organization,Online
+SCHEME_0243,PM Formalisation of Micro Food Processing Enterprises (PMFME),Kerala,Kerala District 2,Grains,60,288000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0244,PM Formalisation of Micro Food Processing Enterprises (PMFME),Gujarat,Gujarat District 3,Spices,50,453000000,MSME,Online
+SCHEME_0245,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 27,Fruits & Vegetables,25,26000000,Startup,Online
+SCHEME_0246,PM Formalisation of Micro Food Processing Enterprises (PMFME),Jharkhand,Jharkhand District 20,Fisheries,60,111000000,Farmer Producer Organization,Online
+SCHEME_0247,Mega Food Park Scheme,Odisha,Odisha District 12,Grains,25,201000000,Cooperative,Online
+SCHEME_0248,Mega Food Park Scheme,Gujarat,Gujarat District 12,Meat Processing,25,316000000,Cooperative,State Nodal Agency
+SCHEME_0249,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tripura,Tripura District 5,Meat Processing,35,179000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0250,Pradhan Mantri Kisan Sampada Yojana,Punjab,Punjab District 14,Dairy,60,468000000,Cooperative,Online
+SCHEME_0251,Cold Chain Infrastructure Scheme,Jharkhand,Jharkhand District 25,Fruits & Vegetables,60,347000000,Cooperative,Online
+SCHEME_0252,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 20,Multi-sector,25,23000000,Cooperative,State Nodal Agency
+SCHEME_0253,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 22,Spices,60,96000000,Farmer Producer Organization,Online
+SCHEME_0254,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 1,Grains,60,115000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0255,Agro Processing Cluster Scheme,Meghalaya,Meghalaya District 17,Fruits & Vegetables,60,192000000,Cooperative,State Nodal Agency
+SCHEME_0256,Food Safety & Quality Assurance Infrastructure,Himachal Pradesh,Himachal Pradesh District 17,Grains,35,192000000,MSME,Online
+SCHEME_0257,Mega Food Park Scheme,Uttarakhand,Uttarakhand District 2,Dairy,50,496000000,MSME,State Nodal Agency
+SCHEME_0258,Mega Food Park Scheme,Manipur,Manipur District 3,Fisheries,35,39000000,Startup,Online
+SCHEME_0259,Agro Processing Cluster Scheme,Punjab,Punjab District 3,Fisheries,35,30000000,Cooperative,Online
+SCHEME_0260,Mega Food Park Scheme,Madhya Pradesh,Madhya Pradesh District 18,Spices,50,280000000,Cooperative,Online
+SCHEME_0261,Mega Food Park Scheme,Rajasthan,Rajasthan District 1,Fruits & Vegetables,25,209000000,MSME,State Nodal Agency
+SCHEME_0262,Pradhan Mantri Kisan Sampada Yojana,Uttar Pradesh,Uttar Pradesh District 15,Fruits & Vegetables,60,185000000,Cooperative,State Nodal Agency
+SCHEME_0263,Agro Processing Cluster Scheme,Manipur,Manipur District 8,Fisheries,35,321000000,Cooperative,State Nodal Agency
+SCHEME_0264,Operation Greens,Tripura,Tripura District 9,Fruits & Vegetables,50,204000000,Cooperative,Online
+SCHEME_0265,Operation Greens,Manipur,Manipur District 10,Dairy,35,207000000,Farmer Producer Organization,Online
+SCHEME_0266,Agro Processing Cluster Scheme,Mizoram,Mizoram District 8,Fisheries,60,162000000,MSME,State Nodal Agency
+SCHEME_0267,Food Safety & Quality Assurance Infrastructure,Andhra Pradesh,Andhra Pradesh District 5,Fruits & Vegetables,35,160000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0268,Agro Processing Cluster Scheme,Karnataka,Karnataka District 5,Dairy,25,272000000,MSME,State Nodal Agency
+SCHEME_0269,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 4,Fruits & Vegetables,35,379000000,Startup,State Nodal Agency
+SCHEME_0270,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 22,Fisheries,50,480000000,Startup,State Nodal Agency
+SCHEME_0271,Agro Processing Cluster Scheme,Haryana,Haryana District 23,Grains,35,82000000,Cooperative,State Nodal Agency
+SCHEME_0272,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 3,Grains,25,153000000,MSME,State Nodal Agency
+SCHEME_0273,Agro Processing Cluster Scheme,Karnataka,Karnataka District 1,Multi-sector,60,422000000,MSME,Online
+SCHEME_0274,Operation Greens,Maharashtra,Maharashtra District 5,Multi-sector,35,481000000,Cooperative,State Nodal Agency
+SCHEME_0275,Agro Processing Cluster Scheme,Goa,Goa District 11,Dairy,35,323000000,MSME,Online
+SCHEME_0276,Agro Processing Cluster Scheme,Nagaland,Nagaland District 9,Spices,25,315000000,Startup,Online
+SCHEME_0277,Mega Food Park Scheme,Punjab,Punjab District 15,Multi-sector,25,442000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0278,PM Formalisation of Micro Food Processing Enterprises (PMFME),Goa,Goa District 11,Spices,50,342000000,Farmer Producer Organization,Online
+SCHEME_0279,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 11,Fruits & Vegetables,60,138000000,Startup,State Nodal Agency
+SCHEME_0280,Pradhan Mantri Kisan Sampada Yojana,Punjab,Punjab District 23,Dairy,35,314000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0281,Operation Greens,Punjab,Punjab District 9,Fisheries,50,189000000,Cooperative,State Nodal Agency
+SCHEME_0282,Cold Chain Infrastructure Scheme,Goa,Goa District 8,Meat Processing,35,360000000,Cooperative,Online
+SCHEME_0283,Food Safety & Quality Assurance Infrastructure,Goa,Goa District 19,Dairy,60,27000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0284,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 7,Multi-sector,35,106000000,Startup,Online
+SCHEME_0285,PM Formalisation of Micro Food Processing Enterprises (PMFME),Bihar,Bihar District 26,Multi-sector,25,226000000,Cooperative,State Nodal Agency
+SCHEME_0286,Food Safety & Quality Assurance Infrastructure,Uttarakhand,Uttarakhand District 14,Grains,60,424000000,Startup,State Nodal Agency
+SCHEME_0287,Mega Food Park Scheme,Nagaland,Nagaland District 21,Dairy,50,477000000,Startup,Online
+SCHEME_0288,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 23,Multi-sector,35,316000000,Farmer Producer Organization,Online
+SCHEME_0289,Operation Greens,Odisha,Odisha District 30,Spices,25,27000000,Cooperative,Online
+SCHEME_0290,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 18,Dairy,50,14000000,Cooperative,Online
+SCHEME_0291,Operation Greens,Andhra Pradesh,Andhra Pradesh District 1,Grains,50,174000000,Cooperative,State Nodal Agency
+SCHEME_0292,Operation Greens,Rajasthan,Rajasthan District 4,Spices,35,485000000,Startup,Online
+SCHEME_0293,Operation Greens,Karnataka,Karnataka District 19,Dairy,35,320000000,MSME,Online
+SCHEME_0294,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 12,Fruits & Vegetables,60,393000000,Cooperative,Online
+SCHEME_0295,Food Safety & Quality Assurance Infrastructure,Meghalaya,Meghalaya District 4,Fisheries,50,400000000,Startup,Online
+SCHEME_0296,Pradhan Mantri Kisan Sampada Yojana,Himachal Pradesh,Himachal Pradesh District 9,Meat Processing,35,252000000,Farmer Producer Organization,Online
+SCHEME_0297,Agro Processing Cluster Scheme,Rajasthan,Rajasthan District 21,Spices,60,216000000,Cooperative,State Nodal Agency
+SCHEME_0298,PM Formalisation of Micro Food Processing Enterprises (PMFME),Jharkhand,Jharkhand District 9,Grains,60,409000000,Startup,State Nodal Agency
+SCHEME_0299,Operation Greens,Goa,Goa District 13,Meat Processing,25,226000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0300,Operation Greens,Goa,Goa District 4,Spices,25,394000000,Startup,Online
+SCHEME_0301,Cold Chain Infrastructure Scheme,Odisha,Odisha District 6,Fruits & Vegetables,25,487000000,Startup,Online
+SCHEME_0302,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 4,Dairy,35,293000000,Cooperative,Online
+SCHEME_0303,Operation Greens,Karnataka,Karnataka District 5,Multi-sector,60,110000000,Farmer Producer Organization,Online
+SCHEME_0304,Cold Chain Infrastructure Scheme,Madhya Pradesh,Madhya Pradesh District 13,Fisheries,50,291000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0305,Mega Food Park Scheme,Odisha,Odisha District 11,Fisheries,50,96000000,Farmer Producer Organization,Online
+SCHEME_0306,Food Safety & Quality Assurance Infrastructure,Bihar,Bihar District 24,Dairy,50,288000000,Startup,Online
+SCHEME_0307,Agro Processing Cluster Scheme,Haryana,Haryana District 2,Grains,25,158000000,Startup,Online
+SCHEME_0308,Agro Processing Cluster Scheme,Gujarat,Gujarat District 13,Fisheries,35,362000000,MSME,State Nodal Agency
+SCHEME_0309,Mega Food Park Scheme,West Bengal,West Bengal District 6,Multi-sector,60,479000000,Farmer Producer Organization,Online
+SCHEME_0310,Food Safety & Quality Assurance Infrastructure,Tripura,Tripura District 20,Grains,50,295000000,Startup,State Nodal Agency
+SCHEME_0311,Pradhan Mantri Kisan Sampada Yojana,Rajasthan,Rajasthan District 24,Multi-sector,50,443000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0312,Pradhan Mantri Kisan Sampada Yojana,Nagaland,Nagaland District 5,Meat Processing,35,217000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0313,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 12,Multi-sector,50,319000000,Cooperative,State Nodal Agency
+SCHEME_0314,Mega Food Park Scheme,Karnataka,Karnataka District 30,Grains,60,311000000,Startup,State Nodal Agency
+SCHEME_0315,Mega Food Park Scheme,Punjab,Punjab District 27,Meat Processing,50,440000000,Startup,Online
+SCHEME_0316,Operation Greens,Punjab,Punjab District 6,Meat Processing,35,398000000,MSME,Online
+SCHEME_0317,Mega Food Park Scheme,Meghalaya,Meghalaya District 24,Multi-sector,35,482000000,Cooperative,State Nodal Agency
+SCHEME_0318,PM Formalisation of Micro Food Processing Enterprises (PMFME),Kerala,Kerala District 25,Meat Processing,60,420000000,Cooperative,State Nodal Agency
+SCHEME_0319,Cold Chain Infrastructure Scheme,Andhra Pradesh,Andhra Pradesh District 10,Grains,60,373000000,Farmer Producer Organization,Online
+SCHEME_0320,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 30,Fruits & Vegetables,35,449000000,MSME,State Nodal Agency
+SCHEME_0321,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 28,Fisheries,25,383000000,Startup,Online
+SCHEME_0322,Cold Chain Infrastructure Scheme,Madhya Pradesh,Madhya Pradesh District 6,Spices,35,388000000,Farmer Producer Organization,Online
+SCHEME_0323,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 18,Fruits & Vegetables,60,73000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0324,Operation Greens,Manipur,Manipur District 13,Dairy,25,345000000,Cooperative,State Nodal Agency
+SCHEME_0325,Mega Food Park Scheme,Rajasthan,Rajasthan District 2,Fisheries,60,267000000,Cooperative,State Nodal Agency
+SCHEME_0326,PM Formalisation of Micro Food Processing Enterprises (PMFME),Karnataka,Karnataka District 6,Spices,25,282000000,Farmer Producer Organization,Online
+SCHEME_0327,Cold Chain Infrastructure Scheme,Jharkhand,Jharkhand District 14,Meat Processing,60,404000000,Farmer Producer Organization,Online
+SCHEME_0328,Mega Food Park Scheme,Odisha,Odisha District 27,Grains,25,135000000,MSME,Online
+SCHEME_0329,Food Safety & Quality Assurance Infrastructure,Tripura,Tripura District 9,Grains,60,488000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0330,Food Safety & Quality Assurance Infrastructure,Nagaland,Nagaland District 16,Fruits & Vegetables,25,57000000,Cooperative,Online
+SCHEME_0331,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 27,Fisheries,35,231000000,Cooperative,Online
+SCHEME_0332,PM Formalisation of Micro Food Processing Enterprises (PMFME),Punjab,Punjab District 21,Spices,25,115000000,MSME,Online
+SCHEME_0333,Pradhan Mantri Kisan Sampada Yojana,Uttar Pradesh,Uttar Pradesh District 15,Dairy,35,431000000,Cooperative,Online
+SCHEME_0334,Agro Processing Cluster Scheme,Andhra Pradesh,Andhra Pradesh District 5,Spices,35,334000000,Cooperative,Online
+SCHEME_0335,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 19,Fisheries,60,430000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0336,Agro Processing Cluster Scheme,Haryana,Haryana District 1,Dairy,35,176000000,Cooperative,State Nodal Agency
+SCHEME_0337,PM Formalisation of Micro Food Processing Enterprises (PMFME),Kerala,Kerala District 23,Multi-sector,50,98000000,Cooperative,Online
+SCHEME_0338,Mega Food Park Scheme,Arunachal Pradesh,Arunachal Pradesh District 7,Spices,25,448000000,MSME,Online
+SCHEME_0339,Cold Chain Infrastructure Scheme,Tripura,Tripura District 27,Dairy,50,360000000,MSME,State Nodal Agency
+SCHEME_0340,Pradhan Mantri Kisan Sampada Yojana,Jharkhand,Jharkhand District 20,Fruits & Vegetables,35,59000000,Farmer Producer Organization,Online
+SCHEME_0341,Mega Food Park Scheme,Himachal Pradesh,Himachal Pradesh District 12,Multi-sector,35,187000000,Cooperative,Online
+SCHEME_0342,Operation Greens,Himachal Pradesh,Himachal Pradesh District 20,Fruits & Vegetables,50,377000000,Cooperative,Online
+SCHEME_0343,PM Formalisation of Micro Food Processing Enterprises (PMFME),Mizoram,Mizoram District 17,Fruits & Vegetables,50,333000000,Farmer Producer Organization,Online
+SCHEME_0344,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 5,Fisheries,60,293000000,Startup,Online
+SCHEME_0345,Food Safety & Quality Assurance Infrastructure,Mizoram,Mizoram District 17,Spices,50,449000000,Startup,State Nodal Agency
+SCHEME_0346,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 4,Spices,25,336000000,MSME,Online
+SCHEME_0347,Operation Greens,Himachal Pradesh,Himachal Pradesh District 15,Dairy,50,170000000,Cooperative,Online
+SCHEME_0348,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 29,Fruits & Vegetables,35,429000000,Farmer Producer Organization,Online
+SCHEME_0349,Agro Processing Cluster Scheme,Nagaland,Nagaland District 22,Multi-sector,60,112000000,Cooperative,Online
+SCHEME_0350,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 20,Fisheries,35,348000000,Farmer Producer Organization,Online
+SCHEME_0351,Agro Processing Cluster Scheme,Rajasthan,Rajasthan District 7,Grains,35,204000000,Startup,State Nodal Agency
+SCHEME_0352,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 6,Grains,60,470000000,Farmer Producer Organization,Online
+SCHEME_0353,Operation Greens,Mizoram,Mizoram District 30,Fruits & Vegetables,60,230000000,Cooperative,State Nodal Agency
+SCHEME_0354,Agro Processing Cluster Scheme,Haryana,Haryana District 25,Multi-sector,50,66000000,Startup,State Nodal Agency
+SCHEME_0355,Operation Greens,Arunachal Pradesh,Arunachal Pradesh District 14,Fruits & Vegetables,35,85000000,Startup,Online
+SCHEME_0356,Agro Processing Cluster Scheme,Haryana,Haryana District 24,Grains,25,234000000,Farmer Producer Organization,Online
+SCHEME_0357,PM Formalisation of Micro Food Processing Enterprises (PMFME),Karnataka,Karnataka District 25,Dairy,50,183000000,Startup,Online
+SCHEME_0358,Mega Food Park Scheme,Karnataka,Karnataka District 20,Meat Processing,50,191000000,Startup,Online
+SCHEME_0359,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 24,Fruits & Vegetables,50,408000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0360,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 15,Meat Processing,60,185000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0361,Agro Processing Cluster Scheme,Karnataka,Karnataka District 15,Fruits & Vegetables,25,42000000,Startup,Online
+SCHEME_0362,Pradhan Mantri Kisan Sampada Yojana,Rajasthan,Rajasthan District 15,Spices,35,377000000,Startup,State Nodal Agency
+SCHEME_0363,PM Formalisation of Micro Food Processing Enterprises (PMFME),Manipur,Manipur District 25,Grains,35,323000000,MSME,State Nodal Agency
+SCHEME_0364,Pradhan Mantri Kisan Sampada Yojana,Uttar Pradesh,Uttar Pradesh District 3,Grains,60,457000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0365,Mega Food Park Scheme,Bihar,Bihar District 30,Fruits & Vegetables,60,258000000,Cooperative,State Nodal Agency
+SCHEME_0366,PM Formalisation of Micro Food Processing Enterprises (PMFME),Uttar Pradesh,Uttar Pradesh District 13,Fisheries,50,150000000,Startup,State Nodal Agency
+SCHEME_0367,Mega Food Park Scheme,Bihar,Bihar District 23,Fruits & Vegetables,50,393000000,Startup,Online
+SCHEME_0368,Operation Greens,Maharashtra,Maharashtra District 17,Dairy,60,230000000,MSME,Online
+SCHEME_0369,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 15,Multi-sector,25,81000000,MSME,State Nodal Agency
+SCHEME_0370,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 9,Meat Processing,25,174000000,Cooperative,State Nodal Agency
+SCHEME_0371,Pradhan Mantri Kisan Sampada Yojana,Punjab,Punjab District 25,Dairy,25,26000000,Cooperative,State Nodal Agency
+SCHEME_0372,Food Safety & Quality Assurance Infrastructure,Gujarat,Gujarat District 19,Meat Processing,35,130000000,MSME,State Nodal Agency
+SCHEME_0373,Food Safety & Quality Assurance Infrastructure,Manipur,Manipur District 5,Meat Processing,35,168000000,Startup,State Nodal Agency
+SCHEME_0374,Pradhan Mantri Kisan Sampada Yojana,Meghalaya,Meghalaya District 5,Grains,35,311000000,Cooperative,Online
+SCHEME_0375,Mega Food Park Scheme,Haryana,Haryana District 24,Meat Processing,35,429000000,Cooperative,Online
+SCHEME_0376,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 10,Meat Processing,50,160000000,Startup,Online
+SCHEME_0377,Cold Chain Infrastructure Scheme,Gujarat,Gujarat District 21,Dairy,25,71000000,MSME,Online
+SCHEME_0378,Pradhan Mantri Kisan Sampada Yojana,Assam,Assam District 6,Meat Processing,50,114000000,MSME,State Nodal Agency
+SCHEME_0379,Food Safety & Quality Assurance Infrastructure,Gujarat,Gujarat District 13,Spices,25,279000000,Startup,State Nodal Agency
+SCHEME_0380,Agro Processing Cluster Scheme,Maharashtra,Maharashtra District 17,Grains,50,198000000,Cooperative,State Nodal Agency
+SCHEME_0381,Operation Greens,Nagaland,Nagaland District 11,Spices,25,243000000,Startup,State Nodal Agency
+SCHEME_0382,Pradhan Mantri Kisan Sampada Yojana,West Bengal,West Bengal District 16,Meat Processing,50,423000000,Cooperative,Online
+SCHEME_0383,Operation Greens,Kerala,Kerala District 25,Meat Processing,35,47000000,MSME,Online
+SCHEME_0384,Agro Processing Cluster Scheme,Tripura,Tripura District 26,Grains,60,311000000,Cooperative,State Nodal Agency
+SCHEME_0385,Agro Processing Cluster Scheme,Maharashtra,Maharashtra District 22,Spices,35,143000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0386,Pradhan Mantri Kisan Sampada Yojana,Uttar Pradesh,Uttar Pradesh District 1,Grains,35,297000000,Farmer Producer Organization,Online
+SCHEME_0387,Operation Greens,Andhra Pradesh,Andhra Pradesh District 28,Grains,25,458000000,Farmer Producer Organization,Online
+SCHEME_0388,Cold Chain Infrastructure Scheme,Odisha,Odisha District 20,Grains,60,311000000,MSME,State Nodal Agency
+SCHEME_0389,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 27,Grains,60,160000000,MSME,Online
+SCHEME_0390,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 5,Fruits & Vegetables,60,281000000,Cooperative,Online
+SCHEME_0391,Operation Greens,Arunachal Pradesh,Arunachal Pradesh District 25,Meat Processing,50,74000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0392,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 21,Dairy,25,240000000,Startup,State Nodal Agency
+SCHEME_0393,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 29,Multi-sector,50,346000000,Startup,Online
+SCHEME_0394,Cold Chain Infrastructure Scheme,Uttarakhand,Uttarakhand District 5,Multi-sector,50,71000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0395,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 18,Grains,35,63000000,MSME,Online
+SCHEME_0396,Food Safety & Quality Assurance Infrastructure,Himachal Pradesh,Himachal Pradesh District 11,Fisheries,50,268000000,Startup,State Nodal Agency
+SCHEME_0397,Operation Greens,Sikkim,Sikkim District 18,Fruits & Vegetables,60,233000000,MSME,Online
+SCHEME_0398,Pradhan Mantri Kisan Sampada Yojana,Karnataka,Karnataka District 25,Fruits & Vegetables,50,348000000,Startup,State Nodal Agency
+SCHEME_0399,PM Formalisation of Micro Food Processing Enterprises (PMFME),Gujarat,Gujarat District 14,Spices,25,416000000,Startup,State Nodal Agency
+SCHEME_0400,Cold Chain Infrastructure Scheme,Bihar,Bihar District 23,Dairy,50,178000000,Farmer Producer Organization,Online
+SCHEME_0401,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 17,Dairy,35,327000000,Cooperative,Online
+SCHEME_0402,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 17,Multi-sector,35,17000000,Cooperative,State Nodal Agency
+SCHEME_0403,Agro Processing Cluster Scheme,Meghalaya,Meghalaya District 1,Meat Processing,35,301000000,Startup,State Nodal Agency
+SCHEME_0404,Agro Processing Cluster Scheme,Haryana,Haryana District 27,Spices,60,211000000,Farmer Producer Organization,Online
+SCHEME_0405,Pradhan Mantri Kisan Sampada Yojana,Uttarakhand,Uttarakhand District 3,Fruits & Vegetables,60,248000000,Startup,Online
+SCHEME_0406,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 18,Fisheries,50,204000000,Cooperative,Online
+SCHEME_0407,Cold Chain Infrastructure Scheme,Assam,Assam District 20,Dairy,25,56000000,Startup,State Nodal Agency
+SCHEME_0408,PM Formalisation of Micro Food Processing Enterprises (PMFME),Gujarat,Gujarat District 20,Spices,50,268000000,Cooperative,Online
+SCHEME_0409,Mega Food Park Scheme,Meghalaya,Meghalaya District 24,Meat Processing,35,72000000,Startup,Online
+SCHEME_0410,Food Safety & Quality Assurance Infrastructure,Assam,Assam District 11,Fruits & Vegetables,50,334000000,Cooperative,State Nodal Agency
+SCHEME_0411,Operation Greens,Madhya Pradesh,Madhya Pradesh District 6,Fruits & Vegetables,35,256000000,Startup,State Nodal Agency
+SCHEME_0412,Agro Processing Cluster Scheme,Haryana,Haryana District 2,Dairy,35,113000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0413,Cold Chain Infrastructure Scheme,Jharkhand,Jharkhand District 26,Fisheries,35,67000000,Cooperative,State Nodal Agency
+SCHEME_0414,Agro Processing Cluster Scheme,Maharashtra,Maharashtra District 21,Spices,60,445000000,Startup,Online
+SCHEME_0415,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 18,Fruits & Vegetables,35,158000000,Startup,Online
+SCHEME_0416,Pradhan Mantri Kisan Sampada Yojana,Bihar,Bihar District 25,Dairy,60,447000000,Farmer Producer Organization,Online
+SCHEME_0417,Mega Food Park Scheme,Jharkhand,Jharkhand District 15,Spices,60,460000000,Farmer Producer Organization,Online
+SCHEME_0418,Food Safety & Quality Assurance Infrastructure,Rajasthan,Rajasthan District 16,Fisheries,50,229000000,MSME,Online
+SCHEME_0419,Cold Chain Infrastructure Scheme,Haryana,Haryana District 4,Fisheries,35,71000000,MSME,State Nodal Agency
+SCHEME_0420,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 2,Dairy,50,248000000,Farmer Producer Organization,Online
+SCHEME_0421,Cold Chain Infrastructure Scheme,Bihar,Bihar District 15,Fisheries,60,36000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0422,Mega Food Park Scheme,Rajasthan,Rajasthan District 13,Grains,50,418000000,MSME,State Nodal Agency
+SCHEME_0423,Agro Processing Cluster Scheme,Kerala,Kerala District 3,Fruits & Vegetables,25,229000000,MSME,State Nodal Agency
+SCHEME_0424,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 7,Fruits & Vegetables,35,372000000,Startup,State Nodal Agency
+SCHEME_0425,Cold Chain Infrastructure Scheme,Andhra Pradesh,Andhra Pradesh District 26,Spices,60,270000000,Farmer Producer Organization,Online
+SCHEME_0426,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 10,Spices,35,468000000,MSME,Online
+SCHEME_0427,Operation Greens,Kerala,Kerala District 6,Fruits & Vegetables,60,153000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0428,Agro Processing Cluster Scheme,Chhattisgarh,Chhattisgarh District 16,Spices,50,365000000,Startup,State Nodal Agency
+SCHEME_0429,Pradhan Mantri Kisan Sampada Yojana,Tamil Nadu,Tamil Nadu District 4,Meat Processing,35,339000000,Startup,State Nodal Agency
+SCHEME_0430,Cold Chain Infrastructure Scheme,Arunachal Pradesh,Arunachal Pradesh District 5,Multi-sector,35,228000000,Farmer Producer Organization,Online
+SCHEME_0431,Pradhan Mantri Kisan Sampada Yojana,Tripura,Tripura District 21,Grains,50,413000000,MSME,Online
+SCHEME_0432,Cold Chain Infrastructure Scheme,Rajasthan,Rajasthan District 26,Spices,25,118000000,Startup,Online
+SCHEME_0433,Mega Food Park Scheme,Manipur,Manipur District 10,Dairy,50,101000000,Startup,State Nodal Agency
+SCHEME_0434,Operation Greens,Sikkim,Sikkim District 25,Fisheries,25,227000000,MSME,Online
+SCHEME_0435,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 17,Fisheries,50,427000000,Startup,Online
+SCHEME_0436,Pradhan Mantri Kisan Sampada Yojana,Karnataka,Karnataka District 23,Spices,35,112000000,Cooperative,State Nodal Agency
+SCHEME_0437,Agro Processing Cluster Scheme,Chhattisgarh,Chhattisgarh District 1,Grains,50,408000000,Cooperative,Online
+SCHEME_0438,Food Safety & Quality Assurance Infrastructure,Odisha,Odisha District 29,Multi-sector,35,412000000,Cooperative,Online
+SCHEME_0439,Operation Greens,Sikkim,Sikkim District 15,Fruits & Vegetables,35,264000000,Cooperative,State Nodal Agency
+SCHEME_0440,Cold Chain Infrastructure Scheme,Haryana,Haryana District 11,Fisheries,25,419000000,Startup,Online
+SCHEME_0441,Pradhan Mantri Kisan Sampada Yojana,Uttarakhand,Uttarakhand District 26,Fisheries,35,298000000,Farmer Producer Organization,Online
+SCHEME_0442,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 5,Fisheries,60,37000000,Startup,Online
+SCHEME_0443,Agro Processing Cluster Scheme,Punjab,Punjab District 24,Dairy,35,69000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0444,Mega Food Park Scheme,Punjab,Punjab District 5,Fruits & Vegetables,35,176000000,Cooperative,State Nodal Agency
+SCHEME_0445,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 10,Spices,60,353000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0446,Pradhan Mantri Kisan Sampada Yojana,Arunachal Pradesh,Arunachal Pradesh District 6,Dairy,50,371000000,Startup,Online
+SCHEME_0447,Cold Chain Infrastructure Scheme,Bihar,Bihar District 27,Meat Processing,60,107000000,Farmer Producer Organization,Online
+SCHEME_0448,Mega Food Park Scheme,Uttar Pradesh,Uttar Pradesh District 21,Grains,60,315000000,Cooperative,Online
+SCHEME_0449,Mega Food Park Scheme,Assam,Assam District 23,Fruits & Vegetables,35,34000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0450,Cold Chain Infrastructure Scheme,Telangana,Telangana District 3,Dairy,25,423000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0451,Operation Greens,Haryana,Haryana District 17,Fisheries,25,118000000,Cooperative,State Nodal Agency
+SCHEME_0452,Agro Processing Cluster Scheme,Goa,Goa District 24,Meat Processing,35,351000000,Startup,State Nodal Agency
+SCHEME_0453,Operation Greens,Jharkhand,Jharkhand District 16,Fruits & Vegetables,60,115000000,MSME,Online
+SCHEME_0454,Food Safety & Quality Assurance Infrastructure,Uttarakhand,Uttarakhand District 16,Fruits & Vegetables,25,441000000,Startup,State Nodal Agency
+SCHEME_0455,Food Safety & Quality Assurance Infrastructure,Telangana,Telangana District 9,Spices,50,235000000,MSME,State Nodal Agency
+SCHEME_0456,Agro Processing Cluster Scheme,Kerala,Kerala District 27,Spices,50,466000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0457,Mega Food Park Scheme,Haryana,Haryana District 24,Fisheries,60,473000000,Farmer Producer Organization,Online
+SCHEME_0458,Cold Chain Infrastructure Scheme,Karnataka,Karnataka District 18,Grains,35,75000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0459,Agro Processing Cluster Scheme,West Bengal,West Bengal District 28,Multi-sector,25,441000000,MSME,State Nodal Agency
+SCHEME_0460,PM Formalisation of Micro Food Processing Enterprises (PMFME),Telangana,Telangana District 5,Fruits & Vegetables,35,153000000,MSME,Online
+SCHEME_0461,Operation Greens,Nagaland,Nagaland District 3,Meat Processing,50,335000000,Cooperative,Online
+SCHEME_0462,Cold Chain Infrastructure Scheme,Gujarat,Gujarat District 21,Fruits & Vegetables,50,16000000,Cooperative,State Nodal Agency
+SCHEME_0463,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 12,Multi-sector,25,206000000,MSME,State Nodal Agency
+SCHEME_0464,Mega Food Park Scheme,Rajasthan,Rajasthan District 30,Multi-sector,35,62000000,MSME,State Nodal Agency
+SCHEME_0465,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 23,Meat Processing,35,128000000,MSME,Online
+SCHEME_0466,Agro Processing Cluster Scheme,Kerala,Kerala District 4,Meat Processing,35,342000000,Startup,State Nodal Agency
+SCHEME_0467,Operation Greens,Punjab,Punjab District 13,Meat Processing,25,247000000,Farmer Producer Organization,Online
+SCHEME_0468,PM Formalisation of Micro Food Processing Enterprises (PMFME),Jharkhand,Jharkhand District 5,Fruits & Vegetables,25,436000000,Cooperative,State Nodal Agency
+SCHEME_0469,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 12,Grains,25,306000000,Farmer Producer Organization,Online
+SCHEME_0470,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 28,Dairy,50,238000000,MSME,Online
+SCHEME_0471,Pradhan Mantri Kisan Sampada Yojana,Madhya Pradesh,Madhya Pradesh District 20,Meat Processing,60,255000000,Farmer Producer Organization,Online
+SCHEME_0472,Cold Chain Infrastructure Scheme,Andhra Pradesh,Andhra Pradesh District 20,Multi-sector,35,287000000,Cooperative,State Nodal Agency
+SCHEME_0473,Cold Chain Infrastructure Scheme,Kerala,Kerala District 5,Spices,25,51000000,Cooperative,State Nodal Agency
+SCHEME_0474,Mega Food Park Scheme,Meghalaya,Meghalaya District 20,Grains,25,173000000,MSME,State Nodal Agency
+SCHEME_0475,PM Formalisation of Micro Food Processing Enterprises (PMFME),Madhya Pradesh,Madhya Pradesh District 4,Grains,35,54000000,MSME,Online
+SCHEME_0476,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 23,Grains,50,353000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0477,Pradhan Mantri Kisan Sampada Yojana,Goa,Goa District 16,Multi-sector,35,48000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0478,Mega Food Park Scheme,Tripura,Tripura District 25,Fruits & Vegetables,25,430000000,Startup,Online
+SCHEME_0479,Food Safety & Quality Assurance Infrastructure,Sikkim,Sikkim District 14,Fruits & Vegetables,25,33000000,Cooperative,Online
+SCHEME_0480,Food Safety & Quality Assurance Infrastructure,Punjab,Punjab District 15,Fisheries,35,61000000,Cooperative,State Nodal Agency
+SCHEME_0481,PM Formalisation of Micro Food Processing Enterprises (PMFME),Nagaland,Nagaland District 3,Fruits & Vegetables,60,57000000,Farmer Producer Organization,Online
+SCHEME_0482,Cold Chain Infrastructure Scheme,Mizoram,Mizoram District 3,Spices,50,488000000,Startup,Online
+SCHEME_0483,Food Safety & Quality Assurance Infrastructure,Arunachal Pradesh,Arunachal Pradesh District 30,Spices,50,465000000,MSME,State Nodal Agency
+SCHEME_0484,Cold Chain Infrastructure Scheme,Bihar,Bihar District 26,Multi-sector,25,66000000,Startup,State Nodal Agency
+SCHEME_0485,Cold Chain Infrastructure Scheme,Assam,Assam District 6,Meat Processing,60,333000000,MSME,State Nodal Agency
+SCHEME_0486,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tamil Nadu,Tamil Nadu District 8,Fisheries,50,224000000,Startup,State Nodal Agency
+SCHEME_0487,Operation Greens,Himachal Pradesh,Himachal Pradesh District 23,Dairy,25,210000000,Startup,Online
+SCHEME_0488,Pradhan Mantri Kisan Sampada Yojana,Tamil Nadu,Tamil Nadu District 19,Dairy,35,15000000,Cooperative,Online
+SCHEME_0489,Food Safety & Quality Assurance Infrastructure,West Bengal,West Bengal District 13,Meat Processing,35,354000000,Startup,State Nodal Agency
+SCHEME_0490,Operation Greens,Goa,Goa District 25,Multi-sector,25,101000000,Cooperative,Online
+SCHEME_0491,Operation Greens,Kerala,Kerala District 10,Multi-sector,35,482000000,Startup,State Nodal Agency
+SCHEME_0492,Food Safety & Quality Assurance Infrastructure,Uttarakhand,Uttarakhand District 7,Grains,60,175000000,Cooperative,State Nodal Agency
+SCHEME_0493,Mega Food Park Scheme,Uttarakhand,Uttarakhand District 1,Fisheries,35,305000000,Cooperative,State Nodal Agency
+SCHEME_0494,Mega Food Park Scheme,Uttarakhand,Uttarakhand District 2,Grains,25,14000000,Cooperative,State Nodal Agency
+SCHEME_0495,Operation Greens,Madhya Pradesh,Madhya Pradesh District 11,Dairy,50,84000000,Startup,Online
+SCHEME_0496,Mega Food Park Scheme,Uttarakhand,Uttarakhand District 25,Fruits & Vegetables,60,290000000,MSME,State Nodal Agency
+SCHEME_0497,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 6,Grains,25,288000000,MSME,Online
+SCHEME_0498,Operation Greens,Bihar,Bihar District 29,Multi-sector,60,77000000,Cooperative,Online
+SCHEME_0499,Pradhan Mantri Kisan Sampada Yojana,Karnataka,Karnataka District 30,Spices,60,123000000,MSME,Online
+SCHEME_0500,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 25,Fisheries,35,208000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0501,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tamil Nadu,Tamil Nadu District 3,Fruits & Vegetables,60,223000000,Cooperative,State Nodal Agency
+SCHEME_0502,Agro Processing Cluster Scheme,Himachal Pradesh,Himachal Pradesh District 7,Dairy,25,385000000,Cooperative,Online
+SCHEME_0503,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 28,Meat Processing,25,53000000,MSME,State Nodal Agency
+SCHEME_0504,Food Safety & Quality Assurance Infrastructure,Manipur,Manipur District 8,Spices,35,286000000,Cooperative,Online
+SCHEME_0505,Agro Processing Cluster Scheme,Himachal Pradesh,Himachal Pradesh District 4,Grains,50,314000000,Farmer Producer Organization,Online
+SCHEME_0506,Mega Food Park Scheme,Bihar,Bihar District 18,Fruits & Vegetables,35,336000000,Startup,State Nodal Agency
+SCHEME_0507,Operation Greens,Tamil Nadu,Tamil Nadu District 13,Dairy,25,28000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0508,PM Formalisation of Micro Food Processing Enterprises (PMFME),Maharashtra,Maharashtra District 2,Fruits & Vegetables,25,22000000,Farmer Producer Organization,Online
+SCHEME_0509,Operation Greens,Meghalaya,Meghalaya District 13,Grains,25,80000000,MSME,State Nodal Agency
+SCHEME_0510,Agro Processing Cluster Scheme,Tripura,Tripura District 19,Grains,50,393000000,Cooperative,Online
+SCHEME_0511,Operation Greens,Andhra Pradesh,Andhra Pradesh District 25,Spices,50,242000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0512,Pradhan Mantri Kisan Sampada Yojana,Maharashtra,Maharashtra District 24,Multi-sector,25,205000000,MSME,Online
+SCHEME_0513,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 30,Dairy,60,142000000,Startup,State Nodal Agency
+SCHEME_0514,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 9,Multi-sector,35,416000000,MSME,State Nodal Agency
+SCHEME_0515,PM Formalisation of Micro Food Processing Enterprises (PMFME),Sikkim,Sikkim District 12,Dairy,60,23000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0516,Food Safety & Quality Assurance Infrastructure,Kerala,Kerala District 19,Fisheries,50,497000000,Cooperative,Online
+SCHEME_0517,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 27,Grains,50,245000000,Farmer Producer Organization,Online
+SCHEME_0518,Food Safety & Quality Assurance Infrastructure,Tripura,Tripura District 24,Grains,25,219000000,Startup,Online
+SCHEME_0519,Pradhan Mantri Kisan Sampada Yojana,Manipur,Manipur District 19,Meat Processing,25,312000000,Farmer Producer Organization,Online
+SCHEME_0520,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 16,Dairy,25,461000000,Startup,State Nodal Agency
+SCHEME_0521,Operation Greens,Assam,Assam District 2,Spices,50,204000000,Cooperative,State Nodal Agency
+SCHEME_0522,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 21,Fisheries,60,94000000,Startup,Online
+SCHEME_0523,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 4,Fruits & Vegetables,25,106000000,MSME,State Nodal Agency
+SCHEME_0524,Pradhan Mantri Kisan Sampada Yojana,Jharkhand,Jharkhand District 24,Multi-sector,25,243000000,MSME,Online
+SCHEME_0525,Food Safety & Quality Assurance Infrastructure,Meghalaya,Meghalaya District 20,Grains,25,230000000,MSME,State Nodal Agency
+SCHEME_0526,PM Formalisation of Micro Food Processing Enterprises (PMFME),Mizoram,Mizoram District 7,Dairy,50,467000000,MSME,State Nodal Agency
+SCHEME_0527,Pradhan Mantri Kisan Sampada Yojana,Madhya Pradesh,Madhya Pradesh District 7,Dairy,25,485000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0528,Pradhan Mantri Kisan Sampada Yojana,Maharashtra,Maharashtra District 9,Meat Processing,25,397000000,Startup,State Nodal Agency
+SCHEME_0529,Agro Processing Cluster Scheme,Punjab,Punjab District 10,Fruits & Vegetables,25,223000000,Startup,Online
+SCHEME_0530,Operation Greens,Tripura,Tripura District 2,Fruits & Vegetables,50,483000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0531,Agro Processing Cluster Scheme,Sikkim,Sikkim District 20,Multi-sector,60,164000000,Cooperative,Online
+SCHEME_0532,Mega Food Park Scheme,Rajasthan,Rajasthan District 30,Spices,25,346000000,Cooperative,State Nodal Agency
+SCHEME_0533,Operation Greens,Madhya Pradesh,Madhya Pradesh District 14,Multi-sector,35,176000000,Startup,Online
+SCHEME_0534,Operation Greens,Haryana,Haryana District 27,Spices,50,273000000,Startup,Online
+SCHEME_0535,Operation Greens,Chhattisgarh,Chhattisgarh District 20,Multi-sector,60,376000000,Cooperative,Online
+SCHEME_0536,Operation Greens,Tripura,Tripura District 16,Fisheries,25,450000000,Cooperative,State Nodal Agency
+SCHEME_0537,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 28,Grains,25,487000000,MSME,State Nodal Agency
+SCHEME_0538,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 30,Multi-sector,50,74000000,Startup,State Nodal Agency
+SCHEME_0539,Pradhan Mantri Kisan Sampada Yojana,West Bengal,West Bengal District 22,Multi-sector,25,186000000,Cooperative,Online
+SCHEME_0540,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 20,Multi-sector,50,398000000,MSME,Online
+SCHEME_0541,Mega Food Park Scheme,Karnataka,Karnataka District 11,Fisheries,35,24000000,Startup,Online
+SCHEME_0542,Mega Food Park Scheme,Sikkim,Sikkim District 2,Fisheries,60,43000000,Startup,Online
+SCHEME_0543,Mega Food Park Scheme,Karnataka,Karnataka District 4,Grains,25,230000000,Cooperative,Online
+SCHEME_0544,Cold Chain Infrastructure Scheme,Bihar,Bihar District 2,Meat Processing,35,276000000,Startup,Online
+SCHEME_0545,PM Formalisation of Micro Food Processing Enterprises (PMFME),Madhya Pradesh,Madhya Pradesh District 4,Meat Processing,25,472000000,Startup,Online
+SCHEME_0546,Agro Processing Cluster Scheme,Madhya Pradesh,Madhya Pradesh District 23,Spices,50,261000000,Cooperative,State Nodal Agency
+SCHEME_0547,Agro Processing Cluster Scheme,Punjab,Punjab District 27,Dairy,60,251000000,Startup,Online
+SCHEME_0548,Mega Food Park Scheme,Nagaland,Nagaland District 12,Fisheries,50,185000000,Cooperative,Online
+SCHEME_0549,Cold Chain Infrastructure Scheme,Gujarat,Gujarat District 3,Spices,25,111000000,Farmer Producer Organization,Online
+SCHEME_0550,Operation Greens,Mizoram,Mizoram District 11,Fruits & Vegetables,25,147000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0551,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 20,Meat Processing,35,489000000,Cooperative,Online
+SCHEME_0552,Mega Food Park Scheme,West Bengal,West Bengal District 4,Grains,35,332000000,MSME,Online
+SCHEME_0553,Pradhan Mantri Kisan Sampada Yojana,West Bengal,West Bengal District 6,Dairy,25,450000000,Cooperative,Online
+SCHEME_0554,Operation Greens,Chhattisgarh,Chhattisgarh District 4,Spices,50,394000000,Cooperative,State Nodal Agency
+SCHEME_0555,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 29,Meat Processing,50,149000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0556,Mega Food Park Scheme,Sikkim,Sikkim District 16,Grains,35,461000000,MSME,Online
+SCHEME_0557,Mega Food Park Scheme,Tamil Nadu,Tamil Nadu District 19,Meat Processing,60,261000000,Farmer Producer Organization,Online
+SCHEME_0558,Agro Processing Cluster Scheme,Bihar,Bihar District 15,Fruits & Vegetables,35,33000000,Startup,Online
+SCHEME_0559,Operation Greens,Andhra Pradesh,Andhra Pradesh District 20,Spices,25,344000000,Startup,State Nodal Agency
+SCHEME_0560,Operation Greens,Chhattisgarh,Chhattisgarh District 24,Multi-sector,35,353000000,MSME,Online
+SCHEME_0561,Agro Processing Cluster Scheme,Gujarat,Gujarat District 22,Multi-sector,50,430000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0562,Cold Chain Infrastructure Scheme,Gujarat,Gujarat District 29,Grains,35,159000000,Startup,State Nodal Agency
+SCHEME_0563,Pradhan Mantri Kisan Sampada Yojana,Uttarakhand,Uttarakhand District 24,Meat Processing,60,134000000,MSME,State Nodal Agency
+SCHEME_0564,Cold Chain Infrastructure Scheme,Goa,Goa District 23,Multi-sector,60,100000000,Cooperative,State Nodal Agency
+SCHEME_0565,Cold Chain Infrastructure Scheme,Rajasthan,Rajasthan District 7,Meat Processing,50,35000000,Cooperative,Online
+SCHEME_0566,Mega Food Park Scheme,Madhya Pradesh,Madhya Pradesh District 25,Meat Processing,35,418000000,Cooperative,Online
+SCHEME_0567,Pradhan Mantri Kisan Sampada Yojana,Haryana,Haryana District 26,Fruits & Vegetables,25,334000000,MSME,State Nodal Agency
+SCHEME_0568,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 25,Dairy,35,226000000,Cooperative,State Nodal Agency
+SCHEME_0569,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 19,Grains,50,53000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0570,PM Formalisation of Micro Food Processing Enterprises (PMFME),Chhattisgarh,Chhattisgarh District 28,Fruits & Vegetables,50,494000000,MSME,State Nodal Agency
+SCHEME_0571,Cold Chain Infrastructure Scheme,Odisha,Odisha District 12,Fisheries,35,226000000,Cooperative,State Nodal Agency
+SCHEME_0572,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 2,Meat Processing,35,236000000,Startup,Online
+SCHEME_0573,Mega Food Park Scheme,Nagaland,Nagaland District 6,Fisheries,35,415000000,Farmer Producer Organization,Online
+SCHEME_0574,Pradhan Mantri Kisan Sampada Yojana,Jharkhand,Jharkhand District 25,Dairy,25,23000000,MSME,State Nodal Agency
+SCHEME_0575,Pradhan Mantri Kisan Sampada Yojana,Tripura,Tripura District 24,Multi-sector,25,431000000,Cooperative,Online
+SCHEME_0576,Food Safety & Quality Assurance Infrastructure,Meghalaya,Meghalaya District 1,Dairy,50,31000000,Cooperative,State Nodal Agency
+SCHEME_0577,Food Safety & Quality Assurance Infrastructure,Kerala,Kerala District 20,Multi-sector,60,330000000,Cooperative,Online
+SCHEME_0578,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 23,Dairy,50,94000000,Cooperative,State Nodal Agency
+SCHEME_0579,Mega Food Park Scheme,Assam,Assam District 2,Spices,50,184000000,MSME,Online
+SCHEME_0580,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 16,Dairy,25,475000000,Farmer Producer Organization,Online
+SCHEME_0581,Pradhan Mantri Kisan Sampada Yojana,Meghalaya,Meghalaya District 9,Meat Processing,25,287000000,MSME,State Nodal Agency
+SCHEME_0582,Agro Processing Cluster Scheme,Mizoram,Mizoram District 17,Grains,25,465000000,Startup,Online
+SCHEME_0583,Mega Food Park Scheme,Maharashtra,Maharashtra District 8,Spices,35,330000000,Startup,State Nodal Agency
+SCHEME_0584,PM Formalisation of Micro Food Processing Enterprises (PMFME),Kerala,Kerala District 7,Multi-sector,25,237000000,Startup,State Nodal Agency
+SCHEME_0585,Pradhan Mantri Kisan Sampada Yojana,Manipur,Manipur District 23,Fisheries,35,453000000,Startup,State Nodal Agency
+SCHEME_0586,Pradhan Mantri Kisan Sampada Yojana,Haryana,Haryana District 6,Fisheries,35,30000000,Cooperative,State Nodal Agency
+SCHEME_0587,Food Safety & Quality Assurance Infrastructure,Mizoram,Mizoram District 8,Fisheries,35,89000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0588,Operation Greens,Sikkim,Sikkim District 19,Fruits & Vegetables,25,276000000,MSME,State Nodal Agency
+SCHEME_0589,Mega Food Park Scheme,Bihar,Bihar District 25,Grains,60,60000000,MSME,Online
+SCHEME_0590,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 23,Spices,25,301000000,Farmer Producer Organization,Online
+SCHEME_0591,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 3,Spices,50,157000000,Cooperative,State Nodal Agency
+SCHEME_0592,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 25,Fruits & Vegetables,50,380000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0593,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 17,Fruits & Vegetables,25,121000000,Cooperative,Online
+SCHEME_0594,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 30,Dairy,25,423000000,MSME,Online
+SCHEME_0595,Pradhan Mantri Kisan Sampada Yojana,Assam,Assam District 7,Dairy,25,330000000,MSME,Online
+SCHEME_0596,PM Formalisation of Micro Food Processing Enterprises (PMFME),Mizoram,Mizoram District 12,Fisheries,35,71000000,Startup,Online
+SCHEME_0597,Mega Food Park Scheme,Andhra Pradesh,Andhra Pradesh District 26,Meat Processing,60,362000000,Startup,State Nodal Agency
+SCHEME_0598,Operation Greens,Jharkhand,Jharkhand District 15,Dairy,25,44000000,Startup,Online
+SCHEME_0599,Food Safety & Quality Assurance Infrastructure,Arunachal Pradesh,Arunachal Pradesh District 11,Dairy,60,141000000,Farmer Producer Organization,Online
+SCHEME_0600,Agro Processing Cluster Scheme,Tripura,Tripura District 15,Dairy,60,104000000,Startup,State Nodal Agency
+SCHEME_0601,Cold Chain Infrastructure Scheme,Tamil Nadu,Tamil Nadu District 8,Grains,35,449000000,Cooperative,State Nodal Agency
+SCHEME_0602,Mega Food Park Scheme,Goa,Goa District 20,Grains,35,421000000,Startup,State Nodal Agency
+SCHEME_0603,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 4,Spices,50,53000000,Farmer Producer Organization,Online
+SCHEME_0604,Cold Chain Infrastructure Scheme,Bihar,Bihar District 18,Multi-sector,50,44000000,Cooperative,Online
+SCHEME_0605,Mega Food Park Scheme,West Bengal,West Bengal District 19,Multi-sector,35,155000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0606,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 25,Multi-sector,60,267000000,Startup,State Nodal Agency
+SCHEME_0607,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 21,Spices,25,139000000,Cooperative,State Nodal Agency
+SCHEME_0608,Pradhan Mantri Kisan Sampada Yojana,Gujarat,Gujarat District 10,Fruits & Vegetables,25,179000000,Farmer Producer Organization,Online
+SCHEME_0609,Mega Food Park Scheme,Arunachal Pradesh,Arunachal Pradesh District 22,Fisheries,60,196000000,Cooperative,State Nodal Agency
+SCHEME_0610,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 29,Meat Processing,60,235000000,Startup,State Nodal Agency
+SCHEME_0611,Agro Processing Cluster Scheme,Uttar Pradesh,Uttar Pradesh District 6,Fisheries,35,463000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0612,Agro Processing Cluster Scheme,Maharashtra,Maharashtra District 10,Fruits & Vegetables,50,319000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0613,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 14,Multi-sector,50,244000000,MSME,State Nodal Agency
+SCHEME_0614,Pradhan Mantri Kisan Sampada Yojana,Maharashtra,Maharashtra District 8,Multi-sector,25,175000000,Startup,State Nodal Agency
+SCHEME_0615,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 28,Fisheries,50,21000000,MSME,Online
+SCHEME_0616,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 8,Meat Processing,25,409000000,MSME,Online
+SCHEME_0617,Food Safety & Quality Assurance Infrastructure,Tripura,Tripura District 7,Fruits & Vegetables,25,318000000,Startup,State Nodal Agency
+SCHEME_0618,Pradhan Mantri Kisan Sampada Yojana,Kerala,Kerala District 30,Dairy,25,325000000,Cooperative,State Nodal Agency
+SCHEME_0619,Food Safety & Quality Assurance Infrastructure,Andhra Pradesh,Andhra Pradesh District 14,Spices,35,464000000,Farmer Producer Organization,Online
+SCHEME_0620,Mega Food Park Scheme,Rajasthan,Rajasthan District 24,Multi-sector,50,498000000,Cooperative,Online
+SCHEME_0621,Mega Food Park Scheme,West Bengal,West Bengal District 18,Meat Processing,25,203000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0622,Food Safety & Quality Assurance Infrastructure,Himachal Pradesh,Himachal Pradesh District 29,Spices,60,112000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0623,Cold Chain Infrastructure Scheme,Odisha,Odisha District 3,Meat Processing,50,318000000,MSME,State Nodal Agency
+SCHEME_0624,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 20,Spices,25,258000000,Cooperative,State Nodal Agency
+SCHEME_0625,Agro Processing Cluster Scheme,Manipur,Manipur District 28,Spices,50,321000000,Startup,Online
+SCHEME_0626,Cold Chain Infrastructure Scheme,Bihar,Bihar District 6,Grains,50,343000000,MSME,State Nodal Agency
+SCHEME_0627,Pradhan Mantri Kisan Sampada Yojana,Arunachal Pradesh,Arunachal Pradesh District 1,Fisheries,25,244000000,Startup,State Nodal Agency
+SCHEME_0628,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 28,Fisheries,25,224000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0629,Pradhan Mantri Kisan Sampada Yojana,Himachal Pradesh,Himachal Pradesh District 27,Dairy,25,326000000,MSME,Online
+SCHEME_0630,Food Safety & Quality Assurance Infrastructure,Assam,Assam District 22,Meat Processing,60,463000000,Cooperative,Online
+SCHEME_0631,Agro Processing Cluster Scheme,Goa,Goa District 10,Fruits & Vegetables,25,246000000,Cooperative,Online
+SCHEME_0632,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 4,Meat Processing,25,78000000,Cooperative,Online
+SCHEME_0633,Operation Greens,Andhra Pradesh,Andhra Pradesh District 7,Meat Processing,50,127000000,Farmer Producer Organization,Online
+SCHEME_0634,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 18,Grains,50,120000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0635,Food Safety & Quality Assurance Infrastructure,Tripura,Tripura District 9,Multi-sector,50,414000000,Cooperative,State Nodal Agency
+SCHEME_0636,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 23,Fruits & Vegetables,35,333000000,Startup,State Nodal Agency
+SCHEME_0637,Food Safety & Quality Assurance Infrastructure,Mizoram,Mizoram District 10,Dairy,25,249000000,Startup,Online
+SCHEME_0638,Pradhan Mantri Kisan Sampada Yojana,Haryana,Haryana District 20,Fisheries,25,311000000,Farmer Producer Organization,Online
+SCHEME_0639,PM Formalisation of Micro Food Processing Enterprises (PMFME),Sikkim,Sikkim District 17,Meat Processing,50,443000000,Farmer Producer Organization,Online
+SCHEME_0640,Operation Greens,Goa,Goa District 23,Fruits & Vegetables,25,123000000,Farmer Producer Organization,Online
+SCHEME_0641,Mega Food Park Scheme,Karnataka,Karnataka District 20,Fruits & Vegetables,25,160000000,Cooperative,State Nodal Agency
+SCHEME_0642,Cold Chain Infrastructure Scheme,Odisha,Odisha District 19,Fruits & Vegetables,35,214000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0643,Agro Processing Cluster Scheme,Kerala,Kerala District 11,Spices,35,289000000,Startup,Online
+SCHEME_0644,Operation Greens,Rajasthan,Rajasthan District 29,Fisheries,35,68000000,MSME,Online
+SCHEME_0645,Food Safety & Quality Assurance Infrastructure,Mizoram,Mizoram District 13,Dairy,35,468000000,Startup,Online
+SCHEME_0646,Operation Greens,Himachal Pradesh,Himachal Pradesh District 14,Multi-sector,60,492000000,Cooperative,Online
+SCHEME_0647,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tamil Nadu,Tamil Nadu District 23,Fisheries,60,172000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0648,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 19,Spices,60,489000000,Farmer Producer Organization,Online
+SCHEME_0649,Operation Greens,Kerala,Kerala District 3,Spices,25,29000000,Startup,Online
+SCHEME_0650,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 25,Fisheries,50,208000000,MSME,State Nodal Agency
+SCHEME_0651,Food Safety & Quality Assurance Infrastructure,Rajasthan,Rajasthan District 20,Fisheries,25,460000000,MSME,State Nodal Agency
+SCHEME_0652,Pradhan Mantri Kisan Sampada Yojana,Maharashtra,Maharashtra District 1,Fisheries,25,68000000,Startup,Online
+SCHEME_0653,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 25,Fisheries,25,498000000,Startup,Online
+SCHEME_0654,Cold Chain Infrastructure Scheme,Tripura,Tripura District 16,Meat Processing,25,387000000,Cooperative,State Nodal Agency
+SCHEME_0655,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 8,Multi-sector,35,79000000,MSME,State Nodal Agency
+SCHEME_0656,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 13,Meat Processing,35,336000000,Cooperative,Online
+SCHEME_0657,Cold Chain Infrastructure Scheme,Haryana,Haryana District 12,Multi-sector,25,440000000,MSME,State Nodal Agency
+SCHEME_0658,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 6,Dairy,35,85000000,Cooperative,Online
+SCHEME_0659,Food Safety & Quality Assurance Infrastructure,Nagaland,Nagaland District 28,Grains,60,460000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0660,Pradhan Mantri Kisan Sampada Yojana,Gujarat,Gujarat District 7,Meat Processing,50,141000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0661,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 12,Spices,25,168000000,Startup,State Nodal Agency
+SCHEME_0662,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 19,Fisheries,35,63000000,Startup,State Nodal Agency
+SCHEME_0663,PM Formalisation of Micro Food Processing Enterprises (PMFME),Uttar Pradesh,Uttar Pradesh District 8,Fisheries,60,230000000,Cooperative,State Nodal Agency
+SCHEME_0664,Operation Greens,Tripura,Tripura District 26,Grains,60,124000000,Cooperative,Online
+SCHEME_0665,Operation Greens,Chhattisgarh,Chhattisgarh District 29,Fruits & Vegetables,35,334000000,Startup,Online
+SCHEME_0666,Agro Processing Cluster Scheme,Mizoram,Mizoram District 24,Fisheries,35,141000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0667,Food Safety & Quality Assurance Infrastructure,Mizoram,Mizoram District 9,Spices,60,235000000,Startup,Online
+SCHEME_0668,Cold Chain Infrastructure Scheme,Tripura,Tripura District 1,Meat Processing,35,246000000,Startup,Online
+SCHEME_0669,Operation Greens,Himachal Pradesh,Himachal Pradesh District 23,Meat Processing,50,429000000,Startup,State Nodal Agency
+SCHEME_0670,Operation Greens,Tripura,Tripura District 9,Spices,50,395000000,Startup,State Nodal Agency
+SCHEME_0671,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 11,Fisheries,50,207000000,Farmer Producer Organization,Online
+SCHEME_0672,Agro Processing Cluster Scheme,Himachal Pradesh,Himachal Pradesh District 22,Dairy,35,338000000,Startup,Online
+SCHEME_0673,PM Formalisation of Micro Food Processing Enterprises (PMFME),Uttarakhand,Uttarakhand District 9,Meat Processing,25,244000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0674,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 24,Grains,50,408000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0675,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 22,Fisheries,50,100000000,Cooperative,Online
+SCHEME_0676,Operation Greens,Bihar,Bihar District 4,Multi-sector,35,357000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0677,Operation Greens,Bihar,Bihar District 10,Fisheries,50,245000000,MSME,State Nodal Agency
+SCHEME_0678,Pradhan Mantri Kisan Sampada Yojana,Chhattisgarh,Chhattisgarh District 14,Spices,25,58000000,MSME,State Nodal Agency
+SCHEME_0679,Pradhan Mantri Kisan Sampada Yojana,Karnataka,Karnataka District 15,Fisheries,25,231000000,Cooperative,State Nodal Agency
+SCHEME_0680,Pradhan Mantri Kisan Sampada Yojana,Tamil Nadu,Tamil Nadu District 7,Fisheries,25,104000000,Farmer Producer Organization,Online
+SCHEME_0681,Mega Food Park Scheme,Punjab,Punjab District 15,Fruits & Vegetables,50,328000000,MSME,State Nodal Agency
+SCHEME_0682,Pradhan Mantri Kisan Sampada Yojana,Himachal Pradesh,Himachal Pradesh District 11,Fisheries,50,233000000,MSME,Online
+SCHEME_0683,Agro Processing Cluster Scheme,Madhya Pradesh,Madhya Pradesh District 17,Spices,25,423000000,Startup,State Nodal Agency
+SCHEME_0684,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 11,Multi-sector,35,242000000,Farmer Producer Organization,Online
+SCHEME_0685,Mega Food Park Scheme,Haryana,Haryana District 15,Fisheries,60,44000000,Startup,Online
+SCHEME_0686,PM Formalisation of Micro Food Processing Enterprises (PMFME),Uttarakhand,Uttarakhand District 23,Meat Processing,25,164000000,MSME,Online
+SCHEME_0687,Mega Food Park Scheme,Nagaland,Nagaland District 8,Spices,35,422000000,Cooperative,Online
+SCHEME_0688,Agro Processing Cluster Scheme,Rajasthan,Rajasthan District 1,Spices,60,372000000,Startup,State Nodal Agency
+SCHEME_0689,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 2,Multi-sector,50,368000000,Startup,Online
+SCHEME_0690,Pradhan Mantri Kisan Sampada Yojana,Telangana,Telangana District 12,Spices,60,142000000,Farmer Producer Organization,Online
+SCHEME_0691,Mega Food Park Scheme,Madhya Pradesh,Madhya Pradesh District 11,Multi-sector,60,250000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0692,Cold Chain Infrastructure Scheme,Arunachal Pradesh,Arunachal Pradesh District 7,Multi-sector,50,336000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0693,Operation Greens,Arunachal Pradesh,Arunachal Pradesh District 26,Grains,60,169000000,Cooperative,Online
+SCHEME_0694,Mega Food Park Scheme,Kerala,Kerala District 24,Multi-sector,25,280000000,Startup,State Nodal Agency
+SCHEME_0695,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 14,Grains,25,109000000,Startup,State Nodal Agency
+SCHEME_0696,Cold Chain Infrastructure Scheme,Arunachal Pradesh,Arunachal Pradesh District 30,Meat Processing,60,47000000,Farmer Producer Organization,Online
+SCHEME_0697,Cold Chain Infrastructure Scheme,Haryana,Haryana District 23,Spices,60,286000000,Cooperative,Online
+SCHEME_0698,Pradhan Mantri Kisan Sampada Yojana,Telangana,Telangana District 19,Spices,50,66000000,MSME,Online
+SCHEME_0699,Cold Chain Infrastructure Scheme,Nagaland,Nagaland District 18,Multi-sector,60,407000000,Startup,Online
+SCHEME_0700,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 26,Grains,35,462000000,MSME,Online
+SCHEME_0701,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 18,Dairy,25,405000000,Cooperative,Online
+SCHEME_0702,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 26,Dairy,50,166000000,MSME,Online
+SCHEME_0703,PM Formalisation of Micro Food Processing Enterprises (PMFME),Goa,Goa District 2,Spices,25,431000000,Cooperative,State Nodal Agency
+SCHEME_0704,Pradhan Mantri Kisan Sampada Yojana,Assam,Assam District 2,Fisheries,25,430000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0705,Operation Greens,Goa,Goa District 2,Multi-sector,25,86000000,Farmer Producer Organization,Online
+SCHEME_0706,Agro Processing Cluster Scheme,West Bengal,West Bengal District 21,Dairy,60,383000000,Startup,Online
+SCHEME_0707,Operation Greens,Telangana,Telangana District 22,Dairy,60,121000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0708,Agro Processing Cluster Scheme,Tripura,Tripura District 21,Spices,60,327000000,Startup,Online
+SCHEME_0709,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 7,Spices,25,437000000,Cooperative,State Nodal Agency
+SCHEME_0710,Mega Food Park Scheme,Maharashtra,Maharashtra District 11,Fisheries,50,154000000,MSME,State Nodal Agency
+SCHEME_0711,Food Safety & Quality Assurance Infrastructure,Andhra Pradesh,Andhra Pradesh District 27,Grains,60,271000000,Startup,State Nodal Agency
+SCHEME_0712,Operation Greens,Rajasthan,Rajasthan District 6,Fruits & Vegetables,60,142000000,MSME,State Nodal Agency
+SCHEME_0713,Agro Processing Cluster Scheme,Rajasthan,Rajasthan District 5,Fisheries,25,13000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0714,Pradhan Mantri Kisan Sampada Yojana,Rajasthan,Rajasthan District 6,Multi-sector,60,54000000,Startup,Online
+SCHEME_0715,Agro Processing Cluster Scheme,Chhattisgarh,Chhattisgarh District 15,Meat Processing,50,212000000,MSME,State Nodal Agency
+SCHEME_0716,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 23,Meat Processing,35,38000000,Startup,State Nodal Agency
+SCHEME_0717,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 30,Spices,25,54000000,Startup,State Nodal Agency
+SCHEME_0718,Agro Processing Cluster Scheme,Rajasthan,Rajasthan District 15,Fruits & Vegetables,35,459000000,Cooperative,State Nodal Agency
+SCHEME_0719,Mega Food Park Scheme,Tamil Nadu,Tamil Nadu District 30,Fruits & Vegetables,50,194000000,MSME,State Nodal Agency
+SCHEME_0720,Pradhan Mantri Kisan Sampada Yojana,Arunachal Pradesh,Arunachal Pradesh District 23,Spices,60,308000000,MSME,Online
+SCHEME_0721,Mega Food Park Scheme,Uttar Pradesh,Uttar Pradesh District 5,Fisheries,25,376000000,Startup,State Nodal Agency
+SCHEME_0722,Pradhan Mantri Kisan Sampada Yojana,Goa,Goa District 9,Fruits & Vegetables,25,421000000,MSME,Online
+SCHEME_0723,Cold Chain Infrastructure Scheme,Kerala,Kerala District 21,Multi-sector,50,15000000,Startup,State Nodal Agency
+SCHEME_0724,Cold Chain Infrastructure Scheme,Odisha,Odisha District 15,Fisheries,35,201000000,MSME,State Nodal Agency
+SCHEME_0725,Pradhan Mantri Kisan Sampada Yojana,Telangana,Telangana District 2,Meat Processing,35,410000000,Farmer Producer Organization,Online
+SCHEME_0726,Food Safety & Quality Assurance Infrastructure,Himachal Pradesh,Himachal Pradesh District 7,Spices,50,311000000,Cooperative,State Nodal Agency
+SCHEME_0727,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 11,Grains,60,480000000,Startup,State Nodal Agency
+SCHEME_0728,Food Safety & Quality Assurance Infrastructure,Uttarakhand,Uttarakhand District 14,Grains,35,122000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0729,Food Safety & Quality Assurance Infrastructure,Himachal Pradesh,Himachal Pradesh District 5,Fruits & Vegetables,60,248000000,MSME,State Nodal Agency
+SCHEME_0730,Pradhan Mantri Kisan Sampada Yojana,West Bengal,West Bengal District 25,Fruits & Vegetables,35,72000000,Startup,Online
+SCHEME_0731,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 10,Multi-sector,25,246000000,Cooperative,Online
+SCHEME_0732,Operation Greens,Meghalaya,Meghalaya District 9,Fisheries,35,196000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0733,Food Safety & Quality Assurance Infrastructure,Sikkim,Sikkim District 13,Meat Processing,60,36000000,Cooperative,Online
+SCHEME_0734,Operation Greens,Maharashtra,Maharashtra District 25,Fisheries,60,377000000,Cooperative,Online
+SCHEME_0735,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 10,Fisheries,35,435000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0736,Operation Greens,West Bengal,West Bengal District 20,Spices,50,304000000,MSME,State Nodal Agency
+SCHEME_0737,Operation Greens,Uttarakhand,Uttarakhand District 25,Fruits & Vegetables,60,164000000,MSME,State Nodal Agency
+SCHEME_0738,Operation Greens,Goa,Goa District 20,Meat Processing,50,242000000,Cooperative,State Nodal Agency
+SCHEME_0739,Operation Greens,Kerala,Kerala District 3,Multi-sector,35,72000000,Cooperative,Online
+SCHEME_0740,Cold Chain Infrastructure Scheme,Punjab,Punjab District 6,Meat Processing,50,296000000,Startup,Online
+SCHEME_0741,Food Safety & Quality Assurance Infrastructure,Goa,Goa District 17,Multi-sector,35,164000000,MSME,Online
+SCHEME_0742,PM Formalisation of Micro Food Processing Enterprises (PMFME),Bihar,Bihar District 8,Meat Processing,50,406000000,MSME,State Nodal Agency
+SCHEME_0743,Operation Greens,Kerala,Kerala District 4,Fruits & Vegetables,60,313000000,Cooperative,State Nodal Agency
+SCHEME_0744,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 16,Multi-sector,60,291000000,Startup,State Nodal Agency
+SCHEME_0745,Food Safety & Quality Assurance Infrastructure,Assam,Assam District 12,Fisheries,50,382000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0746,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 15,Fisheries,35,80000000,Startup,Online
+SCHEME_0747,Agro Processing Cluster Scheme,Nagaland,Nagaland District 29,Spices,50,171000000,Farmer Producer Organization,Online
+SCHEME_0748,Agro Processing Cluster Scheme,Bihar,Bihar District 18,Grains,25,432000000,Farmer Producer Organization,Online
+SCHEME_0749,Operation Greens,Jharkhand,Jharkhand District 19,Fruits & Vegetables,35,377000000,MSME,Online
+SCHEME_0750,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 2,Multi-sector,50,359000000,Farmer Producer Organization,Online
+SCHEME_0751,Pradhan Mantri Kisan Sampada Yojana,Goa,Goa District 28,Grains,25,305000000,Cooperative,Online
+SCHEME_0752,Operation Greens,Manipur,Manipur District 25,Fruits & Vegetables,35,41000000,Startup,Online
+SCHEME_0753,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 9,Meat Processing,50,435000000,Cooperative,State Nodal Agency
+SCHEME_0754,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 21,Fisheries,60,241000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0755,PM Formalisation of Micro Food Processing Enterprises (PMFME),Telangana,Telangana District 9,Multi-sector,60,488000000,Startup,State Nodal Agency
+SCHEME_0756,Cold Chain Infrastructure Scheme,Uttar Pradesh,Uttar Pradesh District 13,Multi-sector,50,464000000,Cooperative,Online
+SCHEME_0757,Operation Greens,Goa,Goa District 28,Dairy,60,318000000,Farmer Producer Organization,Online
+SCHEME_0758,Operation Greens,Rajasthan,Rajasthan District 22,Grains,60,101000000,MSME,Online
+SCHEME_0759,PM Formalisation of Micro Food Processing Enterprises (PMFME),Maharashtra,Maharashtra District 3,Multi-sector,35,490000000,MSME,Online
+SCHEME_0760,Cold Chain Infrastructure Scheme,Kerala,Kerala District 6,Grains,60,250000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0761,Operation Greens,Arunachal Pradesh,Arunachal Pradesh District 7,Spices,60,289000000,Cooperative,State Nodal Agency
+SCHEME_0762,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 23,Meat Processing,25,197000000,MSME,Online
+SCHEME_0763,PM Formalisation of Micro Food Processing Enterprises (PMFME),Sikkim,Sikkim District 15,Meat Processing,50,464000000,MSME,Online
+SCHEME_0764,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 6,Meat Processing,60,275000000,Cooperative,State Nodal Agency
+SCHEME_0765,Agro Processing Cluster Scheme,Meghalaya,Meghalaya District 12,Meat Processing,50,47000000,MSME,Online
+SCHEME_0766,Agro Processing Cluster Scheme,Karnataka,Karnataka District 25,Spices,50,208000000,Startup,State Nodal Agency
+SCHEME_0767,Food Safety & Quality Assurance Infrastructure,Kerala,Kerala District 1,Meat Processing,35,239000000,Startup,State Nodal Agency
+SCHEME_0768,Food Safety & Quality Assurance Infrastructure,Madhya Pradesh,Madhya Pradesh District 8,Dairy,35,420000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0769,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 2,Grains,25,10000000,Startup,State Nodal Agency
+SCHEME_0770,Food Safety & Quality Assurance Infrastructure,Manipur,Manipur District 21,Fruits & Vegetables,35,362000000,Farmer Producer Organization,Online
+SCHEME_0771,Pradhan Mantri Kisan Sampada Yojana,Haryana,Haryana District 3,Dairy,60,382000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0772,PM Formalisation of Micro Food Processing Enterprises (PMFME),Madhya Pradesh,Madhya Pradesh District 6,Meat Processing,25,201000000,MSME,State Nodal Agency
+SCHEME_0773,Pradhan Mantri Kisan Sampada Yojana,Gujarat,Gujarat District 27,Grains,35,453000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0774,Agro Processing Cluster Scheme,Madhya Pradesh,Madhya Pradesh District 6,Dairy,50,410000000,Cooperative,Online
+SCHEME_0775,Food Safety & Quality Assurance Infrastructure,Meghalaya,Meghalaya District 28,Grains,50,231000000,Cooperative,Online
+SCHEME_0776,Cold Chain Infrastructure Scheme,Assam,Assam District 23,Spices,60,327000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0777,Pradhan Mantri Kisan Sampada Yojana,Manipur,Manipur District 23,Dairy,60,105000000,Startup,State Nodal Agency
+SCHEME_0778,Pradhan Mantri Kisan Sampada Yojana,Meghalaya,Meghalaya District 4,Spices,50,89000000,Startup,Online
+SCHEME_0779,Operation Greens,Manipur,Manipur District 26,Fisheries,35,347000000,Farmer Producer Organization,Online
+SCHEME_0780,Operation Greens,Uttarakhand,Uttarakhand District 5,Spices,50,372000000,MSME,Online
+SCHEME_0781,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 2,Meat Processing,60,432000000,Cooperative,State Nodal Agency
+SCHEME_0782,PM Formalisation of Micro Food Processing Enterprises (PMFME),Nagaland,Nagaland District 4,Spices,35,100000000,Startup,Online
+SCHEME_0783,Food Safety & Quality Assurance Infrastructure,Telangana,Telangana District 13,Fisheries,60,288000000,Startup,Online
+SCHEME_0784,Food Safety & Quality Assurance Infrastructure,Sikkim,Sikkim District 27,Dairy,25,160000000,MSME,State Nodal Agency
+SCHEME_0785,Food Safety & Quality Assurance Infrastructure,Sikkim,Sikkim District 2,Fruits & Vegetables,25,27000000,MSME,Online
+SCHEME_0786,Operation Greens,Sikkim,Sikkim District 15,Fisheries,50,438000000,MSME,Online
+SCHEME_0787,Operation Greens,Tripura,Tripura District 4,Fruits & Vegetables,35,396000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0788,Food Safety & Quality Assurance Infrastructure,Meghalaya,Meghalaya District 30,Grains,50,381000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0789,Cold Chain Infrastructure Scheme,Himachal Pradesh,Himachal Pradesh District 18,Fruits & Vegetables,25,28000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0790,Mega Food Park Scheme,Jharkhand,Jharkhand District 2,Fruits & Vegetables,35,111000000,Cooperative,State Nodal Agency
+SCHEME_0791,Pradhan Mantri Kisan Sampada Yojana,Arunachal Pradesh,Arunachal Pradesh District 8,Multi-sector,35,159000000,Farmer Producer Organization,Online
+SCHEME_0792,Operation Greens,Telangana,Telangana District 27,Grains,35,129000000,Cooperative,Online
+SCHEME_0793,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 15,Fruits & Vegetables,50,296000000,Farmer Producer Organization,Online
+SCHEME_0794,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 7,Spices,50,105000000,Startup,State Nodal Agency
+SCHEME_0795,Cold Chain Infrastructure Scheme,Assam,Assam District 24,Grains,35,138000000,MSME,State Nodal Agency
+SCHEME_0796,Agro Processing Cluster Scheme,Goa,Goa District 4,Fruits & Vegetables,25,40000000,Startup,Online
+SCHEME_0797,Food Safety & Quality Assurance Infrastructure,Punjab,Punjab District 30,Dairy,35,235000000,MSME,Online
+SCHEME_0798,Agro Processing Cluster Scheme,Meghalaya,Meghalaya District 26,Fisheries,60,467000000,Cooperative,State Nodal Agency
+SCHEME_0799,Cold Chain Infrastructure Scheme,Assam,Assam District 29,Fisheries,25,319000000,Startup,Online
+SCHEME_0800,Operation Greens,Rajasthan,Rajasthan District 27,Multi-sector,25,298000000,Startup,Online
+SCHEME_0801,PM Formalisation of Micro Food Processing Enterprises (PMFME),Jharkhand,Jharkhand District 22,Fruits & Vegetables,50,404000000,MSME,State Nodal Agency
+SCHEME_0802,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 18,Dairy,60,159000000,Startup,State Nodal Agency
+SCHEME_0803,Agro Processing Cluster Scheme,Himachal Pradesh,Himachal Pradesh District 23,Grains,35,381000000,MSME,Online
+SCHEME_0804,Pradhan Mantri Kisan Sampada Yojana,Mizoram,Mizoram District 1,Fisheries,50,282000000,MSME,State Nodal Agency
+SCHEME_0805,Cold Chain Infrastructure Scheme,Sikkim,Sikkim District 22,Grains,60,332000000,Cooperative,Online
+SCHEME_0806,Cold Chain Infrastructure Scheme,Karnataka,Karnataka District 8,Spices,60,327000000,MSME,State Nodal Agency
+SCHEME_0807,Mega Food Park Scheme,Sikkim,Sikkim District 14,Fruits & Vegetables,25,434000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0808,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 21,Fisheries,25,468000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0809,Cold Chain Infrastructure Scheme,Punjab,Punjab District 19,Dairy,60,146000000,Cooperative,Online
+SCHEME_0810,Agro Processing Cluster Scheme,Nagaland,Nagaland District 13,Spices,50,400000000,Cooperative,State Nodal Agency
+SCHEME_0811,Pradhan Mantri Kisan Sampada Yojana,Assam,Assam District 23,Dairy,25,267000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0812,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 4,Meat Processing,50,461000000,Cooperative,Online
+SCHEME_0813,PM Formalisation of Micro Food Processing Enterprises (PMFME),Gujarat,Gujarat District 11,Spices,35,218000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0814,Mega Food Park Scheme,Meghalaya,Meghalaya District 19,Multi-sector,50,262000000,Cooperative,Online
+SCHEME_0815,Mega Food Park Scheme,Mizoram,Mizoram District 6,Spices,35,16000000,Cooperative,State Nodal Agency
+SCHEME_0816,Operation Greens,Uttar Pradesh,Uttar Pradesh District 4,Grains,60,215000000,Cooperative,State Nodal Agency
+SCHEME_0817,Operation Greens,Uttar Pradesh,Uttar Pradesh District 10,Spices,50,155000000,Startup,State Nodal Agency
+SCHEME_0818,PM Formalisation of Micro Food Processing Enterprises (PMFME),Mizoram,Mizoram District 28,Spices,60,64000000,Cooperative,State Nodal Agency
+SCHEME_0819,PM Formalisation of Micro Food Processing Enterprises (PMFME),Kerala,Kerala District 27,Multi-sector,25,382000000,Farmer Producer Organization,Online
+SCHEME_0820,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 20,Multi-sector,60,184000000,MSME,State Nodal Agency
+SCHEME_0821,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 5,Dairy,50,433000000,Farmer Producer Organization,Online
+SCHEME_0822,Agro Processing Cluster Scheme,Telangana,Telangana District 13,Spices,50,230000000,Cooperative,Online
+SCHEME_0823,PM Formalisation of Micro Food Processing Enterprises (PMFME),Bihar,Bihar District 3,Fisheries,25,264000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0824,Cold Chain Infrastructure Scheme,Maharashtra,Maharashtra District 10,Fruits & Vegetables,60,260000000,Startup,State Nodal Agency
+SCHEME_0825,Operation Greens,Punjab,Punjab District 20,Multi-sector,25,99000000,Cooperative,State Nodal Agency
+SCHEME_0826,Operation Greens,Nagaland,Nagaland District 23,Grains,50,426000000,Startup,Online
+SCHEME_0827,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tripura,Tripura District 11,Spices,25,388000000,Cooperative,State Nodal Agency
+SCHEME_0828,Mega Food Park Scheme,Tripura,Tripura District 18,Fruits & Vegetables,60,384000000,Cooperative,State Nodal Agency
+SCHEME_0829,Operation Greens,Uttarakhand,Uttarakhand District 23,Grains,60,487000000,MSME,State Nodal Agency
+SCHEME_0830,Food Safety & Quality Assurance Infrastructure,Arunachal Pradesh,Arunachal Pradesh District 17,Multi-sector,50,479000000,Cooperative,State Nodal Agency
+SCHEME_0831,Operation Greens,Himachal Pradesh,Himachal Pradesh District 15,Fruits & Vegetables,50,206000000,Cooperative,Online
+SCHEME_0832,Mega Food Park Scheme,Meghalaya,Meghalaya District 25,Meat Processing,50,96000000,Cooperative,State Nodal Agency
+SCHEME_0833,Mega Food Park Scheme,Assam,Assam District 28,Grains,25,41000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0834,PM Formalisation of Micro Food Processing Enterprises (PMFME),Telangana,Telangana District 18,Dairy,25,331000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0835,Operation Greens,Madhya Pradesh,Madhya Pradesh District 30,Dairy,25,325000000,Startup,State Nodal Agency
+SCHEME_0836,Mega Food Park Scheme,Chhattisgarh,Chhattisgarh District 5,Grains,60,54000000,Cooperative,State Nodal Agency
+SCHEME_0837,Agro Processing Cluster Scheme,Karnataka,Karnataka District 15,Fruits & Vegetables,60,91000000,Startup,Online
+SCHEME_0838,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 19,Fruits & Vegetables,50,439000000,Startup,State Nodal Agency
+SCHEME_0839,Food Safety & Quality Assurance Infrastructure,Haryana,Haryana District 4,Grains,60,467000000,MSME,Online
+SCHEME_0840,Mega Food Park Scheme,Maharashtra,Maharashtra District 6,Fisheries,60,275000000,MSME,State Nodal Agency
+SCHEME_0841,Agro Processing Cluster Scheme,Gujarat,Gujarat District 16,Grains,60,346000000,Startup,Online
+SCHEME_0842,Food Safety & Quality Assurance Infrastructure,Nagaland,Nagaland District 26,Dairy,35,285000000,Startup,State Nodal Agency
+SCHEME_0843,Agro Processing Cluster Scheme,Sikkim,Sikkim District 26,Spices,35,185000000,MSME,State Nodal Agency
+SCHEME_0844,Food Safety & Quality Assurance Infrastructure,Chhattisgarh,Chhattisgarh District 25,Fruits & Vegetables,60,348000000,Startup,Online
+SCHEME_0845,Cold Chain Infrastructure Scheme,Madhya Pradesh,Madhya Pradesh District 4,Multi-sector,50,340000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0846,Mega Food Park Scheme,Haryana,Haryana District 16,Dairy,25,275000000,Startup,Online
+SCHEME_0847,Mega Food Park Scheme,Rajasthan,Rajasthan District 25,Spices,50,393000000,Cooperative,State Nodal Agency
+SCHEME_0848,Mega Food Park Scheme,Telangana,Telangana District 24,Dairy,50,439000000,MSME,Online
+SCHEME_0849,Pradhan Mantri Kisan Sampada Yojana,Madhya Pradesh,Madhya Pradesh District 20,Meat Processing,35,493000000,Cooperative,Online
+SCHEME_0850,Agro Processing Cluster Scheme,Karnataka,Karnataka District 16,Spices,50,493000000,MSME,State Nodal Agency
+SCHEME_0851,PM Formalisation of Micro Food Processing Enterprises (PMFME),Meghalaya,Meghalaya District 16,Grains,50,414000000,MSME,State Nodal Agency
+SCHEME_0852,Cold Chain Infrastructure Scheme,Haryana,Haryana District 4,Meat Processing,35,31000000,Cooperative,Online
+SCHEME_0853,Food Safety & Quality Assurance Infrastructure,Rajasthan,Rajasthan District 13,Spices,60,378000000,Cooperative,Online
+SCHEME_0854,Pradhan Mantri Kisan Sampada Yojana,Uttar Pradesh,Uttar Pradesh District 25,Dairy,35,231000000,MSME,Online
+SCHEME_0855,Cold Chain Infrastructure Scheme,Rajasthan,Rajasthan District 2,Multi-sector,50,445000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0856,Agro Processing Cluster Scheme,Meghalaya,Meghalaya District 12,Multi-sector,35,496000000,Cooperative,Online
+SCHEME_0857,PM Formalisation of Micro Food Processing Enterprises (PMFME),Telangana,Telangana District 17,Dairy,50,36000000,Cooperative,State Nodal Agency
+SCHEME_0858,Pradhan Mantri Kisan Sampada Yojana,Telangana,Telangana District 10,Meat Processing,25,461000000,MSME,Online
+SCHEME_0859,Agro Processing Cluster Scheme,Madhya Pradesh,Madhya Pradesh District 25,Dairy,35,125000000,MSME,State Nodal Agency
+SCHEME_0860,PM Formalisation of Micro Food Processing Enterprises (PMFME),West Bengal,West Bengal District 11,Fisheries,25,355000000,Cooperative,Online
+SCHEME_0861,Operation Greens,West Bengal,West Bengal District 27,Dairy,35,120000000,Cooperative,Online
+SCHEME_0862,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 3,Spices,25,10000000,Farmer Producer Organization,Online
+SCHEME_0863,Operation Greens,Tripura,Tripura District 11,Fruits & Vegetables,50,202000000,MSME,Online
+SCHEME_0864,Agro Processing Cluster Scheme,Tripura,Tripura District 10,Fisheries,25,97000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0865,Cold Chain Infrastructure Scheme,Tripura,Tripura District 11,Meat Processing,35,306000000,Cooperative,State Nodal Agency
+SCHEME_0866,Agro Processing Cluster Scheme,Arunachal Pradesh,Arunachal Pradesh District 29,Multi-sector,60,185000000,MSME,State Nodal Agency
+SCHEME_0867,Mega Food Park Scheme,Sikkim,Sikkim District 12,Meat Processing,60,170000000,MSME,Online
+SCHEME_0868,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 5,Fruits & Vegetables,60,353000000,Startup,State Nodal Agency
+SCHEME_0869,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 3,Fruits & Vegetables,50,300000000,MSME,State Nodal Agency
+SCHEME_0870,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tamil Nadu,Tamil Nadu District 18,Multi-sector,50,21000000,Cooperative,Online
+SCHEME_0871,PM Formalisation of Micro Food Processing Enterprises (PMFME),Kerala,Kerala District 26,Fisheries,50,102000000,MSME,State Nodal Agency
+SCHEME_0872,Pradhan Mantri Kisan Sampada Yojana,Chhattisgarh,Chhattisgarh District 14,Fisheries,50,344000000,MSME,State Nodal Agency
+SCHEME_0873,Agro Processing Cluster Scheme,Goa,Goa District 9,Fruits & Vegetables,50,443000000,MSME,Online
+SCHEME_0874,Cold Chain Infrastructure Scheme,Kerala,Kerala District 21,Meat Processing,35,57000000,Cooperative,Online
+SCHEME_0875,Mega Food Park Scheme,Uttar Pradesh,Uttar Pradesh District 12,Fisheries,25,211000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0876,Cold Chain Infrastructure Scheme,Uttarakhand,Uttarakhand District 12,Dairy,35,454000000,Startup,State Nodal Agency
+SCHEME_0877,Food Safety & Quality Assurance Infrastructure,Goa,Goa District 2,Multi-sector,60,468000000,Startup,State Nodal Agency
+SCHEME_0878,Cold Chain Infrastructure Scheme,Andhra Pradesh,Andhra Pradesh District 17,Spices,50,116000000,Farmer Producer Organization,Online
+SCHEME_0879,PM Formalisation of Micro Food Processing Enterprises (PMFME),Odisha,Odisha District 10,Meat Processing,35,200000000,Startup,State Nodal Agency
+SCHEME_0880,Agro Processing Cluster Scheme,Tripura,Tripura District 3,Multi-sector,50,188000000,MSME,Online
+SCHEME_0881,Operation Greens,Tripura,Tripura District 14,Multi-sector,50,239000000,Farmer Producer Organization,Online
+SCHEME_0882,Cold Chain Infrastructure Scheme,Tamil Nadu,Tamil Nadu District 12,Fisheries,60,453000000,Startup,State Nodal Agency
+SCHEME_0883,Operation Greens,Haryana,Haryana District 8,Fruits & Vegetables,50,168000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0884,Mega Food Park Scheme,Telangana,Telangana District 18,Multi-sector,25,222000000,MSME,State Nodal Agency
+SCHEME_0885,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 7,Fruits & Vegetables,35,28000000,Farmer Producer Organization,Online
+SCHEME_0886,Agro Processing Cluster Scheme,Telangana,Telangana District 14,Dairy,35,252000000,Cooperative,Online
+SCHEME_0887,PM Formalisation of Micro Food Processing Enterprises (PMFME),Assam,Assam District 10,Grains,60,142000000,Farmer Producer Organization,Online
+SCHEME_0888,Cold Chain Infrastructure Scheme,Gujarat,Gujarat District 3,Multi-sector,35,433000000,Cooperative,Online
+SCHEME_0889,Cold Chain Infrastructure Scheme,Uttarakhand,Uttarakhand District 6,Multi-sector,35,86000000,MSME,Online
+SCHEME_0890,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 3,Fruits & Vegetables,60,490000000,Cooperative,Online
+SCHEME_0891,Agro Processing Cluster Scheme,Uttar Pradesh,Uttar Pradesh District 13,Fruits & Vegetables,25,453000000,Startup,Online
+SCHEME_0892,Operation Greens,Tripura,Tripura District 20,Fruits & Vegetables,50,132000000,Farmer Producer Organization,Online
+SCHEME_0893,Cold Chain Infrastructure Scheme,Odisha,Odisha District 4,Dairy,35,382000000,Startup,State Nodal Agency
+SCHEME_0894,Cold Chain Infrastructure Scheme,Goa,Goa District 23,Fruits & Vegetables,60,185000000,Startup,Online
+SCHEME_0895,Mega Food Park Scheme,Rajasthan,Rajasthan District 22,Fisheries,50,80000000,MSME,Online
+SCHEME_0896,Operation Greens,Meghalaya,Meghalaya District 25,Multi-sector,50,209000000,Farmer Producer Organization,Online
+SCHEME_0897,Agro Processing Cluster Scheme,Bihar,Bihar District 1,Fruits & Vegetables,60,214000000,MSME,State Nodal Agency
+SCHEME_0898,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 13,Meat Processing,60,396000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0899,Agro Processing Cluster Scheme,Mizoram,Mizoram District 12,Meat Processing,25,16000000,Farmer Producer Organization,Online
+SCHEME_0900,Pradhan Mantri Kisan Sampada Yojana,Chhattisgarh,Chhattisgarh District 22,Grains,35,381000000,MSME,State Nodal Agency
+SCHEME_0901,Mega Food Park Scheme,Jharkhand,Jharkhand District 26,Grains,35,199000000,Startup,Online
+SCHEME_0902,Food Safety & Quality Assurance Infrastructure,Maharashtra,Maharashtra District 13,Fisheries,50,223000000,Farmer Producer Organization,Online
+SCHEME_0903,Food Safety & Quality Assurance Infrastructure,Himachal Pradesh,Himachal Pradesh District 18,Grains,25,158000000,Cooperative,State Nodal Agency
+SCHEME_0904,Cold Chain Infrastructure Scheme,Mizoram,Mizoram District 29,Grains,50,237000000,Cooperative,Online
+SCHEME_0905,Agro Processing Cluster Scheme,Gujarat,Gujarat District 26,Fisheries,35,186000000,Startup,State Nodal Agency
+SCHEME_0906,Mega Food Park Scheme,Mizoram,Mizoram District 15,Multi-sector,50,96000000,Cooperative,Online
+SCHEME_0907,PM Formalisation of Micro Food Processing Enterprises (PMFME),Jharkhand,Jharkhand District 24,Spices,50,476000000,Cooperative,Online
+SCHEME_0908,Mega Food Park Scheme,Uttar Pradesh,Uttar Pradesh District 12,Dairy,25,453000000,Startup,State Nodal Agency
+SCHEME_0909,Pradhan Mantri Kisan Sampada Yojana,Maharashtra,Maharashtra District 19,Spices,35,376000000,Cooperative,State Nodal Agency
+SCHEME_0910,Operation Greens,Odisha,Odisha District 19,Fruits & Vegetables,35,115000000,Cooperative,Online
+SCHEME_0911,Mega Food Park Scheme,Andhra Pradesh,Andhra Pradesh District 21,Dairy,35,40000000,Startup,State Nodal Agency
+SCHEME_0912,Food Safety & Quality Assurance Infrastructure,Sikkim,Sikkim District 5,Meat Processing,50,422000000,MSME,Online
+SCHEME_0913,Cold Chain Infrastructure Scheme,Gujarat,Gujarat District 8,Multi-sector,25,228000000,Startup,Online
+SCHEME_0914,Agro Processing Cluster Scheme,Uttar Pradesh,Uttar Pradesh District 26,Meat Processing,60,213000000,Cooperative,Online
+SCHEME_0915,Agro Processing Cluster Scheme,Gujarat,Gujarat District 15,Fruits & Vegetables,35,22000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0916,PM Formalisation of Micro Food Processing Enterprises (PMFME),Karnataka,Karnataka District 7,Fisheries,25,458000000,Startup,State Nodal Agency
+SCHEME_0917,Cold Chain Infrastructure Scheme,Goa,Goa District 2,Spices,50,364000000,Startup,Online
+SCHEME_0918,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 17,Spices,60,144000000,Farmer Producer Organization,Online
+SCHEME_0919,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 4,Spices,50,213000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0920,Agro Processing Cluster Scheme,Manipur,Manipur District 7,Fisheries,50,333000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0921,Operation Greens,Haryana,Haryana District 26,Dairy,60,247000000,MSME,Online
+SCHEME_0922,Cold Chain Infrastructure Scheme,Haryana,Haryana District 28,Dairy,60,272000000,MSME,Online
+SCHEME_0923,PM Formalisation of Micro Food Processing Enterprises (PMFME),Haryana,Haryana District 12,Multi-sector,25,209000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0924,Agro Processing Cluster Scheme,Assam,Assam District 19,Fisheries,25,69000000,Farmer Producer Organization,Online
+SCHEME_0925,Cold Chain Infrastructure Scheme,Nagaland,Nagaland District 11,Dairy,60,491000000,Farmer Producer Organization,Online
+SCHEME_0926,Cold Chain Infrastructure Scheme,Arunachal Pradesh,Arunachal Pradesh District 5,Spices,35,250000000,Farmer Producer Organization,Online
+SCHEME_0927,Pradhan Mantri Kisan Sampada Yojana,Arunachal Pradesh,Arunachal Pradesh District 15,Fruits & Vegetables,25,379000000,Farmer Producer Organization,Online
+SCHEME_0928,PM Formalisation of Micro Food Processing Enterprises (PMFME),Uttarakhand,Uttarakhand District 19,Spices,50,13000000,MSME,Online
+SCHEME_0929,Operation Greens,Assam,Assam District 7,Meat Processing,25,27000000,MSME,State Nodal Agency
+SCHEME_0930,PM Formalisation of Micro Food Processing Enterprises (PMFME),Mizoram,Mizoram District 25,Fisheries,35,344000000,MSME,State Nodal Agency
+SCHEME_0931,Mega Food Park Scheme,Sikkim,Sikkim District 14,Multi-sector,50,387000000,Cooperative,Online
+SCHEME_0932,Mega Food Park Scheme,Himachal Pradesh,Himachal Pradesh District 7,Fruits & Vegetables,50,315000000,Startup,Online
+SCHEME_0933,Food Safety & Quality Assurance Infrastructure,Tripura,Tripura District 25,Fisheries,50,167000000,Cooperative,Online
+SCHEME_0934,PM Formalisation of Micro Food Processing Enterprises (PMFME),Punjab,Punjab District 4,Fisheries,60,68000000,MSME,Online
+SCHEME_0935,Food Safety & Quality Assurance Infrastructure,Kerala,Kerala District 21,Grains,50,18000000,MSME,Online
+SCHEME_0936,PM Formalisation of Micro Food Processing Enterprises (PMFME),Rajasthan,Rajasthan District 24,Meat Processing,35,366000000,Farmer Producer Organization,Online
+SCHEME_0937,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 2,Grains,60,79000000,MSME,Online
+SCHEME_0938,Mega Food Park Scheme,Kerala,Kerala District 20,Meat Processing,35,146000000,Startup,Online
+SCHEME_0939,Agro Processing Cluster Scheme,Jharkhand,Jharkhand District 25,Spices,25,453000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0940,Agro Processing Cluster Scheme,Tamil Nadu,Tamil Nadu District 11,Fruits & Vegetables,25,303000000,Cooperative,State Nodal Agency
+SCHEME_0941,Cold Chain Infrastructure Scheme,Tamil Nadu,Tamil Nadu District 8,Meat Processing,50,110000000,Cooperative,Online
+SCHEME_0942,Cold Chain Infrastructure Scheme,Tripura,Tripura District 6,Meat Processing,25,141000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0943,PM Formalisation of Micro Food Processing Enterprises (PMFME),Arunachal Pradesh,Arunachal Pradesh District 19,Fruits & Vegetables,25,82000000,Cooperative,Online
+SCHEME_0944,Cold Chain Infrastructure Scheme,Kerala,Kerala District 10,Fruits & Vegetables,60,303000000,Startup,State Nodal Agency
+SCHEME_0945,Cold Chain Infrastructure Scheme,Tamil Nadu,Tamil Nadu District 27,Grains,50,51000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0946,Cold Chain Infrastructure Scheme,Meghalaya,Meghalaya District 21,Fruits & Vegetables,25,365000000,MSME,Online
+SCHEME_0947,Agro Processing Cluster Scheme,Mizoram,Mizoram District 30,Spices,25,416000000,MSME,State Nodal Agency
+SCHEME_0948,Cold Chain Infrastructure Scheme,Tripura,Tripura District 19,Spices,35,349000000,MSME,State Nodal Agency
+SCHEME_0949,Cold Chain Infrastructure Scheme,Goa,Goa District 5,Spices,50,435000000,MSME,Online
+SCHEME_0950,Mega Food Park Scheme,Punjab,Punjab District 7,Dairy,25,338000000,Startup,Online
+SCHEME_0951,Pradhan Mantri Kisan Sampada Yojana,Rajasthan,Rajasthan District 1,Fruits & Vegetables,60,441000000,Startup,Online
+SCHEME_0952,Food Safety & Quality Assurance Infrastructure,Telangana,Telangana District 16,Dairy,50,449000000,Farmer Producer Organization,Online
+SCHEME_0953,Operation Greens,Tamil Nadu,Tamil Nadu District 9,Fruits & Vegetables,35,29000000,Startup,State Nodal Agency
+SCHEME_0954,Operation Greens,Sikkim,Sikkim District 1,Meat Processing,60,331000000,Cooperative,Online
+SCHEME_0955,Operation Greens,Telangana,Telangana District 6,Multi-sector,35,73000000,Startup,Online
+SCHEME_0956,Pradhan Mantri Kisan Sampada Yojana,Sikkim,Sikkim District 14,Dairy,25,162000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0957,Operation Greens,Chhattisgarh,Chhattisgarh District 26,Spices,50,186000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0958,Food Safety & Quality Assurance Infrastructure,Karnataka,Karnataka District 25,Meat Processing,35,448000000,Cooperative,Online
+SCHEME_0959,Operation Greens,Chhattisgarh,Chhattisgarh District 18,Dairy,50,443000000,Startup,State Nodal Agency
+SCHEME_0960,Operation Greens,Andhra Pradesh,Andhra Pradesh District 9,Fruits & Vegetables,60,223000000,Cooperative,Online
+SCHEME_0961,Operation Greens,Madhya Pradesh,Madhya Pradesh District 15,Spices,25,398000000,Startup,State Nodal Agency
+SCHEME_0962,Operation Greens,Uttar Pradesh,Uttar Pradesh District 16,Fisheries,35,191000000,Startup,State Nodal Agency
+SCHEME_0963,Cold Chain Infrastructure Scheme,Goa,Goa District 8,Dairy,60,138000000,Startup,Online
+SCHEME_0964,Mega Food Park Scheme,West Bengal,West Bengal District 21,Multi-sector,35,180000000,Cooperative,Online
+SCHEME_0965,Mega Food Park Scheme,Gujarat,Gujarat District 26,Dairy,60,110000000,MSME,Online
+SCHEME_0966,Operation Greens,Bihar,Bihar District 30,Fisheries,25,448000000,MSME,Online
+SCHEME_0967,Cold Chain Infrastructure Scheme,Karnataka,Karnataka District 6,Dairy,50,299000000,Cooperative,State Nodal Agency
+SCHEME_0968,Cold Chain Infrastructure Scheme,Haryana,Haryana District 1,Fisheries,60,60000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0969,Operation Greens,Mizoram,Mizoram District 8,Meat Processing,50,42000000,MSME,State Nodal Agency
+SCHEME_0970,Mega Food Park Scheme,Bihar,Bihar District 30,Multi-sector,50,232000000,Cooperative,State Nodal Agency
+SCHEME_0971,Agro Processing Cluster Scheme,Uttarakhand,Uttarakhand District 8,Multi-sector,60,486000000,Startup,State Nodal Agency
+SCHEME_0972,Mega Food Park Scheme,Bihar,Bihar District 26,Fruits & Vegetables,25,100000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0973,Cold Chain Infrastructure Scheme,West Bengal,West Bengal District 12,Spices,35,296000000,MSME,Online
+SCHEME_0974,PM Formalisation of Micro Food Processing Enterprises (PMFME),Tripura,Tripura District 3,Meat Processing,35,253000000,MSME,State Nodal Agency
+SCHEME_0975,Mega Food Park Scheme,Kerala,Kerala District 18,Dairy,50,350000000,MSME,State Nodal Agency
+SCHEME_0976,Mega Food Park Scheme,Arunachal Pradesh,Arunachal Pradesh District 17,Spices,50,268000000,Cooperative,State Nodal Agency
+SCHEME_0977,Cold Chain Infrastructure Scheme,Chhattisgarh,Chhattisgarh District 5,Fisheries,60,27000000,Cooperative,State Nodal Agency
+SCHEME_0978,Pradhan Mantri Kisan Sampada Yojana,Haryana,Haryana District 23,Grains,35,196000000,MSME,Online
+SCHEME_0979,Agro Processing Cluster Scheme,Andhra Pradesh,Andhra Pradesh District 5,Meat Processing,35,309000000,Cooperative,State Nodal Agency
+SCHEME_0980,Pradhan Mantri Kisan Sampada Yojana,Odisha,Odisha District 13,Grains,50,454000000,Cooperative,Online
+SCHEME_0981,Pradhan Mantri Kisan Sampada Yojana,Karnataka,Karnataka District 25,Meat Processing,50,225000000,Startup,State Nodal Agency
+SCHEME_0982,Agro Processing Cluster Scheme,Meghalaya,Meghalaya District 23,Multi-sector,25,448000000,Startup,State Nodal Agency
+SCHEME_0983,Cold Chain Infrastructure Scheme,Kerala,Kerala District 19,Spices,50,105000000,Farmer Producer Organization,Online
+SCHEME_0984,Food Safety & Quality Assurance Infrastructure,Uttar Pradesh,Uttar Pradesh District 4,Fruits & Vegetables,25,386000000,Farmer Producer Organization,Online
+SCHEME_0985,Operation Greens,Kerala,Kerala District 1,Fruits & Vegetables,25,133000000,Startup,State Nodal Agency
+SCHEME_0986,Pradhan Mantri Kisan Sampada Yojana,Madhya Pradesh,Madhya Pradesh District 9,Fruits & Vegetables,25,458000000,MSME,Online
+SCHEME_0987,Pradhan Mantri Kisan Sampada Yojana,Andhra Pradesh,Andhra Pradesh District 20,Spices,50,297000000,Cooperative,State Nodal Agency
+SCHEME_0988,Operation Greens,Uttarakhand,Uttarakhand District 30,Multi-sector,25,357000000,Cooperative,Online
+SCHEME_0989,Mega Food Park Scheme,Karnataka,Karnataka District 1,Dairy,25,192000000,Cooperative,State Nodal Agency
+SCHEME_0990,Mega Food Park Scheme,Maharashtra,Maharashtra District 10,Grains,60,446000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0991,Cold Chain Infrastructure Scheme,Arunachal Pradesh,Arunachal Pradesh District 19,Spices,35,55000000,MSME,State Nodal Agency
+SCHEME_0992,Food Safety & Quality Assurance Infrastructure,Punjab,Punjab District 3,Dairy,25,307000000,MSME,State Nodal Agency
+SCHEME_0993,Mega Food Park Scheme,Nagaland,Nagaland District 15,Fisheries,35,435000000,MSME,State Nodal Agency
+SCHEME_0994,Mega Food Park Scheme,Gujarat,Gujarat District 16,Spices,50,156000000,Cooperative,Online
+SCHEME_0995,Food Safety & Quality Assurance Infrastructure,Assam,Assam District 13,Dairy,50,423000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0996,Cold Chain Infrastructure Scheme,Odisha,Odisha District 3,Fisheries,50,427000000,Farmer Producer Organization,State Nodal Agency
+SCHEME_0997,Operation Greens,Kerala,Kerala District 29,Dairy,50,166000000,Cooperative,State Nodal Agency
+SCHEME_0998,Agro Processing Cluster Scheme,Haryana,Haryana District 10,Fisheries,35,40000000,Startup,State Nodal Agency
+SCHEME_0999,Pradhan Mantri Kisan Sampada Yojana,Rajasthan,Rajasthan District 15,Meat Processing,35,279000000,Cooperative,Online
+SCHEME_1000,Agro Processing Cluster Scheme,Andhra Pradesh,Andhra Pradesh District 22,Meat Processing,60,228000000,MSME,State Nodal Agency
